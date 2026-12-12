@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en" data-title-en="Master&#x27;s thesis: knowledge graphs for LLM agents · Varun Kumar Mariserla" data-title-de="Masterarbeit: Knowledge Graphs für LLM-Agenten · Varun Kumar Mariserla">
+<html lang="en" data-title-en="Master&#x27;s thesis: knowledge graphs for LLM queries across databases · Varun Kumar Mariserla" data-title-de="Masterarbeit: Knowledge Graphs für LLM-Abfragen über Datenbanken · Varun Kumar Mariserla">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Master&#x27;s thesis: knowledge graphs for LLM agents · Varun Kumar Mariserla</title>
-<meta name="description" content="Master&#x27;s thesis at Dürr: a supervisor agent and a Neo4j knowledge graph that plan queries across heterogeneous databases." data-de="Masterarbeit bei Dürr: ein Supervisor-Agent und ein Neo4j-Knowledge-Graph, die Abfragen über heterogene Datenbanken planen.">
-<meta property="og:title" content="Master&#x27;s thesis: knowledge graphs for LLM agents · Varun Kumar Mariserla">
-<meta property="og:description" content="Master&#x27;s thesis at Dürr: a supervisor agent and a Neo4j knowledge graph that plan queries across heterogeneous databases.">
+<title>Master&#x27;s thesis: knowledge graphs for LLM queries across databases · Varun Kumar Mariserla</title>
+<meta name="description" content="Master&#x27;s thesis at Dürr: a Neo4j knowledge graph that lets an LLM plan and validate queries across databases that share no keys." data-de="Masterarbeit bei Dürr: ein Neo4j-Knowledge-Graph, mit dem ein LLM Abfragen über Datenbanken ohne gemeinsame Schlüssel plant und prüft.">
+<meta property="og:title" content="Master&#x27;s thesis: knowledge graphs for LLM queries across databases · Varun Kumar Mariserla">
+<meta property="og:description" content="Master&#x27;s thesis at Dürr: a Neo4j knowledge graph that lets an LLM plan and validate queries across databases that share no keys.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://varunkm1099.github.io/projects/thesis.html">
 <meta property="og:site_name" content="Varun Kumar Mariserla">
@@ -20,8 +20,8 @@
 <link rel="alternate" hreflang="x-default" href="https://varunkm1099.github.io/projects/thesis.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f7898'/%3E%3Cpath d='M14 18h9l9 24 9-24h9L37 48h-10z' fill='%23cfe8ec'/%3E%3C/svg%3E">
 <link rel="preload" href="../assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="project.css?v=202612122027">
-<link rel="stylesheet" href="../assets/menu.css?v=202612122027">
+<link rel="stylesheet" href="project.css?v=202612122036">
+<link rel="stylesheet" href="../assets/menu.css?v=202612122036">
 </head>
 <body class="rail">
 <div class="shell">
@@ -58,36 +58,63 @@
 <header class="p-hero">
   <span class="kick" lang="en">Master's thesis · Dürr · 2026</span>
   <span class="kick" lang="de">Masterarbeit · Dürr · 2026</span>
-  <h1 lang="en">Knowledge graphs that let LLM agents query databases that were never designed to work together</h1>
-  <h1 lang="de">Knowledge Graphs, mit denen LLM-Agenten Datenbanken abfragen, die nie für die Zusammenarbeit gebaut wurden</h1>
-  <p class="lead" lang="en">Engineering data is spread across stores that share no keys. I built a multi-agent system in which a supervisor agent plans retrieval across them, grounded by a Neo4j knowledge graph of what the data means.</p>
-  <p class="lead" lang="de">Technische Daten liegen verteilt in Speichern ohne gemeinsame Schlüssel. Ich habe ein Multi-Agenten-System gebaut, in dem ein Supervisor-Agent das Retrieval über alle Speicher plant, gestützt auf einen Neo4j-Knowledge-Graph der Bedeutung der Daten.</p>
+  <h1 lang="en">A knowledge graph that lets an LLM query databases that share no keys</h1>
+  <h1 lang="de">Ein Knowledge Graph, mit dem ein LLM Datenbanken ohne gemeinsame Schlüssel abfragt</h1>
+  <p class="lead" lang="en">When engineers plan a new project, they look up similar past ones. That knowledge sits in separate systems: a relational database, a document store and a search index. No foreign key connects them; the same customer or plant simply appears under a different field name in each. My thesis shows that a knowledge graph built from the meaning of the data alone can bridge them, so an LLM can answer one plain-language question across all three.</p>
+  <p class="lead" lang="de">Wer ein neues Projekt plant, sucht nach ähnlichen früheren Projekten. Dieses Wissen liegt in getrennten Systemen: einer relationalen Datenbank, einem Dokumentenspeicher und einem Suchindex. Kein Fremdschlüssel verbindet sie; derselbe Kunde oder dasselbe Werk steht in jedem System unter einem anderen Feldnamen. Meine Arbeit zeigt, dass ein Knowledge Graph, der allein aus der Bedeutung der Daten entsteht, diese Systeme verbinden kann, sodass ein LLM eine Frage in natürlicher Sprache über alle drei beantwortet.</p>
 </header>
 
 <div class="kg2" aria-label="System overview">
   <div><span lang="en">Plain-language question</span><span lang="de">Frage in natürlicher Sprache</span><small lang="en">from an engineer</small><small lang="de">von Ingenieur:innen</small></div>
   <span class="ar" aria-hidden="true">→</span>
-  <div class="core"><span lang="en">Supervisor agent + knowledge graph</span><span lang="de">Supervisor-Agent + Knowledge Graph</span><small lang="en">Neo4j ontology plans and validates each step</small><small lang="de">Neo4j-Ontologie plant und prüft jeden Schritt</small></div>
+  <div class="core"><span lang="en">LLM planner + Neo4j knowledge graph</span><span lang="de">LLM-Planer + Neo4j-Knowledge-Graph</span><small lang="en">the graph decides which queries are legal</small><small lang="de">der Graph legt fest, welche Abfragen zulässig sind</small></div>
   <span class="ar" aria-hidden="true">→</span>
-  <div><span lang="en">Grounded answer</span><span lang="de">Belegte Antwort</span><small lang="en">with data provenance</small><small lang="de">mit Datenprovenienz</small><span class="stores"><i>PostgreSQL</i><i>MySQL</i><i>MongoDB</i><i>Elasticsearch</i><i>APIs</i></span></div>
+  <div><span lang="en">Answer with a full trace</span><span lang="de">Antwort mit vollständiger Spur</span><small lang="en">every step and source shown</small><small lang="de">jeder Schritt und jede Quelle sichtbar</small><span class="stores"><i>PostgreSQL</i><i>MongoDB</i><i>Elasticsearch</i></span></div>
 </div>
 
-<section class="blk" aria-labelledby="th-h">
+<section class="blk" aria-labelledby="th-q">
   <div class="blk-h">
-    <span class="n" lang="en">The approach</span><span class="n" lang="de">Der Ansatz</span>
-    <h2 id="th-h" lang="en">Three ideas the system rests on</h2>
-    <h2 lang="de">Drei Ideen, auf denen das System aufbaut</h2>
+    <span class="n" lang="en">01 · The question</span><span class="n" lang="de">01 · Die Forschungsfrage</span>
+    <h2 id="th-q" lang="en">Can meaning replace a missing key?</h2>
+    <h2 lang="de">Kann Bedeutung einen fehlenden Schlüssel ersetzen?</h2>
+  </div>
+  <div class="methods" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+    <div class="card"><h3 lang="en">Capability</h3><h3 lang="de">Machbarkeit</h3><p lang="en">Can a semantically grounded knowledge graph map connections between databases that share no schema relationship, and guide multi-hop reasoning across them? Tested by comparing the pipeline's answers with records queried directly from each database.</p><p lang="de">Kann ein semantisch fundierter Knowledge Graph Verbindungen zwischen Datenbanken ohne gemeinsame Schemabeziehung abbilden und mehrstufiges Schließen über sie hinweg steuern? Geprüft durch den Vergleich der Pipeline-Antworten mit Datensätzen, die direkt aus jeder Datenbank abgefragt wurden.</p></div>
+    <div class="card"><h3 lang="en">Transferability</h3><h3 lang="de">Übertragbarkeit</h3><p lang="en">Which rules must you follow when building such a graph for a new domain, so the approach works beyond the databases in this study?</p><p lang="de">Welche Regeln muss man beim Aufbau eines solchen Graphen für eine neue Domäne befolgen, damit der Ansatz über die Datenbanken dieser Studie hinaus funktioniert?</p></div>
+  </div>
+</section>
+
+<section class="blk" aria-labelledby="th-p">
+  <div class="blk-h">
+    <span class="n" lang="en">02 · The pipeline</span><span class="n" lang="de">02 · Die Pipeline</span>
+    <h2 id="th-p" lang="en">One question, five phases</h2>
+    <h2 lang="de">Eine Frage, fünf Phasen</h2>
+  </div>
+  <ol class="steps flow5">
+    <li><div><b lang="en">Understand</b><b lang="de">Verstehen</b><span lang="en">The LLM extracts intent, entities and conditions, using a compact view of the graph.</span><span lang="de">Das LLM erkennt Absicht, Entitäten und Bedingungen anhand einer kompakten Sicht des Graphen.</span></div></li>
+    <li><div><b lang="en">Plan</b><b lang="de">Planen</b><span lang="en">It writes an ordered, multi-step plan with the actual SQL, Mongo and search queries.</span><span lang="de">Es erstellt einen geordneten, mehrstufigen Plan mit den konkreten SQL-, Mongo- und Suchabfragen.</span></div></li>
+    <li class="hl"><div><b lang="en">Validate, then run</b><b lang="de">Prüfen, dann ausführen</b><span lang="en">Each step is checked against the graph before it runs. A step that names anything the graph doesn't declare is rejected.</span><span lang="de">Jeder Schritt wird vor der Ausführung gegen den Graphen geprüft. Verweist er auf etwas, das der Graph nicht kennt, wird er abgelehnt.</span></div></li>
+    <li><div><b lang="en">Pass bridges</b><b lang="de">Brücken weitergeben</b><span lang="en">Values found in one database become the filter for the next: customer, plant, project, document ID.</span><span lang="de">Werte aus einer Datenbank werden zum Filter für die nächste: Kunde, Werk, Projekt, Dokument-ID.</span></div></li>
+    <li><div><b lang="en">Answer</b><b lang="de">Antworten</b><span lang="en">The LLM writes the answer from the joined results; the UI shows every phase.</span><span lang="de">Das LLM formuliert die Antwort aus den verknüpften Ergebnissen; die Oberfläche zeigt jede Phase.</span></div></li>
+  </ol>
+</section>
+
+<section class="blk" aria-labelledby="th-d">
+  <div class="blk-h">
+    <span class="n" lang="en">03 · Design choices</span><span class="n" lang="de">03 · Designentscheidungen</span>
+    <h2 id="th-d" lang="en">Built so the LLM can't make things up</h2>
+    <h2 lang="de">So gebaut, dass das LLM nichts erfinden kann</h2>
   </div>
   <div class="methods" style="grid-template-columns:repeat(3,minmax(0,1fr))">
-    <div class="card"><h3 lang="en">Multi-agent orchestration</h3><h3 lang="de">Multi-Agenten-Orchestrierung</h3><p lang="en">A supervisor agent coordinates sub-agents and pipelines to answer complex questions with LLMs.</p><p lang="de">Ein Supervisor-Agent koordiniert Sub-Agenten und Pipelines, um komplexe Fragen mit LLMs zu beantworten.</p></div>
-    <div class="card"><h3 lang="en">Explainable data paths</h3><h3 lang="de">Erklärbare Datenpfade</h3><p lang="en">Ontologies and semantic relations in Neo4j make every hop traceable, from question to source record.</p><p lang="de">Ontologien und semantische Relationen in Neo4j machen jeden Schritt nachvollziehbar, von der Frage bis zum Quelldatensatz.</p></div>
-    <div class="card"><h3 lang="en">Measured, not assumed</h3><h3 lang="de">Gemessen, nicht angenommen</h3><p lang="en">End-to-end LLM pipelines (LangChain, Pydantic AI) benchmarked on latency, accuracy and answer quality.</p><p lang="de">End-to-End-LLM-Pipelines (LangChain, Pydantic AI), systematisch auf Latenz, Genauigkeit und Antwortqualität getestet.</p></div>
+    <div class="card"><h3 lang="en">The graph is the rulebook</h3><h3 lang="de">Der Graph ist das Regelwerk</h3><p lang="en">Entry points, fields, constraints and bridge keys live in Neo4j. The planner reads them, and a validator walks the same graph to block invented tables or fields.</p><p lang="de">Einstiegspunkte, Felder, Constraints und Brückenschlüssel liegen in Neo4j. Der Planer liest sie, und ein Validator prüft gegen denselben Graphen, um erfundene Tabellen oder Felder zu blockieren.</p></div>
+    <div class="card"><h3 lang="en">Repair before you re-ask</h3><h3 lang="de">Reparieren statt neu fragen</h3><p lang="en">If a step returns nothing, rule-based variations derived from the graph run first, with no LLM call. Only then does an LLM repair step get a small, fixed budget.</p><p lang="de">Liefert ein Schritt nichts, laufen zuerst regelbasierte, aus dem Graphen abgeleitete Varianten, ganz ohne LLM. Erst danach bekommt ein LLM-Reparaturschritt ein kleines, festes Budget.</p></div>
+    <div class="card"><h3 lang="en">Two ways in</h3><h3 lang="de">Zwei Einstiege</h3><p lang="en">A question can start from operational records and enrich with specifications, or start from a technical spec and find the matching files and records.</p><p lang="de">Eine Frage kann bei Betriebsdaten beginnen und um Spezifikationen ergänzt werden, oder bei einer technischen Spezifikation beginnen und die passenden Dateien und Datensätze finden.</p></div>
   </div>
-  <p class="conf" lang="en">The thesis is confidential to Dürr, so results and internals aren't published here. I'm happy to walk through the approach in an interview.</p>
-  <p class="conf" lang="de">Die Arbeit unterliegt einem Sperrvermerk von Dürr; Ergebnisse und Details werden hier nicht veröffentlicht. Den Ansatz erläutere ich gern im Gespräch.</p>
+  <p class="conf" lang="en">The thesis is confidential to Dürr, so data, results and internals aren't published here. I'm happy to walk through the approach in an interview.</p>
+  <p class="conf" lang="de">Die Arbeit unterliegt einem Sperrvermerk von Dürr; Daten, Ergebnisse und Details werden hier nicht veröffentlicht. Den Ansatz erläutere ich gern im Gespräch.</p>
   <p class="note" lang="en">Want to see the idea in public code? The <a href="https://github.com/varunkm1099/Knowledge_graph---Neo4j" target="_blank" rel="noopener">knowledge-graph Q&amp;A project</a> on GitHub turns plain-English questions into Cypher over an open industrial dataset.</p>
   <p class="note" lang="de">Die Idee in öffentlichem Code? Das <a href="https://github.com/varunkm1099/Knowledge_graph---Neo4j" target="_blank" rel="noopener">Knowledge-Graph-Q&amp;A-Projekt</a> auf GitHub übersetzt Fragen in natürlicher Sprache in Cypher über einen offenen Industriedatensatz.</p>
-  <ul class="tags" style="margin-top:24px"><li>Neo4j</li><li lang="en">Ontologies</li><li lang="de">Ontologien</li><li>LangChain</li><li>Pydantic AI</li><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>Elasticsearch</li><li>REST APIs</li><li>Python</li></ul>
+  <ul class="tags" style="margin-top:24px"><li>Neo4j · Cypher</li><li lang="en">Knowledge graphs</li><li lang="de">Knowledge Graphs</li><li>PostgreSQL · pgvector</li><li>MongoDB</li><li>Elasticsearch</li><li>SQL Server</li><li>Azure OpenAI</li><li>LangChain</li><li>Streamlit</li><li>Python</li></ul>
 </section>
 
 <nav class="pn" aria-label="More projects">
@@ -98,7 +125,7 @@
 </main>
 </div>
 </div>
-<script src="project.js?v=202612122027"></script>
-<script src="../assets/menu.js?v=202612122027"></script>
+<script src="project.js?v=202612122036"></script>
+<script src="../assets/menu.js?v=202612122036"></script>
 </body>
 </html>
