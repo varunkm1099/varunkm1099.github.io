@@ -17,6 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/menu.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Varun Kumar Mariserla","jobTitle":"AI Engineer","url":"https://varunkm1099.github.io/","image":"https://varunkm1099.github.io/assets/headshot.jpg","email":"mailto:varunkumarmariserla@gmail.com","sameAs":["https://www.linkedin.com/in/varun-kumar-mariserla-6843201b6/","https://github.com/varunkm1099"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Technische Hochschule Rosenheim"},{"@type":"CollegeOrUniversity","name":"JNTU Hyderabad"}],"knowsLanguage":["en","de"]}
 </script>
@@ -46,16 +47,13 @@ p{margin:0}
 .head{display:grid;gap:12px;margin-bottom:40px;max-width:46rem}
 
 /* nav */
-nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav .in{display:flex;align-items:center;gap:18px;padding:10px max(5vw,16px);max-width:none}
-nav .me{font-weight:800;text-decoration:none;margin-right:auto;white-space:nowrap}
-nav .links{display:flex;gap:4px}
-nav .links a{text-decoration:none;font-weight:600;font-size:15px;color:var(--mut);padding:10px 10px;border-radius:8px}
-nav .links a:hover{color:var(--ink);background:var(--panel)}
+nav.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav.top .in{display:flex;align-items:center;gap:14px;padding:10px max(5vw,16px);max-width:none}
+nav.top .me{font-weight:800;text-decoration:none;margin-right:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:420px){nav.top .me{font-size:15px}}
 .lang{display:inline-flex;border:1px solid var(--line);border-radius:99px;padding:3px}
 .lang button{font:700 14px var(--f);border:0;background:none;color:var(--mut);padding:8px 12px;min-height:38px;border-radius:99px;cursor:pointer}
 .lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-@media(max-width:860px){nav .links{display:none}}
 
 /* buttons */
 .btns{display:flex;flex-wrap:wrap;gap:10px}
@@ -261,21 +259,45 @@ nav .links a:hover{color:var(--ink);background:var(--panel)}
 footer{padding:26px max(5vw,16px);border-top:1px solid var(--line);color:var(--mut);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}.typing i{animation:none}}
-@media print{nav,.phone-foot,.lang{display:none}}
+@media print{nav.top,.phone-foot,.lang{display:none}}
 </style>
 </head>
 <body>
-
-<nav aria-label="Main">
-  <div class="in">
-    <a class="me" href="#top">Varun Kumar Mariserla</a>
-    <div class="links">
-      <a href="#projects"><span lang="en">Work</span><span lang="de">Arbeit</span></a>
-      <a href="#experience"><span lang="en">Experience</span><span lang="de">Erfahrung</span></a>
-      <a href="#skills"><span lang="en">Skills</span><span lang="de">Skills</span></a>
-      <a href="#education"><span lang="en">Education</span><span lang="de">Bildung</span></a>
-      <a href="#contact"><span lang="en">Contact</span><span lang="de">Kontakt</span></a>
+<!--drawer:start-->
+<div class="dr-backdrop" data-dr-close hidden></div>
+<aside class="drawer" id="drawer" aria-label="Site menu">
+  <div class="dr-head">
+    <a class="dr-me" href="#top">Varun Kumar Mariserla<small lang="en">AI engineer · computer vision · LLMs</small><small lang="de">AI Engineer · Computer Vision · LLMs</small></a>
+    <button type="button" class="dr-x" data-dr-close aria-label="Close menu / Menü schließen">×</button>
+  </div>
+  <nav aria-label="Site">
+    <ul class="dr-list">
+      <li><a href="#top" data-spy="top"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/></svg><span lang="en">Home</span><span lang="de">Start</span></a></li>
+      <li>
+        <button type="button" class="dr-toggle" aria-expanded="true" aria-controls="dr-proj"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span lang="en">Projects</span><span lang="de">Projekte</span> <span class="dr-count">7</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <ul class="dr-sub" id="dr-proj">
+          <li><a class="all" href="#projects"><span lang="en">All work at a glance →</span><span lang="de">Alle Arbeiten im Überblick →</span></a></li>
+          <li><a href="projects/vision.html"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V4h3M21 7V4h-3M3 17v3h3M21 17v3h-3"/><path d="M7 9l5-2 5 3-2 6-6 1z" fill="#ffd84a" stroke="#ffd84a"/></svg></span><span><span class="pt"><span lang="en">Vision from CAD</span><span lang="de">Vision aus CAD</span><span class="now-dot" lang="en">now</span><span class="now-dot" lang="de">aktuell</span></span><span class="ps" lang="en">TRUMPF · part recognition</span><span class="ps" lang="de">TRUMPF · Bauteilerkennung</span></span></a></li><li><a href="projects/helios.html"><span class="ic"><img src="assets/projects/helios/thumb.jpg" alt=""></span><span><span class="pt"><span lang="en">Project Helios</span><span lang="de">Projekt Helios</span></span><span class="ps" lang="en">Cloud detection · DBU research</span><span class="ps" lang="de">Wolkenerkennung · DBU-Forschung</span></span></a></li><li><a href="projects/atlas.html"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h12v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 1h12"/><circle cx="12" cy="10" r="3" stroke="#ffd84a"/><path d="M14.2 12.2 16 14" stroke="#ffd84a"/></svg></span><span><span class="pt"><span lang="en">Atlas</span><span lang="de">Atlas</span></span><span class="ps" lang="en">RAG copilot with access control</span><span class="ps" lang="de">RAG-Copilot mit Zugriffsrechten</span></span></a></li><li><a href="projects/whatsapp.html"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4.1A8 8 0 1 1 20 11.5z"/><path d="M9 10h6M9 13.5h4" stroke="#ffd84a"/></svg></span><span><span class="pt"><span lang="en">WhatsApp assistant</span><span lang="de">WhatsApp-Assistent</span></span><span class="ps" lang="en">Lead qualification & booking</span><span class="ps" lang="de">Lead-Qualifizierung & Buchung</span></span></a></li><li><a href="projects/thesis.html"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="17" r="2.5" fill="#ffd84a" stroke="#ffd84a"/><path d="M8.3 8.3 10.8 15M15.9 7.6l-2.8 7.2M8.5 6.8l7-.6"/></svg></span><span><span class="pt"><span lang="en">Master's thesis</span><span lang="de">Masterarbeit</span></span><span class="ps" lang="en">Knowledge graphs · Dürr</span><span class="ps" lang="de">Knowledge Graphs · Dürr</span></span></a></li><li><a href="https://github.com/varunkm1099/Knowledge_graph---Neo4j" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3"/><path d="M17 15v6M14 18h6" stroke="#ffd84a"/></svg></span><span><span class="pt"><span lang="en">Knowledge-graph Q&amp;A</span><span lang="de">Knowledge-Graph-Q&amp;A</span></span><span class="ps">Neo4j · LLM → Cypher <span class="ext">↗ GitHub</span></span></span></a></li><li><a href="https://github.com/varunkm1099/Automated-OCR-Pipeline-Using-PaddleOCR-and-MMOCR" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7V4h3M20 7V4h-3M4 17v3h3M20 17v3h-3"/><path d="M8 9h8M8 12h8M8 15h5" stroke="#ffd84a"/></svg></span><span><span class="pt"><span lang="en">OCR pipeline</span><span lang="de">OCR-Pipeline</span></span><span class="ps">PaddleOCR vs MMOCR <span class="ext">↗ GitHub</span></span></span></a></li>
+        </ul>
+      </li>
+      <li><a href="#experience" data-spy="experience"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/></svg><span lang="en">Experience</span><span lang="de">Erfahrung</span></a></li><li><a href="#skills" data-spy="skills"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.6 5.3 5.9.9-4.2 4.1 1 5.8L12 16.3 6.7 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg><span lang="en">Skills</span><span lang="de">Skills</span></a></li><li><a href="#education" data-spy="education"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9 12 4l10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg><span lang="en">Education</span><span lang="de">Bildung</span></a></li><li><a href="#about" data-spy="about"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg><span lang="en">About me</span><span lang="de">Über mich</span></a></li><li><a href="#contact" data-spy="contact"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span lang="en">Contact</span><span lang="de">Kontakt</span></a></li>
+    </ul>
+  </nav>
+  <div class="dr-foot">
+    <div class="row">
+      <a class="cv" href="Varun_Kumar_Mariserla_CV_EN.pdf" lang="en"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 19h16"/></svg>CV (PDF)</a>
+      <a class="cv" href="Varun_Kumar_Mariserla_CV_DE.pdf" lang="de"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 19h16"/></svg>Lebenslauf (PDF)</a>
+      <a href="https://www.linkedin.com/in/varun-kumar-mariserla-6843201b6/" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/varunkm1099" rel="noopener">GitHub</a>
     </div>
+  </div>
+</aside>
+<!--drawer:end-->
+
+<nav class="top" aria-label="Main">
+  <div class="in">
+    <button type="button" class="menu-btn" aria-controls="drawer" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg><span lang="en">Menu</span><span lang="de">Menü</span></button>
+    <a class="me" href="#top">Varun Kumar Mariserla</a>
     <div class="lang" role="group" aria-label="Language / Sprache">
       <button type="button" id="l-en" data-l="en" aria-pressed="true">EN</button>
       <button type="button" id="l-de" data-l="de" aria-pressed="false">DE</button>
@@ -709,7 +731,7 @@ footer{padding:26px max(5vw,16px);border-top:1px solid var(--line);color:var(--m
   </div>
 </section>
 
-<section class="band about" aria-labelledby="ab-h">
+<section class="band about" id="about" aria-labelledby="ab-h">
   <div class="in">
     <div class="txt">
       <h2 id="ab-h" lang="en">From mechanical engineering to AI that works on the shop floor</h2>
@@ -817,5 +839,6 @@ footer{padding:26px max(5vw,16px);border-top:1px solid var(--line);color:var(--m
   });
 }
 </script>
+<script src="assets/menu.js"></script>
 </body>
 </html>
