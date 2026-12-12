@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" data-title-en="Atlas: permission-aware RAG copilot · Varun Kumar Mariserla" data-title-de="Atlas: RAG-Copilot mit Zugriffsrechten · Varun Kumar Mariserla">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atlas: permission-aware RAG copilot · Varun Kumar Mariserla</title>
+<meta name="description" content="Atlas answers questions from company documents with citations and never leaks a document a user may not see. Measured retrieval results and design decisions.">
+<meta name="claude:search" content="Project page for a retrieval-augmented knowledge copilot, with retrieval scores per pipeline stage, a step-through of how a question flows, and the lessons from its evaluations.">
+<meta property="og:title" content="Atlas: permission-aware RAG copilot · Varun Kumar Mariserla">
+<meta property="og:description" content="Atlas answers questions from company documents with citations and never leaks a document a user may not see. Measured retrieval results and design decisions.">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://varunkm1099.github.io/projects/atlas.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f5d86'/%3E%3Cpath d='M14 18h9l9 24 9-24h9L37 48h-10z' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="project.css">
+</head>
+<body>
+<div class="shell">
+<aside class="side" aria-label="Projects">
+  <div class="side-top">
+    <a class="back" href="../index.html#projects">← <span lang="en">Portfolio</span><span lang="de">Portfolio</span></a>
+    <div class="lang" role="group" aria-label="Language / Sprache"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="de" aria-pressed="false">DE</button></div>
+  </div>
+  <h2><span lang="en">Projects</span><span lang="de">Projekte</span></h2>
+  <ul class="plist">
+    <li><a href="vision.html"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V4h3M21 7V4h-3M3 17v3h3M21 17v3h-3"/><path d="M7 9l5-2 5 3-2 6-6 1z" fill="#ffd84a" stroke="#ffd84a"/></svg></span><span><span class="pt"><span lang="en">Vision from CAD</span><span lang="de">Vision aus CAD</span><span class="now-dot" lang="en">now</span><span class="now-dot" lang="de">aktuell</span></span><span class="ps" lang="en">TRUMPF · part recognition</span><span class="ps" lang="de">TRUMPF · Bauteilerkennung</span></span></a></li><li><a href="helios.html"><span class="ic"><img src="../assets/projects/helios/thumb.jpg" alt=""></span><span><span class="pt"><span lang="en">Project Helios</span><span lang="de">Projekt Helios</span></span><span class="ps" lang="en">Cloud detection · DBU research</span><span class="ps" lang="de">Wolkenerkennung · DBU-Forschung</span></span></a></li><li><a href="atlas.html" aria-current="page"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h12v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 1h12"/><circle cx="12" cy="10" r="3" stroke="#ffd84a"/><path d="M14.2 12.2 16 14" stroke="#ffd84a"/></svg></span><span><span class="pt"><span lang="en">Atlas</span><span lang="de">Atlas</span></span><span class="ps" lang="en">RAG copilot with access control</span><span class="ps" lang="de">RAG-Copilot mit Zugriffsrechten</span></span></a></li><li><a href="whatsapp.html"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4.1A8 8 0 1 1 20 11.5z"/><path d="M9 10h6M9 13.5h4" stroke="#ffd84a"/></svg></span><span><span class="pt"><span lang="en">WhatsApp assistant</span><span lang="de">WhatsApp-Assistent</span></span><span class="ps" lang="en">Lead qualification & booking</span><span class="ps" lang="de">Lead-Qualifizierung & Buchung</span></span></a></li><li><a href="thesis.html"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="17" r="2.5" fill="#ffd84a" stroke="#ffd84a"/><path d="M8.3 8.3 10.8 15M15.9 7.6l-2.8 7.2M8.5 6.8l7-.6"/></svg></span><span><span class="pt"><span lang="en">Master's thesis</span><span lang="de">Masterarbeit</span></span><span class="ps" lang="en">Knowledge graphs · Dürr</span><span class="ps" lang="de">Knowledge Graphs · Dürr</span></span></a></li>
+    <li><a href="https://github.com/varunkm1099/Knowledge_graph---Neo4j" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3"/><path d="M17 15v6M14 18h6" stroke="#ffd84a"/></svg></span><span><span class="pt"><span lang="en">Knowledge-graph Q&amp;A</span><span lang="de">Knowledge-Graph-Q&amp;A</span></span><span class="ps">Neo4j · LLM → Cypher <span class="ext">↗ GitHub</span></span></span></a></li><li><a href="https://github.com/varunkm1099/Automated-OCR-Pipeline-Using-PaddleOCR-and-MMOCR" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7V4h3M20 7V4h-3M4 17v3h3M20 17v3h-3"/><path d="M8 9h8M8 12h8M8 15h5" stroke="#ffd84a"/></svg></span><span><span class="pt"><span lang="en">OCR pipeline</span><span lang="de">OCR-Pipeline</span></span><span class="ps">PaddleOCR vs MMOCR <span class="ext">↗ GitHub</span></span></span></a></li>
+  </ul>
+  <p class="side-foot"><span lang="en">Varun Kumar Mariserla · AI engineer</span><span lang="de">Varun Kumar Mariserla · AI Engineer</span></p>
+</aside>
+<main>
+<header class="p-hero">
+  <span class="kick" lang="en">Open-source project · LLMs &amp; RAG · 2026</span>
+  <span class="kick" lang="de">Open-Source-Projekt · LLMs &amp; RAG · 2026</span>
+  <h1>Atlas: <span lang="en">a knowledge copilot that never leaks a document</span><span lang="de">ein Wissens-Copilot, der kein Dokument preisgibt</span></h1>
+  <p class="lead" lang="en">Atlas answers employee questions from wikis, PDFs, Word files, diagrams and screenshots, always with citations, and only from documents the asking user may see. Every design choice is backed by a measured evaluation, and the whole stack runs on free resources.</p>
+  <p class="lead" lang="de">Atlas beantwortet Mitarbeiterfragen aus Wikis, PDFs, Word-Dateien, Diagrammen und Screenshots, immer mit Quellenangaben und nur aus Dokumenten, die die fragende Person sehen darf. Jede Designentscheidung ist durch eine gemessene Evaluation belegt, und der gesamte Stack läuft auf kostenlosen Ressourcen.</p>
+  <div class="btns"><a class="btn main" href="https://github.com/varunkm1099/atlas" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg><span lang="en">Code &amp; 14 design decisions</span><span lang="de">Code &amp; 14 Designentscheidungen</span></a></div>
+</header>
+
+<div class="stats">
+  <div class="stat"><b>0</b><span lang="en">permission leaks on access-denied questions</span><span lang="de">Berechtigungslecks bei gesperrten Fragen</span></div>
+  <div class="stat"><b lang="en">100%</b><b lang="de">100 %</b><span lang="en">correct refusals, at a 2.7% false-refusal rate</span><span lang="de">korrekte Ablehnungen, bei 2,7 % Fehlablehnungen</span></div>
+  <div class="stat"><b lang="en">1.000</b><b lang="de">1,000</b><span lang="en">hit@5 on a 45-question golden set</span><span lang="de">hit@5 auf einem Golden Set mit 45 Fragen</span></div>
+  <div class="stat"><b lang="en">0.926</b><b lang="de">0,926</b><span lang="en">MRR with hybrid search + reranker</span><span lang="de">MRR mit Hybrid-Suche + Reranker</span></div>
+</div>
+
+<section class="blk" style="margin-top:8px" aria-labelledby="fl-h">
+  <div class="blk-h">
+    <span class="n" lang="en">Follow one question</span><span class="n" lang="de">Eine Frage verfolgen</span>
+    <h2 id="fl-h" lang="en">Seven stages between a question and a cited answer</h2>
+    <h2 lang="de">Sieben Stufen zwischen Frage und belegter Antwort</h2>
+    <p lang="en">The agent is a LangGraph state machine. Pick a stage to see what it does.</p>
+    <p lang="de">Der Agent ist eine LangGraph-Zustandsmaschine. Wählen Sie eine Stufe, um zu sehen, was sie tut.</p>
+  </div>
+  <div class="flowx" id="flowx">
+    <div class="seg" role="group" aria-label="Pipeline stage">
+      <button type="button" data-i="0" aria-pressed="true"><span lang="en">1 Guard</span><span lang="de">1 Schutz</span></button>
+      <button type="button" data-i="1" aria-pressed="false"><span lang="en">2 Cache</span><span lang="de">2 Cache</span></button>
+      <button type="button" data-i="2" aria-pressed="false"><span lang="en">3 Plan</span><span lang="de">3 Planen</span></button>
+      <button type="button" data-i="3" aria-pressed="false"><span lang="en">4 Retrieve</span><span lang="de">4 Abrufen</span></button>
+      <button type="button" data-i="4" aria-pressed="false"><span lang="en">5 Rerank</span><span lang="de">5 Reranking</span></button>
+      <button type="button" data-i="5" aria-pressed="false"><span lang="en">6 Generate</span><span lang="de">6 Generieren</span></button>
+      <button type="button" data-i="6" aria-pressed="false"><span lang="en">7 Verify</span><span lang="de">7 Prüfen</span></button>
+    </div>
+    <div class="card flow-panel">
+      <div data-p="0"><h3 lang="en">Guardrails</h3><h3 lang="de">Guardrails</h3><p lang="en">Detects direct and indirect prompt injection before anything reaches a model. Personal data and secrets were already redacted at ingestion.</p><p lang="de">Erkennt direkte und indirekte Prompt-Injection, bevor etwas ein Modell erreicht. Personenbezogene Daten und Secrets wurden bereits bei der Ingestion geschwärzt.</p></div>
+      <div data-p="1" hidden><h3 lang="en">Semantic cache</h3><h3 lang="de">Semantischer Cache</h3><p lang="en">Similar questions get the cached answer, but the cache is scoped by access rights, so a cached answer never crosses a permission boundary.</p><p lang="de">Ähnliche Fragen erhalten die zwischengespeicherte Antwort, aber der Cache ist nach Zugriffsrechten getrennt: Eine Antwort überschreitet nie eine Berechtigungsgrenze.</p></div>
+      <div data-p="2" hidden><h3 lang="en">Plan</h3><h3 lang="de">Planen</h3><p lang="en">Routes the question, rewrites vague phrasing and splits multi-hop questions into sub-queries.</p><p lang="de">Leitet die Frage weiter, formuliert Unklares um und zerlegt Multi-Hop-Fragen in Teilabfragen.</p></div>
+      <div data-p="3" hidden><h3 lang="en">Hybrid retrieval with ACL filter</h3><h3 lang="de">Hybrid-Retrieval mit ACL-Filter</h3><p lang="en">Dense (bge-small), BM25 and CLIP image vectors, fused with reciprocal rank fusion inside Qdrant. Document permissions are a pre-filter in every query, not a check afterwards.</p><p lang="de">Dense (bge-small), BM25 und CLIP-Bildvektoren, in Qdrant per Reciprocal Rank Fusion kombiniert. Dokumentrechte sind ein Vorfilter in jeder Abfrage, keine nachträgliche Prüfung.</p></div>
+      <div data-p="4" hidden><h3 lang="en">Cross-encoder rerank</h3><h3 lang="de">Cross-Encoder-Reranking</h3><p lang="en">A small cross-encoder reorders the candidates. Its scores can be thresholded, which gives a refusal gate without any LLM call. If nothing is relevant, Atlas refuses and logs a knowledge gap.</p><p lang="de">Ein kleiner Cross-Encoder sortiert die Kandidaten neu. Seine Scores lassen sich mit Schwellwerten nutzen: ein Ablehnungs-Gate ohne LLM-Aufruf. Ist nichts relevant, lehnt Atlas ab und protokolliert eine Wissenslücke.</p></div>
+      <div data-p="5" hidden><h3 lang="en">Generate, streamed</h3><h3 lang="de">Generieren mit Streaming</h3><p lang="en">The answer streams over server-sent events, with images passed to the model as inputs. Without an API key, Atlas falls back to cited extractive passages.</p><p lang="de">Die Antwort wird per Server-Sent Events gestreamt, Bilder gehen als Eingaben an das Modell. Ohne API-Schlüssel antwortet Atlas mit zitierten Textauszügen.</p></div>
+      <div data-p="6" hidden><h3 lang="en">Verify citations</h3><h3 lang="de">Zitate prüfen</h3><p lang="en">Checks the answer's citations against the sources actually retrieved for this user.</p><p lang="de">Gleicht die Zitate der Antwort mit den Quellen ab, die für diese Person tatsächlich abgerufen wurden.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="blk" aria-labelledby="ev-h">
+  <div class="blk-h">
+    <span class="n" lang="en">Measured, reproducible</span><span class="n" lang="de">Gemessen, reproduzierbar</span>
+    <h2 id="ev-h" lang="en">What each retrieval stage adds</h2>
+    <h2 lang="de">Was jede Retrieval-Stufe bringt</h2>
+    <p lang="en">45 questions in 9 categories (factual, keyword, table, image, multi-hop, restricted, access-denied, unanswerable) over 96 documents with realistic hard negatives. Laptop CPU, no GPU. Reproducible with <code>make eval</code>.</p>
+    <p lang="de">45 Fragen in 9 Kategorien (Fakten, Schlüsselwörter, Tabellen, Bilder, Multi-Hop, eingeschränkt, gesperrt, unbeantwortbar) über 96 Dokumente mit realistischen Hard Negatives. Laptop-CPU, keine GPU. Reproduzierbar mit <code>make eval</code>.</p>
+  </div>
+  <div class="tbl-wrap">
+    <table class="tbl">
+      <thead><tr><th lang="en">Configuration</th><th lang="de">Konfiguration</th><th>hit@5</th><th>MRR</th><th lang="en">ACL leaks</th><th lang="de">ACL-Lecks</th><th lang="en">p50 latency</th><th lang="de">p50-Latenz</th></tr></thead>
+      <tbody>
+        <tr><td lang="en">Dense only</td><td lang="de">Nur Dense</td><td>0.919</td><td><span class="mbar"><i style="width:83.5%"></i></span>0.835</td><td>0</td><td>139 ms</td></tr>
+        <tr><td lang="en">BM25 only</td><td lang="de">Nur BM25</td><td>1.000</td><td><span class="mbar"><i style="width:90.3%"></i></span>0.903</td><td>0</td><td>118 ms</td></tr>
+        <tr><td>Hybrid (RRF)</td><td>1.000</td><td><span class="mbar"><i style="width:90.9%"></i></span>0.909</td><td>0</td><td>123 ms</td></tr>
+        <tr class="best"><td lang="en">Hybrid + reranker</td><td lang="de">Hybrid + Reranker</td><td>1.000</td><td><span class="mbar"><i style="width:92.6%"></i></span><b>0.926</b></td><td>0</td><td>2.06 s</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note" lang="en">The reranker costs about two seconds on a laptop CPU; that's the price of the calibrated refusal gate. MRR bars start at zero.</p>
+  <p class="note" lang="de">Der Reranker kostet auf einer Laptop-CPU etwa zwei Sekunden; das ist der Preis für das kalibrierte Ablehnungs-Gate. MRR-Balken beginnen bei null.</p>
+</section>
+
+<section class="blk" aria-labelledby="ls-h">
+  <div class="blk-h">
+    <span class="n" lang="en">What the numbers led to</span><span class="n" lang="de">Was die Zahlen bewirkt haben</span>
+    <h2 id="ls-h" lang="en">Four decisions the evaluation made for me</h2>
+    <h2 lang="de">Vier Entscheidungen, die die Evaluation für mich getroffen hat</h2>
+  </div>
+  <div class="methods">
+    <div class="card"><h3 lang="en">Hybrid beats dense</h3><h3 lang="de">Hybrid schlägt Dense</h3><p lang="en">Dense-only search missed exact identifiers like error codes; adding BM25 fixed every miss (hit@5 0.919 → 1.000).</p><p lang="de">Reine Vektorsuche verfehlte exakte Kennungen wie Fehlercodes; BM25 behob jeden Fehltreffer (hit@5 0,919 → 1,000).</p></div>
+    <div class="card"><h3 lang="en">A reranker calibrates</h3><h3 lang="de">Der Reranker kalibriert</h3><p lang="en">RRF ranks almost as well, but only a cross-encoder gives scores you can threshold: 100% correct refusals without an LLM call.</p><p lang="de">RRF rankt fast genauso gut, aber nur ein Cross-Encoder liefert Scores mit Schwellwert: 100 % korrekte Ablehnungen ohne LLM-Aufruf.</p></div>
+    <div class="card"><h3 lang="en">Bigger isn't better</h3><h3 lang="de">Größer ist nicht besser</h3><p lang="en">A 33M reranker beat a 278M one (MRR 0.926 vs 0.882) at a third of the latency.</p><p lang="de">Ein 33M-Reranker schlug ein 278M-Modell (MRR 0,926 vs. 0,882) bei einem Drittel der Latenz.</p></div>
+    <div class="card"><h3 lang="en">Images need OCR</h3><h3 lang="de">Bilder brauchen OCR</h3><p lang="en">CLIP alone couldn't find a label in a floor plan; local OCR fixed it. Once OCR was in, CLIP prefetch added no measurable gain on this set.</p><p lang="de">CLIP allein fand eine Beschriftung im Grundriss nicht; lokales OCR schon. Mit OCR brachte CLIP-Prefetch auf diesem Set keinen messbaren Gewinn.</p></div>
+  </div>
+</section>
+
+<section class="blk" aria-labelledby="ops-h">
+  <div class="blk-h">
+    <span class="n" lang="en">Built like a product</span><span class="n" lang="de">Gebaut wie ein Produkt</span>
+    <h2 id="ops-h" lang="en">The parts around the model</h2>
+    <h2 lang="de">Alles rund um das Modell</h2>
+  </div>
+  <div class="two">
+    <ul class="learn">
+      <li lang="en"><b>One command to run.</b> Docker Compose brings up the whole stack and is smoke-tested end to end in CI (27 checks).</li><li lang="de"><b>Ein Befehl zum Starten.</b> Docker Compose startet den gesamten Stack, in der CI Ende-zu-Ende geprüft (27 Checks).</li>
+      <li lang="en"><b>Quality gate in CI.</b> Retrieval metrics must stay above thresholds, or the build fails.</li><li lang="de"><b>Quality Gate in der CI.</b> Retrieval-Metriken müssen über Schwellwerten bleiben, sonst schlägt der Build fehl.</li>
+      <li lang="en"><b>Incremental ingestion.</b> A Postgres job queue (<code>SKIP LOCKED</code>); unchanged files are never re-embedded.</li><li lang="de"><b>Inkrementelle Ingestion.</b> Eine Postgres-Job-Queue (<code>SKIP LOCKED</code>); unveränderte Dateien werden nie neu eingebettet.</li>
+    </ul>
+    <ul class="learn">
+      <li lang="en"><b>Knowledge-gap clustering.</b> Refused questions are grouped so admins see what documentation is missing.</li><li lang="de"><b>Clustering von Wissenslücken.</b> Abgelehnte Fragen werden gruppiert, damit Admins sehen, welche Dokumentation fehlt.</li>
+      <li lang="en"><b>MCP server.</b> Claude Desktop, Cursor or other agents can search Atlas as the signed-in user, with the same ACLs and audit log.</li><li lang="de"><b>MCP-Server.</b> Claude Desktop, Cursor oder andere Agenten durchsuchen Atlas als angemeldete Person, mit denselben ACLs und Audit-Log.</li>
+      <li lang="en"><b>Observability.</b> Prometheus metrics and per-node traces of the agent.</li><li lang="de"><b>Observability.</b> Prometheus-Metriken und Traces je Agentenknoten.</li>
+    </ul>
+  </div>
+  <ul class="tags" style="margin-top:28px"><li>Python</li><li>FastAPI</li><li>LangGraph</li><li>Qdrant</li><li>BM25 + dense + CLIP</li><li>Cross-encoder</li><li>ONNX</li><li>OCR</li><li>PostgreSQL</li><li>React + TypeScript</li><li>MCP</li><li>Docker</li><li>GitHub Actions</li><li>Prometheus</li></ul>
+</section>
+
+<nav class="pn" aria-label="More projects">
+  <a href="helios.html"><small><span lang="en">← Previous</span><span lang="de">← Zurück</span></small><b><span lang="en">Project Helios</span><span lang="de">Projekt Helios</span></b></a>
+  <a class="nx" href="whatsapp.html"><small><span lang="en">Next →</span><span lang="de">Weiter →</span></small><b><span lang="en">WhatsApp assistant</span><span lang="de">WhatsApp-Assistent</span></b></a>
+</nav>
+<footer><span>© <span id="yr">2026</span> Varun Kumar Mariserla</span><a href="../index.html#contact"><span lang="en">Get in touch →</span><span lang="de">Kontakt aufnehmen →</span></a></footer>
+</main>
+</div>
+<script src="project.js"></script>
+<script>
+{
+  const box = document.getElementById('flowx');
+  const btns = box.querySelectorAll('.seg button'), panes = box.querySelectorAll('[data-p]');
+  box.querySelector('.seg').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    btns.forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    panes.forEach(p => { p.hidden = p.dataset.p !== b.dataset.i; });
+  });
+  // decimal comma in German for the results table (text nodes only)
+  const texts = [];
+  const walk = document.createTreeWalker(document.querySelector('.tbl tbody'), NodeFilter.SHOW_TEXT);
+  while (walk.nextNode()) if (/\d\.\d/.test(walk.currentNode.nodeValue)) texts.push([walk.currentNode, walk.currentNode.nodeValue]);
+  const fix = () => {
+    const de = document.documentElement.dataset.lang === 'de';
+    for (const [n, v] of texts) n.nodeValue = de ? v.replace(/(\d)\.(\d)/g, '$1,$2') : v;
+  };
+  document.addEventListener('langchange', fix); fix();
+}
+
+</script>
+</body>
+</html>

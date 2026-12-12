@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Varun Kumar Mariserla</title>
-<meta name="claude:search" content="Personal portfolio of an AI engineer with an English/German switch. Visitors read a featured computer-vision section with a schematic of part detection and CAD-based labelling, then projects (a permission-aware RAG copilot with measured retrieval results, a WhatsApp booking assistant with a chat demo, a knowledge-graph thesis), an experience timeline, skills, education and contact links, and download the CV. Clean white page with a large portrait, alpine-blue bands and yellow highlights, like a developer resume site.">
+<meta name="claude:search" content="Personal portfolio of an AI engineer with an English/German switch. Visitors read a featured computer-vision section with a schematic of part detection and CAD-based labelling, then projects (a permission-aware RAG copilot with measured retrieval results, a WhatsApp booking assistant with a chat demo, a knowledge-graph thesis), an experience timeline, skills, education and contact links, and download the CV. Each project opens its own page with a project sidebar, including an interactive cloud-detection case study. Clean white page with a large portrait, alpine-blue bands and yellow highlights, like a developer resume site.">
 <meta name="description" content="Varun Kumar Mariserla, AI engineer for computer vision, LLM agents and RAG. Projects, experience at TRUMPF and Dürr, CV download. English and German.">
 <meta property="og:title" content="Varun Kumar Mariserla, AI engineer">
 <meta property="og:description" content="Computer vision, LLM agents and RAG for industry. Projects, experience and CV.">
@@ -198,6 +198,9 @@ nav .links a:hover{color:var(--ink);background:var(--panel)}
 .proj .num small{display:block;font-size:13.5px;font-weight:600;color:var(--mut);letter-spacing:0;margin-top:6px;line-height:1.35}
 .proj .go{margin-top:auto;font-weight:700;color:var(--blue);text-decoration:none}
 .proj .go:hover{text-decoration:underline}
+.sky-img{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:radial-gradient(120% 90% at 50% 0%,#1c3349,#06090c);border-radius:12px;padding:12px}
+.sky-img img{border-radius:50%;aspect-ratio:1;object-fit:cover;width:100%}
+.road a{color:var(--yel);font-weight:700}
 
 /* experience */
 .span{margin-bottom:40px}
@@ -380,10 +383,12 @@ footer{padding:26px max(5vw,16px);border-top:1px solid var(--line);color:var(--m
       <div><b lang="en">Built to ship</b><b lang="de">Für den Einsatz gebaut</b><span lang="en">Integrated with software developers: object-oriented code, unit tests and CI in Azure DevOps.</span><span lang="de">Integration mit Softwareentwicklern: objektorientierter Code, Unit-Tests und CI in Azure DevOps.</span></div>
     </div>
 
+    <div class="btns" style="margin-top:26px"><a class="btn main" href="projects/vision.html"><span lang="en">Step through the pipeline</span><span lang="de">Pipeline Schritt für Schritt</span> →</a></div>
+
     <ol class="road" aria-label="Vision inspection track record">
       <li><b>2022 · Tata Advanced Systems</b><strong lang="en">Steel-surface defects</strong><strong lang="de">Stahloberflächendefekte</strong><span lang="en">U-Net segmentation in a machine-vision pipeline.</span><span lang="de">U-Net-Segmentierung in einer Machine-Vision-Pipeline.</span></li>
       <li><b>2023 · Agile Integrated Engineers</b><strong lang="en">Automated part inspection</strong><strong lang="de">Automatisierte Bauteilinspektion</strong><span lang="en">YOLOv8n detection + ResNet18 good/defect classification.</span><span lang="de">YOLOv8n-Erkennung + ResNet18-Gut/Schlecht-Klassifikation.</span></li>
-      <li><b>TH Rosenheim · DBU</b><strong lang="en">Cloud detection</strong><strong lang="de">Wolkenerkennung</strong><span lang="en">U-Net and DeepLabv3+ on all-sky-camera images.</span><span lang="de">U-Net und DeepLabv3+ auf All-Sky-Kamerabildern.</span></li>
+      <li><b>TH Rosenheim · DBU</b><strong lang="en">Cloud detection</strong><strong lang="de">Wolkenerkennung</strong><span lang="en">U-Net and DeepLabv3+ on all-sky-camera images. <a href="projects/helios.html">Explore →</a></span><span lang="de">U-Net und DeepLabv3+ auf All-Sky-Kamerabildern. <a href="projects/helios.html">Ansehen →</a></span></li>
       <li class="now"><b lang="en">2026 · TRUMPF · now</b><b lang="de">2026 · TRUMPF · aktuell</b><strong lang="en">Foundation models from CAD</strong><strong lang="de">Foundation Models aus CAD</strong><span lang="en">Synthetic data, auto-labels, sim-to-real.</span><span lang="de">Synthetische Daten, Auto-Labels, Sim-to-Real.</span></li>
     </ol>
   </div>
@@ -442,6 +447,7 @@ footer{padding:26px max(5vw,16px);border-top:1px solid var(--line);color:var(--m
         <li>Python</li><li>FastAPI</li><li>LangGraph</li><li>Qdrant</li><li>BM25 + dense + CLIP</li><li>Cross-encoder</li><li>OCR</li><li>PostgreSQL</li><li>React + TypeScript</li><li>MCP server</li><li>Docker</li><li>GitHub Actions</li>
       </ul>
       <div class="btns">
+        <a class="btn" href="projects/atlas.html"><span lang="en">Project page</span><span lang="de">Projektseite</span></a>
         <a class="btn main" href="https://github.com/varunkm1099/atlas" rel="noopener"><span lang="en">Code &amp; 14 design decisions</span><span lang="de">Code &amp; 14 Designentscheidungen</span> →</a>
       </div>
     </div>
@@ -470,6 +476,7 @@ footer{padding:26px max(5vw,16px);border-top:1px solid var(--line);color:var(--m
       <ul class="tags">
         <li>n8n (Docker)</li><li>WhatsApp Cloud API</li><li>Gemini + Groq</li><li>Google Calendar / Sheets / Gmail</li><li>OAuth2</li><li>JavaScript</li><li lang="en">88 unit tests</li><li lang="de">88 Unit-Tests</li>
       </ul>
+      <div class="btns"><a class="btn" href="projects/whatsapp.html"><span lang="en">How it works</span><span lang="de">So funktioniert es</span> →</a></div>
     </div>
 
     <div class="phone" aria-label="Example chat">
@@ -518,6 +525,7 @@ footer{padding:26px max(5vw,16px);border-top:1px solid var(--line);color:var(--m
     </div>
     <p class="conf" lang="en">The thesis is confidential to Dürr, so results and internals aren't published here. I'm happy to walk through the approach in an interview.</p>
     <p class="conf" lang="de">Die Arbeit unterliegt einem Sperrvermerk von Dürr; Ergebnisse und Details werden hier nicht veröffentlicht. Den Ansatz erläutere ich gern im Gespräch.</p>
+    <div class="btns" style="margin-top:22px"><a class="btn" href="projects/thesis.html"><span lang="en">Project page</span><span lang="de">Projektseite</span> →</a></div>
   </div>
 </section>
 
@@ -547,11 +555,13 @@ footer{padding:26px max(5vw,16px);border-top:1px solid var(--line);color:var(--m
         <p lang="en">LangChain, OpenAI, ChromaDB/FAISS and Sentence Transformers behind a Streamlit app with conversational memory.</p>
         <p lang="de">LangChain, OpenAI, ChromaDB/FAISS und Sentence Transformers hinter einer Streamlit-App mit Gesprächsgedächtnis.</p>
       </article>
-      <article class="proj">
-        <span class="meta" lang="en">Research project · funded by DBU</span><span class="meta" lang="de">Forschungsprojekt · gefördert von der DBU</span>
-        <h3 lang="en">Cloud detection for solar forecasting</h3><h3 lang="de">Wolkenerkennung für Solarprognosen</h3>
-        <p lang="en">Detecting and tracking clouds in all-sky-camera images to improve solar irradiance forecasts: colour-space thresholds, edge detection, U-Net and DeepLabv3+ in MATLAB.</p>
-        <p lang="de">Erkennung und Verfolgung von Wolken in All-Sky-Kamerabildern für bessere Solarstrahlungsprognosen: Farbraum-Schwellen, Kantenerkennung, U-Net und DeepLabv3+ in MATLAB.</p>
+      <article class="proj sky">
+        <a class="sky-img" href="projects/helios.html" aria-hidden="true" tabindex="-1"><img src="assets/projects/helios/pair1_in.jpg" alt="" loading="lazy" width="760" height="760"><img src="assets/projects/helios/pair1_out.jpg" alt="" loading="lazy" width="760" height="760"></a>
+        <span class="meta" lang="en">Research project · funded by DBU · interactive</span><span class="meta" lang="de">Forschungsprojekt · gefördert von der DBU · interaktiv</span>
+        <h3 lang="en">Project Helios: cloud detection for solar forecasting</h3><h3 lang="de">Projekt Helios: Wolkenerkennung für Solarprognosen</h3>
+        <p lang="en">Finding clouds in all-sky-camera images: colour thresholds, auto-labelling, U-Net and DeepLabv3+, cloud matching, and cloud-base height by triangulation.</p>
+        <p lang="de">Wolken in All-Sky-Kamerabildern finden: Farbschwellen, Auto-Labeling, U-Net und DeepLabv3+, Wolken-Matching und Wolkenbasishöhe per Triangulation.</p>
+        <a class="go" href="projects/helios.html"><span lang="en">Explore the project</span><span lang="de">Projekt ansehen</span> →</a>
       </article>
     </div>
   </div>
