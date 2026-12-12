@@ -20,7 +20,7 @@
 <link rel="alternate" hreflang="x-default" href="https://varunkm1099.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f7898'/%3E%3Cpath d='M14 18h9l9 24 9-24h9L37 48h-10z' fill='%23cfe8ec'/%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/menu.css?v=202612122016">
+<link rel="stylesheet" href="assets/menu.css?v=202612122019">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Varun Kumar Mariserla","jobTitle":"AI Engineer","url":"https://varunkm1099.github.io/","image":"https://varunkm1099.github.io/assets/headshot.jpg","email":"mailto:varunkumarmariserla@gmail.com","sameAs":["https://www.linkedin.com/in/varun-kumar-mariserla-6843201b6","https://github.com/varunkm1099"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Technische Hochschule Rosenheim"},{"@type":"CollegeOrUniversity","name":"JNTU Hyderabad"}],"knowsLanguage":["en","de"]}
 </script>
@@ -29,7 +29,7 @@
 @font-face{font-family:"Manrope";font-style:normal;font-weight:400 800;font-display:swap;src:url(assets/fonts/manrope-latin.woff2) format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 @font-face{font-family:"Manrope Fallback";src:local("Arial");size-adjust:99.7%;ascent-override:106.92%;descent-override:30.09%;line-gap-override:0%}
 :root{color-scheme:light;
-  --bg:#ffffff;--ink:#1c2a36;--mut:#56687a;--line:#e9eef3;--panel:#f6f9fb;--blue:#3a6a8f;--field:#f4f8fb;--band2:#f3f9f9;--tile:#6f93b0;--acc:#2e7480;--bline:rgba(28,42,54,.10);--yel:#dcf0f2;--on-yel:#1c2a36;
+  --bg:#ffffff;--ink:#1c2a36;--mut:#56687a;--line:#e9eef3;--panel:#f6f9fb;--blue:#2b6874;--field:#f4f8fb;--band2:#f3f9f9;--tile:#5b8d96;--acc:#2e7480;--bline:rgba(28,42,54,.10);--yel:#dcf0f2;--on-yel:#1c2a36;
   --f:"Manrope","Manrope Fallback","Segoe UI",system-ui,sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 @media(prefers-color-scheme:dark){:root[data-theme=dark]{--bg:#0f161d;--ink:#e3eaf0;--mut:#9fb0bf;--line:#233140;--panel:#16212b;--blue:#9cc2de;--field:#172532;--band2:#14222c;--tile:#2f5170;--acc:#8fcfd6;--bline:rgba(255,255,255,.13);--yel:#6aa6ae;--on-yel:#0f161d}}
@@ -48,7 +48,7 @@ p{margin:0}
 :focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
 .band{padding-block:clamp(48px,7vw,96px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .in{max-width:1180px;margin:0 auto}
-.lead{font-size:clamp(17px,1.6vw,19px);color:var(--mut);max-width:40em}
+.lead{font-size:clamp(17px,1.6vw,19px);color:var(--mut);max-width:34em}
 .kick{font-weight:700;color:var(--blue);font-size:15px;margin-bottom:10px;display:block}
 .head{display:grid;gap:12px;margin-bottom:40px;max-width:46rem}
 
@@ -119,19 +119,6 @@ nav.top .me{font-weight:800;text-decoration:none;margin-right:auto;white-space:n
 .feat .steps li{border-bottom-color:var(--bline)}
 .feat .steps li::before{background:var(--bg);color:var(--acc)}
 .feat .steps span{color:var(--mut)}
-.road{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:40px;padding:0;list-style:none}
-@media(max-width:860px){.road{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:480px){.road{grid-template-columns:1fr}}
-.road li{border-top:2px solid var(--bline);padding-top:12px;display:grid;gap:4px;align-content:start}
-.road b{font-size:15px;color:var(--mut)}
-.road strong{font-size:17px}
-.road span{font-size:14.5px;color:var(--mut)}
-.road li.now{border-top-color:var(--acc)}
-.road li.now b{color:var(--acc)}
-.rigor{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
-@media(max-width:860px){.rigor{grid-template-columns:1fr}}
-.rigor div{background:var(--bg);border:1px solid var(--bline);border-radius:14px;padding:14px 16px;font-size:15px;color:var(--mut)}
-.rigor b{display:block;color:var(--ink);font-size:16px;margin-bottom:2px}
 .steps{display:grid;gap:0;margin:0;padding:0;list-style:none;counter-reset:s}
 .steps li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
 .steps li::before{counter-increment:s;content:counter(s);width:30px;height:30px;border-radius:50%;background:var(--panel);display:grid;place-items:center;font-weight:800;font-size:14px;color:var(--blue)}
@@ -141,7 +128,6 @@ nav.top .me{font-weight:800;text-decoration:none;margin-right:auto;white-space:n
 
 /* thesis */
 .thesis{background:var(--panel)}
-.road a{color:var(--acc);font-weight:700}
 
 /* experience */
 .span{margin-bottom:40px}
@@ -203,6 +189,9 @@ footer{padding:26px max(5vw,16px);border-top:1px solid var(--line);color:var(--m
 
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 @media print{nav.top,.lang{display:none}}
+
+/* readable line length */
+.job ul,.job li{max-width:68ch}.about p{max-width:34em}.feat .steps span{max-width:30ch}
 </style>
 </head>
 <body class="rail-fixed">
@@ -313,21 +302,7 @@ footer{padding:26px max(5vw,16px);border-top:1px solid var(--line);color:var(--m
         <li><div><b lang="en">Prove it on real captures</b><b lang="de">An realen Aufnahmen beweisen</b><span lang="en">90 / 90 passed on an unseen part, steadier than a dedicated model (9.9 vs 17.3 µm jitter).</span><span lang="de">90 / 90 bestanden an einem unbekannten Teil, stabiler als ein dediziertes Modell (9,9 vs. 17,3 µm Jitter).</span></div></li>
       </ol>
     </div>
-
-    <div class="rigor">
-      <div><b lang="en">Experiments, not hunches</b><b lang="de">Experimente statt Bauchgefühl</b><span lang="en">Every recipe compared over three seeds; ablations showed pretrained weights are essential.</span><span lang="de">Jedes Rezept über drei Seeds verglichen; Ablationen zeigten, dass vortrainierte Gewichte entscheidend sind.</span></div>
-      <div><b lang="en">Found a hidden bug</b><b lang="de">Versteckten Fehler gefunden</b><span lang="en">Identical runs gave 11.0 and 19.5 µm; traced it to a library drawing a random number on import.</span><span lang="de">Identische Läufe ergaben 11,0 und 19,5 µm; Ursache: eine Bibliothek zieht beim Import eine Zufallszahl.</span></div>
-      <div><b lang="en">Built to ship</b><b lang="de">Für den Einsatz gebaut</b><span lang="en">Integrated with software developers: object-oriented code, unit tests and CI in Azure DevOps.</span><span lang="de">Integration mit Softwareentwicklern: objektorientierter Code, Unit-Tests und CI in Azure DevOps.</span></div>
-    </div>
-
     <div class="btns" style="margin-top:26px"><a class="btn main" href="projects/vision.html"><span lang="en">Explore the case study</span><span lang="de">Zur Fallstudie</span> →</a></div>
-
-    <ol class="road" aria-label="Vision inspection track record">
-      <li><b>2022 · Tata Advanced Systems</b><strong lang="en">Steel-surface defects</strong><strong lang="de">Stahloberflächendefekte</strong><span lang="en">U-Net segmentation in a machine-vision pipeline.</span><span lang="de">U-Net-Segmentierung in einer Machine-Vision-Pipeline.</span></li>
-      <li><b>2023 · Agile Integrated Engineers</b><strong lang="en">Automated part inspection</strong><strong lang="de">Automatisierte Bauteilinspektion</strong><span lang="en">YOLOv8n detection + ResNet18 good/defect classification.</span><span lang="de">YOLOv8n-Erkennung + ResNet18-Gut/Schlecht-Klassifikation.</span></li>
-      <li><b>2024/25 · TH Rosenheim · DBU</b><strong lang="en">Cloud detection</strong><strong lang="de">Wolkenerkennung</strong><span lang="en">U-Net and DeepLabv3+ on all-sky-camera images. <a href="projects/helios.html">Explore →</a></span><span lang="de">U-Net und DeepLabv3+ auf All-Sky-Kamerabildern. <a href="projects/helios.html">Ansehen →</a></span></li>
-      <li class="now"><b lang="en">2026 · TRUMPF · now</b><b lang="de">2026 · TRUMPF · aktuell</b><strong lang="en">Foundation models from CAD</strong><strong lang="de">Foundation Models aus CAD</strong><span lang="en">Auto-labels, 10 parts, 55-min adaptation.</span><span lang="de">Auto-Labels, 10 Teile, Anpassung in 55 min.</span></li>
-    </ol>
   </div>
 </section>
 
@@ -553,6 +528,6 @@ footer{padding:26px max(5vw,16px);border-top:1px solid var(--line);color:var(--m
   document.getElementById('yr').textContent = now.getFullYear();
 }
 </script>
-<script src="assets/menu.js?v=202612122016"></script>
+<script src="assets/menu.js?v=202612122019"></script>
 </body>
 </html>
