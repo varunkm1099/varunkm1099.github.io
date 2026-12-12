@@ -56,6 +56,11 @@
   <h1 lang="de">Ein Foundation Model, das jede Aussparung findet, ohne ein einziges handgezeichnetes Label</h1>
   <p class="lead" lang="en">An inspection station with up to eight cameras checks that every hole and slot of a formed sheet-metal part is present and in the right place. Until now each new part needed its own detector, trained on labelled images of that part. I built one YOLO detector trained on ten parts, with every training label generated from CAD. A new part is added with a 55-minute fine-tune on its rendered images only.</p>
   <p class="lead" lang="de">Eine Prüfstation mit bis zu acht Kameras kontrolliert, ob jedes Loch und jedes Langloch eines umgeformten Blechteils vorhanden ist und richtig sitzt. Bisher brauchte jedes neue Bauteil einen eigenen Detektor, trainiert auf gelabelten Bildern genau dieses Teils. Ich habe einen YOLO-Detektor auf zehn Bauteilen trainiert, dessen Trainingslabels vollständig aus dem CAD entstehen. Ein neues Bauteil kommt mit einem 55-minütigen Fine-Tuning auf seinen gerenderten Bildern hinzu.</p>
+  <figure class="beam-hero">
+    <img src="../assets/projects/vision/beam_render.jpg" width="1800" height="609" alt="Rendered cross-beam part with red boxes around its cutouts, generated automatically from CAD">
+    <figcaption class="cap" lang="en">Rendered image of a cross-beam part. The red boxes come straight from the CAD model; no human drew them.</figcaption>
+    <figcaption class="cap" lang="de">Gerendertes Bild eines Querträgers. Die roten Boxen stammen direkt aus dem CAD-Modell; kein Mensch hat sie gezeichnet.</figcaption>
+  </figure>
   <div class="stats">
     <div class="stat"><b>0</b><span lang="en">manual labels for 5,000 rendered training images</span><span lang="de">manuelle Labels für 5.000 gerenderte Trainingsbilder</span></div>
     <div class="stat"><b>90 / 90</b><span lang="en">real test captures passed on a part the model had never seen</span><span lang="de">reale Testaufnahmen bestanden, an einem Teil, das das Modell nie gesehen hatte</span></div>
@@ -102,7 +107,29 @@
   </div>
   <p class="lead" lang="en">Every camera of the station is calibrated and every part exists as CAD. So the position of each cutout in a rendered image can be computed exactly: labels become a by-product of rendering. Try it below. Switch cameras, render new lighting, and watch the boxes follow the geometry.</p>
   <p class="lead" lang="de">Jede Kamera der Station ist kalibriert, jedes Teil liegt als CAD vor. Damit lässt sich die Lage jeder Aussparung im gerenderten Bild exakt berechnen: Labels entstehen als Nebenprodukt des Renderings. Probieren Sie es aus: Kamera wechseln, neues Licht rendern und zusehen, wie die Boxen der Geometrie folgen.</p>
-  <div class="lab ann" style="margin-top:22px">
+  <div class="beam card" style="margin-top:22px">
+    <div class="beam-top">
+      <h3 lang="en">The real thing: one cross-beam, three images</h3><h3 lang="de">Echt: ein Querträger, drei Bilder</h3>
+      <div class="seg" id="beam-seg" role="group" aria-label="Image">
+        <button type="button" data-b="photo" aria-pressed="true"><span lang="en">Real photo</span><span lang="de">Reales Foto</span></button>
+        <button type="button" data-b="render" aria-pressed="false"><span lang="en">Render</span><span lang="de">Rendering</span></button>
+        <button type="button" data-b="mask" aria-pressed="false"><span lang="en">Mask</span><span lang="de">Maske</span></button>
+      </div>
+    </div>
+    <div class="beam-view">
+      <img data-b="photo" src="../assets/projects/vision/beam_photo.jpg" width="1800" height="632" alt="Real camera photo of the cross-beam in the inspection station, cutouts labelled by hand in green" loading="lazy">
+      <img data-b="render" src="../assets/projects/vision/beam_render.jpg" width="1800" height="609" alt="Rendered cross-beam with cutout boxes generated automatically from CAD in red" loading="lazy" hidden>
+      <img data-b="mask" src="../assets/projects/vision/beam_mask.jpg" width="1800" height="609" alt="Automatically generated part mask of the cross-beam with the same cutout boxes" loading="lazy" hidden>
+    </div>
+    <p class="beam-cap" data-b="photo" lang="en"><b style="color:#3ddc84">Green</b> · real camera photo with labels drawn by hand: the expensive kind.</p>
+    <p class="beam-cap" data-b="photo" lang="de"><b style="color:#3ddc84">Grün</b> · reales Kamerafoto mit von Hand gezeichneten Labels: die teure Variante.</p>
+    <p class="beam-cap" data-b="render" lang="en" hidden><b style="color:#ff5b5b">Red</b> · rendered image of the same part with labels generated automatically from CAD.</p>
+    <p class="beam-cap" data-b="render" lang="de" hidden><b style="color:#ff5b5b">Rot</b> · Rendering desselben Teils mit automatisch aus dem CAD erzeugten Labels.</p>
+    <p class="beam-cap" data-b="mask" lang="en" hidden>Automatically generated part mask with the same cutout boxes. Every rendered training image gets this for free.</p>
+    <p class="beam-cap" data-b="mask" lang="de" hidden>Automatisch erzeugte Bauteilmaske mit denselben Boxen. Jedes gerenderte Trainingsbild bekommt sie gratis dazu.</p>
+  </div>
+  <h3 style="margin-top:34px" lang="en">Try the idea yourself</h3><h3 style="margin-top:34px" lang="de">Die Idee selbst ausprobieren</h3>
+  <div class="lab ann" style="margin-top:14px">
     <figure style="margin:0">
       <canvas id="ann" width="720" height="450" role="img" aria-label="Simulated camera view of a bent sheet-metal part with automatically generated cutout boxes"></canvas>
       <figcaption class="cap" lang="en">Simplified simulation with a made-up part: the same projection maths as the real pipeline, not company data.</figcaption>
@@ -359,6 +386,14 @@
       t.textContent = de() ? t.dataset.en.replace(/(\d)\.(\d)/g, '$1,$2') : t.dataset.en;
     });
   };
+
+  /* ---------- cross-beam viewer ---------- */
+  const bs = document.getElementById('beam-seg');
+  if (bs) bs.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    bs.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    document.querySelectorAll('.beam [data-b]:not(button)').forEach(x => { x.hidden = x.dataset.b !== b.dataset.b; });
+  });
 
   /* ---------- automatic annotation demo ---------- */
   const cv = document.getElementById('ann');

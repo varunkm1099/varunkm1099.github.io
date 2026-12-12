@@ -313,3 +313,10 @@ footer{margin-top:40px;color:var(--mut);font-size:14px;display:flex;flex-wrap:wr
 .vz p+p,.vz p+h3,.vz div+h3,.vz .two+p{margin-top:12px}
 .vz h3+p{margin-top:6px}
 .vz .two>div>h3{margin-top:18px}
+.beam-hero{margin:26px 0 0}
+.beam-hero img,.beam-view img{width:100%;height:auto;display:block;border-radius:16px;background:#3a3a3a}
+.beam-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 18px;margin-bottom:14px}
+.beam-top h3{margin:0}
+.beam-view{aspect-ratio:1800/632;display:grid;place-items:center;background:#111;border-radius:16px;overflow:hidden}
+.beam-cap{margin-top:10px;font-size:15px;color:var(--mut)}
+.beam-cap[hidden],.beam-view img[hidden]{display:none!important}
