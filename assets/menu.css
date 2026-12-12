@@ -33,7 +33,7 @@
 .dr-sub a[aria-current=page]{background:var(--bg);border-color:var(--line);box-shadow:0 8px 24px -16px rgba(16,20,24,.45)}
 .dr-sub a[aria-current=page] .pt{color:var(--blue)}
 .dr-sub .all{display:flex;font-size:14px;font-weight:700;color:var(--blue);padding:6px 8px}
-.dr-sub .ic{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;overflow:hidden;background:var(--field,#2f5d86);color:#fff}
+.dr-sub .ic{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;overflow:hidden;background:var(--tile,#4f7898);color:#fff}
 .dr-sub .ic svg{width:20px;height:20px}
 .dr-sub .ic img{width:100%;height:100%;object-fit:cover}
 .dr-sub .pt{font-weight:700;font-size:14.5px;line-height:1.25;display:block}
