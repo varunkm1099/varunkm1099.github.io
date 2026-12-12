@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://varunkm1099.github.io/sitemap.xml

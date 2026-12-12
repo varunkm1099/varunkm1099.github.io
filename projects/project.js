@@ -8,6 +8,10 @@
     if (save) { try { localStorage.setItem('lang', l); } catch (e) {} }
     document.dispatchEvent(new CustomEvent('langchange', { detail: l }));
   };
+  if (new URLSearchParams(location.search).get('lang') === 'de') {
+    const c = document.querySelector('link[rel=canonical]'); if (c) c.href = c.href.split('?')[0] + '?lang=de';
+    const d = document.querySelector('meta[name=description]'); if (d && d.dataset.de) d.content = d.dataset.de;
+  }
   let start = 'en';
   try {
     const q = new URLSearchParams(location.search).get('lang');
