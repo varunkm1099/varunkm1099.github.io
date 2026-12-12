@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="en" data-title-en="Vision from CAD at TRUMPF · Varun Kumar Mariserla" data-title-de="Vision aus CAD bei TRUMPF · Varun Kumar Mariserla">
+<html lang="en" data-title-en="Foundation model for cutout detection at TRUMPF · Varun Kumar Mariserla" data-title-de="Foundation Model zur Aussparungserkennung bei TRUMPF · Varun Kumar Mariserla">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Vision from CAD at TRUMPF · Varun Kumar Mariserla</title>
-<meta name="description" content="Part recognition with YOLO and HRNet trained on synthetic CAD data, sim-to-real validation and reproducible experiments at TRUMPF.">
-<meta name="claude:search" content="Project page about computer vision for part recognition, with a schematic of detection box, keypoints and CAD outline, a stepper through the data pipeline and the engineering practices behind it.">
-<meta property="og:title" content="Vision from CAD at TRUMPF · Varun Kumar Mariserla">
-<meta property="og:description" content="Part recognition with YOLO and HRNet trained on synthetic CAD data, sim-to-real validation and reproducible experiments at TRUMPF.">
+<title>Foundation model for cutout detection at TRUMPF · Varun Kumar Mariserla</title>
+<meta name="description" content="One YOLO11 detector trained on ten sheet-metal parts with labels generated from CAD: 0 manual labels, 90/90 real captures passed on an unseen part, 55-minute adaptation to new parts.">
+<meta name="claude:search" content="Case study of an industrial computer-vision project: an interactive simulation of automatic CAD-based annotation with switchable cameras and part masks, synthetic part renders, a fine-tuning recipe table, charts of training curves, GPU time, per-cutout jitter and model generations, and a weight-blending slider.">
+<meta property="og:title" content="Foundation model for cutout detection at TRUMPF · Varun Kumar Mariserla">
+<meta property="og:description" content="One YOLO11 detector trained on ten sheet-metal parts with labels generated from CAD: 0 manual labels, 90/90 real captures passed on an unseen part, 55-minute adaptation to new parts.">
 <meta property="og:type" content="article">
 <link rel="canonical" href="https://varunkm1099.github.io/projects/vision.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f5d86'/%3E%3Cpath d='M14 18h9l9 24 9-24h9L37 48h-10z' fill='%23ffd84a'/%3E%3C/svg%3E">
@@ -32,7 +32,7 @@
         <button type="button" class="dr-toggle" aria-expanded="true" aria-controls="dr-proj"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span lang="en">Projects</span><span lang="de">Projekte</span> <span class="dr-count">7</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
         <ul class="dr-sub" id="dr-proj">
           <li><a class="all" href="../index.html#projects"><span lang="en">All work at a glance →</span><span lang="de">Alle Arbeiten im Überblick →</span></a></li>
-          <li><a href="vision.html" aria-current="page"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V4h3M21 7V4h-3M3 17v3h3M21 17v3h-3"/><path d="M7 9l5-2 5 3-2 6-6 1z" fill="#ffd84a" stroke="#ffd84a"/></svg></span><span><span class="pt"><span lang="en">Vision from CAD</span><span lang="de">Vision aus CAD</span><span class="now-dot" lang="en">now</span><span class="now-dot" lang="de">aktuell</span></span><span class="ps" lang="en">TRUMPF · part recognition</span><span class="ps" lang="de">TRUMPF · Bauteilerkennung</span></span></a></li><li><a href="helios.html"><span class="ic"><img src="../assets/projects/helios/thumb.jpg" alt=""></span><span><span class="pt"><span lang="en">Project Helios</span><span lang="de">Projekt Helios</span></span><span class="ps" lang="en">Cloud detection · DBU research</span><span class="ps" lang="de">Wolkenerkennung · DBU-Forschung</span></span></a></li><li><a href="atlas.html"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h12v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 1h12"/><circle cx="12" cy="10" r="3" stroke="#ffd84a"/><path d="M14.2 12.2 16 14" stroke="#ffd84a"/></svg></span><span><span class="pt"><span lang="en">Atlas</span><span lang="de">Atlas</span></span><span class="ps" lang="en">RAG copilot with access control</span><span class="ps" lang="de">RAG-Copilot mit Zugriffsrechten</span></span></a></li><li><a href="whatsapp.html"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4.1A8 8 0 1 1 20 11.5z"/><path d="M9 10h6M9 13.5h4" stroke="#ffd84a"/></svg></span><span><span class="pt"><span lang="en">WhatsApp assistant</span><span lang="de">WhatsApp-Assistent</span></span><span class="ps" lang="en">Lead qualification & booking</span><span class="ps" lang="de">Lead-Qualifizierung & Buchung</span></span></a></li><li><a href="thesis.html"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="17" r="2.5" fill="#ffd84a" stroke="#ffd84a"/><path d="M8.3 8.3 10.8 15M15.9 7.6l-2.8 7.2M8.5 6.8l7-.6"/></svg></span><span><span class="pt"><span lang="en">Master's thesis</span><span lang="de">Masterarbeit</span></span><span class="ps" lang="en">Knowledge graphs · Dürr</span><span class="ps" lang="de">Knowledge Graphs · Dürr</span></span></a></li><li><a href="https://github.com/varunkm1099/Knowledge_graph---Neo4j" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3"/><path d="M17 15v6M14 18h6" stroke="#ffd84a"/></svg></span><span><span class="pt"><span lang="en">Knowledge-graph Q&amp;A</span><span lang="de">Knowledge-Graph-Q&amp;A</span></span><span class="ps">Neo4j · LLM → Cypher <span class="ext">↗ GitHub</span></span></span></a></li><li><a href="https://github.com/varunkm1099/Automated-OCR-Pipeline-Using-PaddleOCR-and-MMOCR" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7V4h3M20 7V4h-3M4 17v3h3M20 17v3h-3"/><path d="M8 9h8M8 12h8M8 15h5" stroke="#ffd84a"/></svg></span><span><span class="pt"><span lang="en">OCR pipeline</span><span lang="de">OCR-Pipeline</span></span><span class="ps">PaddleOCR vs MMOCR <span class="ext">↗ GitHub</span></span></span></a></li>
+          <li><a href="vision.html" aria-current="page"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V4h3M21 7V4h-3M3 17v3h3M21 17v3h-3"/><path d="M7 9l5-2 5 3-2 6-6 1z" fill="#ffd84a" stroke="#ffd84a"/></svg></span><span><span class="pt"><span lang="en">Vision from CAD</span><span lang="de">Vision aus CAD</span><span class="now-dot" lang="en">now</span><span class="now-dot" lang="de">aktuell</span></span><span class="ps" lang="en">TRUMPF · cutout detection</span><span class="ps" lang="de">TRUMPF · Aussparungserkennung</span></span></a></li><li><a href="helios.html"><span class="ic"><img src="../assets/projects/helios/thumb.jpg" alt=""></span><span><span class="pt"><span lang="en">Project Helios</span><span lang="de">Projekt Helios</span></span><span class="ps" lang="en">Cloud detection · DBU research</span><span class="ps" lang="de">Wolkenerkennung · DBU-Forschung</span></span></a></li><li><a href="atlas.html"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h12v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 1h12"/><circle cx="12" cy="10" r="3" stroke="#ffd84a"/><path d="M14.2 12.2 16 14" stroke="#ffd84a"/></svg></span><span><span class="pt"><span lang="en">Atlas</span><span lang="de">Atlas</span></span><span class="ps" lang="en">RAG copilot with access control</span><span class="ps" lang="de">RAG-Copilot mit Zugriffsrechten</span></span></a></li><li><a href="whatsapp.html"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4.1A8 8 0 1 1 20 11.5z"/><path d="M9 10h6M9 13.5h4" stroke="#ffd84a"/></svg></span><span><span class="pt"><span lang="en">WhatsApp assistant</span><span lang="de">WhatsApp-Assistent</span></span><span class="ps" lang="en">Lead qualification & booking</span><span class="ps" lang="de">Lead-Qualifizierung & Buchung</span></span></a></li><li><a href="thesis.html"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="17" r="2.5" fill="#ffd84a" stroke="#ffd84a"/><path d="M8.3 8.3 10.8 15M15.9 7.6l-2.8 7.2M8.5 6.8l7-.6"/></svg></span><span><span class="pt"><span lang="en">Master's thesis</span><span lang="de">Masterarbeit</span></span><span class="ps" lang="en">Knowledge graphs · Dürr</span><span class="ps" lang="de">Knowledge Graphs · Dürr</span></span></a></li><li><a href="https://github.com/varunkm1099/Knowledge_graph---Neo4j" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3"/><path d="M17 15v6M14 18h6" stroke="#ffd84a"/></svg></span><span><span class="pt"><span lang="en">Knowledge-graph Q&amp;A</span><span lang="de">Knowledge-Graph-Q&amp;A</span></span><span class="ps">Neo4j · LLM → Cypher <span class="ext">↗ GitHub</span></span></span></a></li><li><a href="https://github.com/varunkm1099/Automated-OCR-Pipeline-Using-PaddleOCR-and-MMOCR" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7V4h3M20 7V4h-3M4 17v3h3M20 17v3h-3"/><path d="M8 9h8M8 12h8M8 15h5" stroke="#ffd84a"/></svg></span><span><span class="pt"><span lang="en">OCR pipeline</span><span lang="de">OCR-Pipeline</span></span><span class="ps">PaddleOCR vs MMOCR <span class="ext">↗ GitHub</span></span></span></a></li>
         </ul>
       </li>
       <li><a href="../index.html#experience"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/></svg><span lang="en">Experience</span><span lang="de">Erfahrung</span></a></li><li><a href="../index.html#skills"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.6 5.3 5.9.9-4.2 4.1 1 5.8L12 16.3 6.7 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg><span lang="en">Skills</span><span lang="de">Skills</span></a></li><li><a href="../index.html#education"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9 12 4l10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg><span lang="en">Education</span><span lang="de">Bildung</span></a></li><li><a href="../index.html#about"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg><span lang="en">About me</span><span lang="de">Über mich</span></a></li><li><a href="../index.html#contact"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span lang="en">Contact</span><span lang="de">Kontakt</span></a></li>
@@ -51,86 +51,269 @@
 <header class="topbar"><button type="button" class="menu-btn" aria-controls="drawer" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg><span lang="en">Menu</span><span lang="de">Menü</span></button><span class="tb-title"><span lang="en">Vision from CAD</span><span lang="de">Vision aus CAD</span></span><div class="lang" role="group" aria-label="Language / Sprache"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="de" aria-pressed="false">DE</button></div></header>
 <main>
 <header class="p-hero">
-  <span class="kick" lang="en">Now at TRUMPF · ML &amp; computer vision intern · since 09/2026</span>
-  <span class="kick" lang="de">Aktuell bei TRUMPF · Praktikant ML &amp; Computer Vision · seit 09/2026</span>
-  <h1 lang="en">Recognising parts on the machine, with labels generated from CAD</h1>
-  <h1 lang="de">Bauteile an der Maschine erkennen, mit Labels direkt aus dem CAD</h1>
-  <p class="lead" lang="en">I build and validate machine-learning and computer-vision pipelines for camera-based process monitoring, quality assurance and part recognition in laser processing. The bottleneck is labelled data, so labels come from CAD geometry projected into camera images, and training sets mix synthetic renderings with a few real captures.</p>
-  <p class="lead" lang="de">Ich entwickle und validiere ML- und Computer-Vision-Pipelines für kamerabasierte Prozessüberwachung, Qualitätssicherung und Bauteilerkennung in der Lasermaterialbearbeitung. Der Engpass sind gelabelte Daten: Darum entstehen Labels durch Projektion von CAD-Geometrie in Kamerabilder, und Trainingsdaten kombinieren synthetische Renderings mit wenigen realen Aufnahmen.</p>
-  <ul class="facts">
-    <li><span lang="en"><b>Models:</b> YOLO detection, HRNet keypoints</span><span lang="de"><b>Modelle:</b> YOLO-Detektion, HRNet-Keypoints</span></li>
-    <li><span lang="en"><b>Data:</b> Blender scenes from CAD, real captures</span><span lang="de"><b>Daten:</b> Blender-Szenen aus CAD, reale Aufnahmen</span></li>
-    <li><span lang="en"><b>Stack:</b> Python, PyTorch, TensorFlow, Azure DevOps</span><span lang="de"><b>Stack:</b> Python, PyTorch, TensorFlow, Azure DevOps</span></li>
-  </ul>
+  <span class="kick" lang="en">TRUMPF · ML &amp; computer vision intern · since 09/2026</span>
+  <span class="kick" lang="de">TRUMPF · Praktikant ML &amp; Computer Vision · seit 09/2026</span>
+  <h1 lang="en">A foundation model that finds every cutout, trained without one hand-drawn label</h1>
+  <h1 lang="de">Ein Foundation Model, das jede Aussparung findet, ohne ein einziges handgezeichnetes Label</h1>
+  <p class="lead" lang="en">An inspection station with up to eight cameras checks that every hole and slot of a formed sheet-metal part is present and in the right place. Until now each new part needed its own detector, trained on labelled images of that part. I built one YOLO detector trained on ten parts, with every training label generated from CAD. A new part is added with a 55-minute fine-tune on its rendered images only.</p>
+  <p class="lead" lang="de">Eine Prüfstation mit bis zu acht Kameras kontrolliert, ob jedes Loch und jedes Langloch eines umgeformten Blechteils vorhanden ist und richtig sitzt. Bisher brauchte jedes neue Bauteil einen eigenen Detektor, trainiert auf gelabelten Bildern genau dieses Teils. Ich habe einen YOLO-Detektor auf zehn Bauteilen trainiert, dessen Trainingslabels vollständig aus dem CAD entstehen. Ein neues Bauteil kommt mit einem 55-minütigen Fine-Tuning auf seinen gerenderten Bildern hinzu.</p>
+  <div class="stats">
+    <div class="stat"><b>0</b><span lang="en">manual labels for 5,000 rendered training images</span><span lang="de">manuelle Labels für 5.000 gerenderte Trainingsbilder</span></div>
+    <div class="stat"><b>90 / 90</b><span lang="en">real test captures passed on a part the model had never seen</span><span lang="de">reale Testaufnahmen bestanden, an einem Teil, das das Modell nie gesehen hatte</span></div>
+    <div class="stat"><b>11×</b><span lang="en">faster to adapt to a new part: 55 min instead of 10.5 h</span><span lang="de">schneller auf ein neues Teil angepasst: 55 min statt 10,5 h</span></div>
+    <div class="stat"><b lang="en">−43 %</b><b lang="de">−43 %</b><span lang="en">detector jitter vs. a model trained only for that part (9.9 vs 17.3 µm)</span><span lang="de">Detektor-Jitter ggü. einem nur für dieses Teil trainierten Modell (9,9 vs. 17,3 µm)</span></div>
+  </div>
+  <nav class="toc" aria-label="On this page">
+    <a href="#labels" lang="en">Labels from CAD</a><a href="#labels" lang="de">Labels aus CAD</a>
+    <a href="#data" lang="en">Training data</a><a href="#data" lang="de">Trainingsdaten</a>
+    <a href="#train" lang="en">Foundation training</a><a href="#train" lang="de">Foundation-Training</a>
+    <a href="#adapt" lang="en">55-minute fine-tune</a><a href="#adapt" lang="de">Fine-Tuning in 55 min</a>
+    <a href="#results" lang="en">Results</a><a href="#results" lang="de">Ergebnisse</a>
+    <a href="#path" lang="en">How I got there</a><a href="#path" lang="de">Der Weg dahin</a>
+  </nav>
 </header>
 
-<section class="blk" style="margin-top:0;padding-top:0;border-top:0" aria-labelledby="pipe-h">
+<section class="blk vz" id="problem" aria-labelledby="pr-h">
   <div class="blk-h">
-    <span class="n" lang="en">Step through the pipeline</span><span class="n" lang="de">Die Pipeline Schritt für Schritt</span>
-    <h2 id="pipe-h" lang="en">From a CAD file to a model that works on real images</h2>
-    <h2 lang="de">Von der CAD-Datei zum Modell, das auf echten Bildern funktioniert</h2>
+    <span class="n" lang="en">01 · Problem</span><span class="n" lang="de">01 · Problem</span>
+    <h2 id="pr-h" lang="en">One detector per part does not scale</h2>
+    <h2 lang="de">Ein Detektor pro Bauteil skaliert nicht</h2>
   </div>
-  <div class="two wide-l" style="align-items:center">
-    <figure class="scene" style="margin:0">
-      <svg id="scene" viewBox="0 0 520 390" role="img" aria-labelledby="sc-t" style="width:100%;height:auto;display:block;border-radius:20px;box-shadow:0 30px 60px -30px rgba(0,0,0,.55)">
-        <title id="sc-t">Schematic: a camera view of a sheet-metal part with its detection box, keypoints and projected CAD outline</title>
-        <defs>
-          <linearGradient id="tbl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26323d"/><stop offset="1" stop-color="#151d25"/></linearGradient>
-          <linearGradient id="met" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6ebef"/><stop offset="1" stop-color="#9aa7b3"/></linearGradient>
-          <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 .55 0"/></filter>
-        </defs>
-        <rect width="520" height="390" fill="url(#tbl)"/>
-        <g stroke="#3a4753" stroke-width="6"><path d="M40 0V390M95 0V390M150 0V390M205 0V390M260 0V390M315 0V390M370 0V390M425 0V390M480 0V390"/></g>
-        <g stroke="#56636f" stroke-width="2" opacity=".6"><path d="M40 0V390M95 0V390M150 0V390M205 0V390M260 0V390M315 0V390M370 0V390M425 0V390M480 0V390" stroke-dasharray="3 9"/></g>
-        <g id="part">
-          <path d="M138 128 L372 112 L384 176 L268 186 L282 300 L196 306 Z" fill="#0b1117" opacity=".55" transform="translate(10 12)"/>
-          <path d="M138 128 L372 112 L384 176 L268 186 L282 300 L196 306 Z" fill="url(#met)" stroke="#f5f7f9" stroke-width="1.5"/>
-          <path d="M138 128 L372 112 L376 132 L142 148 Z" fill="#fff" opacity=".35"/>
-          <circle cx="180" cy="150" r="11" fill="#1a232c"/><circle cx="330" cy="140" r="11" fill="#1a232c"/>
-          <circle cx="236" cy="268" r="13" fill="#1a232c"/><rect x="214" y="190" width="38" height="16" rx="8" fill="#1a232c"/>
-        </g>
-        <g class="ly" data-s="2 3 4 5"><path d="M141 124 L374 108 L387 173 L271 183 L285 297 L199 303 Z" fill="none" stroke="#5fd3ff" stroke-width="2" stroke-dasharray="7 5"/></g>
-        <g class="ly" data-s="3 4 5"><rect x="122" y="96" width="282" height="226" fill="none" stroke="#ffd84a" stroke-width="3"/><rect x="122" y="72" width="104" height="24" fill="#ffd84a"/><text x="130" y="89" font-family="Manrope,Segoe UI,sans-serif" font-size="14" font-weight="700" fill="#101418">part · YOLO</text></g>
-        <g class="ly" data-s="3 4 5">
-          <g stroke="#ff5fa2" stroke-width="2" fill="none" opacity=".9"><path d="M138 128 L372 112 L384 176 L268 186 L282 300 L196 306 Z"/></g>
-          <g fill="#ff5fa2" stroke="#fff" stroke-width="2"><circle cx="138" cy="128" r="6"/><circle cx="372" cy="112" r="6"/><circle cx="384" cy="176" r="6"/><circle cx="268" cy="186" r="6"/><circle cx="282" cy="300" r="6"/><circle cx="196" cy="306" r="6"/></g>
-        </g>
-        <rect class="ly" data-s="5" width="520" height="390" filter="url(#grain)" opacity=".5"/>
-        <g font-family="Manrope,Segoe UI,sans-serif" font-size="13.5" font-weight="700">
-          <g class="ly" data-s="1"><rect x="300" y="256" width="150" height="24" rx="6" fill="#101418" opacity=".85"/><text x="309" y="273" fill="#fff">Blender render</text></g>
-          <g class="ly" data-s="2 3 4 5"><rect x="300" y="256" width="196" height="24" rx="6" fill="#101418" opacity=".85"/><text x="309" y="273" fill="#5fd3ff">CAD outline → pixel labels</text></g>
-          <g class="ly" data-s="3 4 5"><rect x="300" y="226" width="150" height="24" rx="6" fill="#101418" opacity=".85"/><text x="309" y="243" fill="#ff8cc0">keypoints · HRNet</text></g>
-          <g class="ly" data-s="4"><rect x="16" y="330" width="166" height="26" rx="13" fill="#ffd84a"/><text x="30" y="348" fill="#101418">unseen part · fine-tune</text></g>
-          <g class="ly" data-s="5"><rect x="16" y="330" width="150" height="26" rx="13" fill="#ffd84a"/><text x="30" y="348" fill="#101418">real camera image</text></g>
-        </g>
-        <g stroke="#fff" stroke-width="3" fill="none" opacity=".75"><path d="M16 44V16H44M476 16H504V44M504 346V374H476M44 374H16V346"/></g>
-      </svg>
-      <figcaption class="cap" lang="en">Schematic drawing, not company data.</figcaption>
-      <figcaption class="cap" lang="de">Schematische Darstellung, keine Firmendaten.</figcaption>
-    </figure>
-    <ol class="steps vsteps" id="vsteps">
-      <li><button type="button" data-s="1" aria-pressed="true"><b lang="en">CAD to scene</b><b lang="de">Vom CAD zur Szene</b><span lang="en">CAD-based image generation and 3D scenes in Blender.</span><span lang="de">CAD-basierte Bilddatengenerierung und 3D-Szenen in Blender.</span></button></li>
-      <li><button type="button" data-s="2" aria-pressed="false"><b lang="en">Labels from CAD</b><b lang="de">Labels aus dem CAD</b><span lang="en">(Semi-)automated annotation: CAD geometry projected into camera images gives pixel-accurate labels.</span><span lang="de">(Semi-)automatisierte Annotation: In Kamerabilder projizierte CAD-Geometrie liefert pixelgenaue Labels.</span></button></li>
-      <li><button type="button" data-s="3" aria-pressed="false"><b lang="en">Train a foundation model</b><b lang="de">Foundation Model trainieren</b><span lang="en">Object detection (YOLO) and keypoint estimation (HRNet) on 9 CAD-based parts, in PyTorch and TensorFlow on GPU.</span><span lang="de">Objekterkennung (YOLO) und Keypoint-Estimation (HRNet) auf 9 CAD-basierten Bauteilen, mit PyTorch und TensorFlow auf GPU.</span></button></li>
-      <li><button type="button" data-s="4" aria-pressed="false"><b lang="en">Adapt to new parts</b><b lang="de">Auf neue Bauteile übertragen</b><span lang="en">Fine-tuning on parts the model has never seen.</span><span lang="de">Fine-Tuning auf Bauteile, die das Modell nie gesehen hat.</span></button></li>
-      <li><button type="button" data-s="5" aria-pressed="false"><b lang="en">Prove it on real images</b><b lang="de">An echten Bildern beweisen</b><span lang="en">Sim-to-real validation on real captures from several machines, with automated validation reports.</span><span lang="de">Sim-to-Real-Validierung an realen Aufnahmen mehrerer Maschinen, mit automatisierten Validierungsreports.</span></button></li>
-    </ol>
+  <div class="two">
+    <div>
+      <p lang="en">The station photographs each formed part from several calibrated cameras and measures every cutout: is it there, is it in the right position, is a slug (the punched-out piece) still stuck in it? Behind the measurement sits an object detector that has to find each cutout in every camera view.</p>
+      <p lang="de">Die Station fotografiert jedes umgeformte Teil aus mehreren kalibrierten Kameras und vermisst jede Aussparung: Ist sie da, sitzt sie richtig, steckt noch ein Butzen (das ausgestanzte Stück) darin? Hinter der Messung steht ein Objektdetektor, der jede Aussparung in jeder Kameraansicht finden muss.</p>
+      <p lang="en"><b>Goal:</b> one model that already knows what cutouts in sheet metal look like, trained once on many parts with automatic labels, and adapted to a new part quickly, without any hand-labelled image of that part.</p>
+      <p lang="de"><b>Ziel:</b> ein Modell, das schon weiß, wie Aussparungen in Blech aussehen, einmal auf vielen Teilen mit automatischen Labels trainiert und schnell an ein neues Teil angepasst, ohne ein einziges handgelabeltes Bild davon.</p>
+    </div>
+    <ul class="learn">
+      <li lang="en"><b>Labelled data.</b> Every cutout in every image must be marked. Real photos are labelled by hand, and even renders needed a labelling pipeline per part.</li>
+      <li lang="de"><b>Gelabelte Daten.</b> Jede Aussparung in jedem Bild muss markiert sein. Reale Fotos werden von Hand gelabelt, und selbst Renderings brauchten pro Teil eine eigene Label-Pipeline.</li>
+      <li lang="en"><b>Training time.</b> A per-part detector, or a 200-epoch fine-tune of a generic one, took about <b>10.5 GPU hours</b> per part.</li>
+      <li lang="de"><b>Trainingszeit.</b> Ein Detektor pro Teil oder ein 200-Epochen-Fine-Tuning eines generischen Modells kostete rund <b>10,5 GPU-Stunden</b> pro Teil.</li>
+    </ul>
   </div>
 </section>
 
-<section class="blk" aria-labelledby="rig-h">
+<section class="blk vz" id="labels" aria-labelledby="lb-h">
   <div class="blk-h">
-    <span class="n" lang="en">How I work</span><span class="n" lang="de">Arbeitsweise</span>
-    <h2 id="rig-h" lang="en">Experiments you can repeat, code others can ship</h2>
-    <h2 lang="de">Wiederholbare Experimente, Code für den Einsatz</h2>
+    <span class="n" lang="en">02 · Automatic annotation</span><span class="n" lang="de">02 · Automatische Annotation</span>
+    <h2 id="lb-h" lang="en">If you know the geometry and the camera, the labels are free</h2>
+    <h2 lang="de">Wer Geometrie und Kamera kennt, bekommt die Labels geschenkt</h2>
   </div>
-  <div class="methods" style="grid-template-columns:repeat(3,minmax(0,1fr))">
-    <div class="card"><h3 lang="en">Experiments, not hunches</h3><h3 lang="de">Experimente statt Bauchgefühl</h3><p lang="en">Multi-seed comparisons of backbone initialisation, layer freezing and learning-rate warm-up, so a gain is a gain and not a lucky seed.</p><p lang="de">Multi-Seed-Vergleiche zu Backbone-Initialisierung, Layer Freezing und Learning-Rate-Warmup, damit ein Gewinn ein Gewinn ist und kein glücklicher Seed.</p></div>
-    <div class="card"><h3 lang="en">Found a hidden bug</h3><h3 lang="de">Versteckten Fehler gefunden</h3><p lang="en">Uncovered non-determinism in the data augmentation while comparing runs: identical settings should give identical data.</p><p lang="de">Nichtdeterminismus in der Datenaugmentation beim Vergleich von Läufen aufgedeckt: Gleiche Einstellungen müssen gleiche Daten liefern.</p></div>
-    <div class="card"><h3 lang="en">Built to ship</h3><h3 lang="de">Für den Einsatz gebaut</h3><p lang="en">Integrated with software developers: object-oriented code, unit tests and CI in Azure DevOps.</p><p lang="de">Integration mit Softwareentwicklern: objektorientierter Code, Unit-Tests und CI in Azure DevOps.</p></div>
+  <p class="lead" lang="en">Every camera of the station is calibrated and every part exists as CAD. So the position of each cutout in a rendered image can be computed exactly: labels become a by-product of rendering. Try it below. Switch cameras, render new lighting, and watch the boxes follow the geometry.</p>
+  <p class="lead" lang="de">Jede Kamera der Station ist kalibriert, jedes Teil liegt als CAD vor. Damit lässt sich die Lage jeder Aussparung im gerenderten Bild exakt berechnen: Labels entstehen als Nebenprodukt des Renderings. Probieren Sie es aus: Kamera wechseln, neues Licht rendern und zusehen, wie die Boxen der Geometrie folgen.</p>
+  <div class="lab ann" style="margin-top:22px">
+    <figure style="margin:0">
+      <canvas id="ann" width="720" height="450" role="img" aria-label="Simulated camera view of a bent sheet-metal part with automatically generated cutout boxes"></canvas>
+      <figcaption class="cap" lang="en">Simplified simulation with a made-up part: the same projection maths as the real pipeline, not company data.</figcaption>
+      <figcaption class="cap" lang="de">Vereinfachte Simulation mit einem erfundenen Teil: dieselbe Projektionsmathematik wie die echte Pipeline, keine Firmendaten.</figcaption>
+    </figure>
+    <div class="ctls">
+      <div class="ctl"><span style="font-weight:700;font-size:14.5px"><span lang="en">Camera</span><span lang="de">Kamera</span></span>
+        <div class="seg" id="ann-cam" role="group" aria-label="Camera"><button type="button" data-c="0" aria-pressed="true">1</button><button type="button" data-c="1" aria-pressed="false">2</button><button type="button" data-c="2" aria-pressed="false">3</button><button type="button" data-c="3" aria-pressed="false">4</button><button type="button" data-c="4" aria-pressed="false">5</button></div></div>
+      <div class="ctl"><span style="font-weight:700;font-size:14.5px"><span lang="en">View</span><span lang="de">Ansicht</span></span>
+        <div class="seg" id="ann-view" role="group" aria-label="View"><button type="button" data-v="img" aria-pressed="true"><span lang="en">Render + labels</span><span lang="de">Render + Labels</span></button><button type="button" data-v="mask" aria-pressed="false"><span lang="en">Part mask</span><span lang="de">Bauteilmaske</span></button><button type="button" data-v="raw" aria-pressed="false"><span lang="en">Render only</span><span lang="de">Nur Render</span></button></div></div>
+      <button type="button" class="btn" id="ann-new" style="justify-self:start"><span lang="en">↻ Render with new light</span><span lang="de">↻ Mit neuem Licht rendern</span></button>
+      <div class="meter"><b id="ann-n">0</b><span lang="en">labels in this view, none drawn by hand</span><span lang="de">Labels in dieser Ansicht, keines von Hand</span></div>
+      <p class="hint" id="ann-hint-en" lang="en"></p>
+      <p class="hint" id="ann-hint-de" lang="de"></p>
+      <pre class="yolo" id="ann-txt" aria-label="Generated YOLO label file"></pre>
+    </div>
   </div>
-  <p class="note" lang="en">This page stays at the level of my CV: no company images, data or results are shown. I'm happy to talk through the approach in an interview.</p>
-  <p class="note" lang="de">Diese Seite bleibt auf dem Niveau meines Lebenslaufs: Es werden keine Firmenbilder, -daten oder -ergebnisse gezeigt. Den Ansatz erläutere ich gern im Gespräch.</p>
+  <ol class="steps flow5">
+    <li><div><b lang="en">CAD + cameras</b><b lang="de">CAD + Kameras</b><span lang="en">Part geometry and the calibrated camera model of the station.</span><span lang="de">Bauteilgeometrie und das kalibrierte Kameramodell der Station.</span></div></li>
+    <li><div><b lang="en">Rendering</b><b lang="de">Rendering</b><span lang="en">Photo-realistic images with varied light, backgrounds and noise.</span><span lang="de">Fotorealistische Bilder mit variiertem Licht, Hintergrund und Rauschen.</span></div></li>
+    <li class="hl"><div><b lang="en">Automatic labels</b><b lang="de">Automatische Labels</b><span lang="en">Cutout outlines projected into every image.</span><span lang="de">Konturen der Aussparungen in jedes Bild projiziert.</span></div></li>
+    <li><div><b lang="en">Foundation model</b><b lang="de">Foundation Model</b><span lang="en">YOLO11m, trained once on ten parts.</span><span lang="de">YOLO11m, einmal auf zehn Bauteilen trainiert.</span></div></li>
+    <li><div><b lang="en">New part</b><b lang="de">Neues Bauteil</b><span lang="en">20-epoch fine-tune on its renders, then validation on real images.</span><span lang="de">Fine-Tuning über 20 Epochen auf seinen Renderings, dann Validierung an echten Bildern.</span></div></li>
+  </ol>
+  <p class="note" lang="en">Steps 1–3 replace manual labelling, step 4 happens once, step 5 repeats for every new part.</p>
+  <p class="note" lang="de">Schritte 1–3 ersetzen das manuelle Labeln, Schritt 4 passiert einmal, Schritt 5 für jedes neue Teil.</p>
+</section>
+
+<section class="blk vz" id="data" aria-labelledby="dt-h">
+  <div class="blk-h">
+    <span class="n" lang="en">03 · Training data</span><span class="n" lang="de">03 · Trainingsdaten</span>
+    <h2 id="dt-h" lang="en">Ten parts, 85 % rendered, and half of them invented</h2>
+    <h2 lang="de">Zehn Teile, 85 % gerendert, und die Hälfte davon erfunden</h2>
+  </div>
+  <div class="two">
+    <div>
+      <p lang="en">The final foundation model saw five real production parts (beams, a pillar and other formed parts) and five synthetic parts I generated for variety. For each part, 500 images were rendered from five top cameras; about 900 hand-labelled real photos from eight parts were added. That is 85 % renders and 15 % real photos, within the range the literature recommends for synthetic-to-real training.</p>
+      <p lang="de">Das finale Foundation Model sah fünf reale Serienteile (Träger, eine Säule und weitere Umformteile) und fünf synthetische Teile, die ich für mehr Vielfalt erzeugt habe. Pro Teil wurden 500 Bilder aus fünf Top-Kameras gerendert; dazu kamen rund 900 handgelabelte reale Fotos von acht Teilen. Das sind 85 % Renderings und 15 % reale Fotos, im Bereich, den die Literatur für Synthetic-to-Real-Training empfiehlt.</p>
+      <div class="mix" aria-label="Data mix: 85 percent rendered, 15 percent real"><i style="width:85%"><span lang="en">rendered 85 %</span><span lang="de">gerendert 85 %</span></i><i style="width:15%"><span lang="en">real 15 %</span><span lang="de">real 15 %</span></i></div>
+    </div>
+    <div class="tbl-wrap"><table class="tbl" style="min-width:0">
+      <thead><tr><th lang="en">Data</th><th lang="de">Daten</th><th>Train</th><th lang="en">Validation</th><th lang="de">Validierung</th></tr></thead>
+      <tbody>
+        <tr><td lang="en">Rendered images, 10 parts</td><td lang="de">Renderings, 10 Teile</td><td class="n" data-n="4000">4,000</td><td class="n" data-n="1000">1,000</td></tr>
+        <tr><td lang="en">Real labelled photos, 8 parts</td><td lang="de">Reale gelabelte Fotos, 8 Teile</td><td>728</td><td>182</td></tr>
+        <tr><td lang="en"><b>Total</b></td><td lang="de"><b>Gesamt</b></td><td class="n" data-n="4728"><b>4,728</b></td><td class="n" data-n="1182"><b>1,182</b></td></tr>
+        <tr class="best"><td lang="en">Manually labelled renders</td><td lang="de">Manuell gelabelte Renderings</td><td>0</td><td>0</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+  <h3 style="margin-top:34px" lang="en">Synthetic parts I designed</h3>
+  <h3 style="margin-top:34px" lang="de">Synthetische Teile, die ich entworfen habe</h3>
+  <p lang="en" style="max-width:52em">Real production parts are few and look alike. So I wrote a generator for new sheet-metal parts with many cutout shapes (circles, slots, stars, keyholes, nested shapes, thin slits) on flat, bent and curved surfaces. A cutout is kept only if it is clearly visible in at least two cameras, so every label can actually be learned.</p>
+  <p lang="de" style="max-width:52em">Reale Serienteile sind wenige und ähneln sich. Darum habe ich einen Generator für neue Blechteile geschrieben, mit vielen Aussparungsformen (Kreise, Langlöcher, Sterne, Schlüssellöcher, verschachtelte Formen, schmale Schlitze) auf ebenen, gebogenen und gewölbten Flächen. Eine Aussparung bleibt nur, wenn sie in mindestens zwei Kameras klar sichtbar ist, damit jedes Label auch lernbar ist.</p>
+  <ul class="strip parts">
+    <li><figure><img src="../assets/projects/vision/hat.jpg" alt="Rendered synthetic hat-profile part with many cutouts" loading="lazy"><figcaption><b lang="en">Hat profile</b><b lang="de">Hutprofil</b></figcaption></figure></li>
+    <li><figure><img src="../assets/projects/vision/channel.jpg" alt="Rendered synthetic bent channel part" loading="lazy"><figcaption><b lang="en">Channel</b><b lang="de">U-Profil</b></figcaption></figure></li>
+    <li><figure><img src="../assets/projects/vision/angle.jpg" alt="Rendered synthetic angle part with star and slot cutouts" loading="lazy"><figcaption><b lang="en">Angle</b><b lang="de">Winkel</b></figcaption></figure></li>
+    <li><figure><img src="../assets/projects/vision/plate.jpg" alt="Rendered synthetic plate with rows of small cutouts" loading="lazy"><figcaption><b lang="en">Plate</b><b lang="de">Platte</b></figcaption></figure></li>
+    <li><figure><img src="../assets/projects/vision/dome.jpg" alt="Rendered synthetic dome with 41 cutouts on a curved surface" loading="lazy"><figcaption><b lang="en">Dome · 41 cutouts</b><b lang="de">Kuppel · 41 Aussparungen</b></figcaption></figure></li>
+  </ul>
+</section>
+
+<section class="blk vz" id="train" aria-labelledby="tr-h">
+  <div class="blk-h">
+    <span class="n" lang="en">04 · Foundation training</span><span class="n" lang="de">04 · Foundation-Training</span>
+    <h2 id="tr-h" lang="en">26 GPU hours, once</h2>
+    <h2 lang="de">26 GPU-Stunden, einmalig</h2>
+  </div>
+  <div class="two">
+    <div>
+      <p lang="en">YOLO11m, starting from COCO-pretrained weights, trained for 200 epochs at 2,848 × 1,920 pixels with SGD (learning rate 0.001, cosine decay). Training and validation loss fall together without a gap, and validation accuracy settles at <b>mAP50-95 0.90</b> and <b>mAP50 0.98</b>.</p>
+      <p lang="de">YOLO11m, ausgehend von COCO-vortrainierten Gewichten, 200 Epochen bei 2.848 × 1.920 Pixeln mit SGD (Lernrate 0,001, Cosine Decay). Trainings- und Validierungsverlust fallen ohne Lücke gemeinsam, die Validierungsgenauigkeit pendelt sich bei <b>mAP50-95 0,90</b> und <b>mAP50 0,98</b> ein.</p>
+      <h3 lang="en">Pretrained weights are essential</h3><h3 lang="de">Vortrainierte Gewichte sind entscheidend</h3>
+      <p lang="en">I trained the same model on the same data from random weights. It learned slower, ended lower and failed completely on the unseen test part, even after fine-tuning. A follow-up check showed it still found most cutouts, just with too little confidence to pass the detection threshold.</p>
+      <p lang="de">Dasselbe Modell auf denselben Daten, aber mit Zufallsgewichten gestartet: Es lernte langsamer, endete niedriger und versagte am unbekannten Testteil komplett, auch nach dem Fine-Tuning. Eine Nachprüfung zeigte, dass es die meisten Aussparungen fand, nur mit zu geringer Konfidenz für die Detektionsschwelle.</p>
+    </div>
+    <div class="card">
+      <h3 lang="en">Real test captures passed (of 90)</h3><h3 lang="de">Bestandene reale Testaufnahmen (von 90)</h3>
+      <ul class="legend"><li><i style="background:var(--blue)"></i><span lang="en">pretrained start</span><span lang="de">vortrainierter Start</span></li><li><i style="background:var(--gray)"></i><span lang="en">random start</span><span lang="de">Zufallsstart</span></li></ul>
+      <div class="chart" id="ch-pre"></div>
+    </div>
+  </div>
+</section>
+
+<section class="blk vz" id="adapt" aria-labelledby="ad-h">
+  <div class="blk-h">
+    <span class="n" lang="en">05 · Adapting to a new part</span><span class="n" lang="de">05 · Anpassung an ein neues Teil</span>
+    <h2 id="ad-h" lang="en">From 10.5 hours to 55 minutes</h2>
+    <h2 lang="de">Von 10,5 Stunden auf 55 Minuten</h2>
+  </div>
+  <p class="lead" lang="en">A new part needs only its CAD model. From it, 2,000 images are rendered (250 per camera, 8 cameras) and labelled automatically, and the foundation model is fine-tuned on those renders alone.</p>
+  <p class="lead" lang="de">Ein neues Teil braucht nur sein CAD-Modell. Daraus werden 2.000 Bilder gerendert (250 pro Kamera, 8 Kameras) und automatisch gelabelt; das Foundation Model wird allein auf diesen Renderings feinjustiert.</p>
+  <div class="two" style="margin-top:20px">
+    <div class="tbl-wrap"><table class="tbl recipe" style="min-width:0">
+      <thead><tr><th lang="en">Setting</th><th lang="de">Einstellung</th><th lang="en">Value and reason</th><th lang="de">Wert und Grund</th></tr></thead>
+      <tbody>
+        <tr><td lang="en">Epochs</td><td lang="de">Epochen</td><td lang="en"><b>20</b> instead of 200: the model already knows cutouts and only learns the new geometry</td><td lang="de"><b>20</b> statt 200: Das Modell kennt Aussparungen schon und lernt nur die neue Geometrie</td></tr>
+        <tr><td lang="en">Frozen layers</td><td lang="de">Eingefrorene Layer</td><td lang="en">first <b>10</b> (the backbone): keeps the general features from ten parts</td><td lang="de">die ersten <b>10</b> (Backbone): erhält die allgemeinen Merkmale aus zehn Teilen</td></tr>
+        <tr><td lang="en">Learning rate</td><td lang="de">Lernrate</td><td lang="en"><b>0.0001</b>, cosine, 1 warm-up epoch: small steps that do not overwrite the foundation</td><td lang="de"><b>0,0001</b>, Cosine, 1 Warm-up-Epoche: kleine Schritte, die das Fundament nicht überschreiben</td></tr>
+        <tr><td lang="en">Checkpoint averaging</td><td lang="de">Checkpoint-Mittelung</td><td lang="en">epochs <b>14–20</b> (every 2nd) averaged into one model: smooths single-epoch noise</td><td lang="de">Epochen <b>14–20</b> (jede 2.) zu einem Modell gemittelt: glättet das Rauschen einzelner Epochen</td></tr>
+        <tr><td lang="en">Data</td><td lang="de">Daten</td><td lang="en">renders of the new part only, <b>no real photo</b> needed</td><td lang="de">nur Renderings des neuen Teils, <b>kein reales Foto</b> nötig</td></tr>
+      </tbody>
+    </table></div>
+    <div class="card">
+      <h3 lang="en">Validation mAP50-95 during the 20-epoch fine-tune</h3><h3 lang="de">Validierungs-mAP50-95 im 20-Epochen-Fine-Tuning</h3>
+      <div class="chart" id="ch-ft"></div>
+      <p class="note" lang="en">It starts at 0.83 after one epoch because the foundation already transfers. The shaded epochs are averaged into the final weights.</p>
+      <p class="note" lang="de">Schon nach einer Epoche 0,83, weil das Fundament bereits überträgt. Die schattierten Epochen werden zu den finalen Gewichten gemittelt.</p>
+    </div>
+  </div>
+  <div class="card" style="margin-top:14px">
+    <h3 lang="en">GPU training time to adapt to a new part</h3><h3 lang="de">GPU-Trainingszeit für die Anpassung an ein neues Teil</h3>
+    <div class="chart" id="ch-time"></div>
+  </div>
+  <div class="methods" style="grid-template-columns:repeat(3,minmax(0,1fr));margin-top:14px">
+    <div class="card"><h3 lang="en">Start from what it knows</h3><h3 lang="de">Beim Vorwissen starten</h3><p lang="en">Earlier fine-tunes began from generic or three-part weights and needed many epochs. From the ten-part foundation, accuracy is high after epoch one.</p><p lang="de">Frühere Fine-Tunings starteten mit generischen oder Drei-Teile-Gewichten und brauchten viele Epochen. Vom Zehn-Teile-Fundament aus ist die Genauigkeit schon nach Epoche eins hoch.</p></div>
+    <div class="card"><h3 lang="en">Change less, not more</h3><h3 lang="de">Weniger ändern, nicht mehr</h3><p lang="en">A frozen backbone and a 10× smaller learning rate mean fewer weights to update and less risk of destroying what the foundation learned.</p><p lang="de">Eingefrorenes Backbone und 10× kleinere Lernrate: weniger Gewichte, weniger Risiko, das Gelernte zu zerstören.</p></div>
+    <div class="card"><h3 lang="en">Average, don't train longer</h3><h3 lang="de">Mitteln statt länger trainieren</h3><p lang="en">Single epochs fluctuate; averaging the last checkpoints gives a stable model for free. 30 and 50 epochs were tested over several seeds and were not better.</p><p lang="de">Einzelne Epochen schwanken; das Mitteln der letzten Checkpoints liefert gratis ein stabiles Modell. 30 und 50 Epochen wurden über mehrere Seeds getestet und waren nicht besser.</p></div>
+  </div>
+</section>
+
+<section class="blk vz" id="results" aria-labelledby="rs-h">
+  <div class="blk-h">
+    <span class="n" lang="en">06 · Results on an unseen part</span><span class="n" lang="de">06 · Ergebnisse an einem unbekannten Teil</span>
+    <h2 id="rs-h" lang="en">Steadier than a model built only for that part</h2>
+    <h2 lang="de">Stabiler als ein Modell, das nur für dieses Teil gebaut wurde</h2>
+  </div>
+  <div>
+    <div style="max-width:52em">
+      <p lang="en"><b>Test protocol.</b> A part that was never in the foundation training: no renders, no photos. 90 real captures from the station with 17 cutouts each, so 1,530 detections per model. A capture passes only if every cutout is found and measured within tolerance.</p>
+      <p lang="de"><b>Testprotokoll.</b> Ein Teil, das nie im Foundation-Training vorkam: keine Renderings, keine Fotos. 90 reale Aufnahmen der Station mit je 17 Aussparungen, also 1.530 Detektionen pro Modell. Eine Aufnahme besteht nur, wenn jede Aussparung gefunden und innerhalb der Toleranz vermessen wird.</p>
+      <p lang="en"><b>Two numbers</b> describe quality: box IoU (overlap with ground truth, accuracy) and jitter (standard deviation of measured position and size over 90 captures, repeatability, in µm), for the raw detector and after the classical sub-pixel refinement step. The reference is a dedicated model trained only for this part.</p>
+      <p lang="de"><b>Zwei Kennzahlen</b> beschreiben die Qualität: Box-IoU (Überlappung mit Ground Truth, Genauigkeit) und Jitter (Standardabweichung von Position und Größe über 90 Aufnahmen, Wiederholbarkeit, in µm), für den rohen Detektor und nach der klassischen Subpixel-Verfeinerung. Referenz ist ein dediziertes, nur für dieses Teil trainiertes Modell.</p>
+    </div>
+    <div class="tbl-wrap" style="margin-top:18px"><table class="tbl">
+      <thead><tr><th></th><th lang="en">Dedicated</th><th lang="de">Dediziert</th><th lang="en">Foundation + fine-tune</th><th lang="de">Foundation + Fine-Tuning</th><th lang="en">+ blending (final)</th><th lang="de">+ Blending (final)</th></tr></thead>
+      <tbody>
+        <tr><td lang="en">Captures passed</td><td lang="de">Aufnahmen bestanden</td><td>90 / 90</td><td>90 / 90</td><td><b>90 / 90</b></td></tr>
+        <tr><td lang="en">Cutouts missed</td><td lang="de">Verpasste Aussparungen</td><td>0</td><td>0</td><td><b>0</b></td></tr>
+        <tr><td lang="en">Detector jitter</td><td lang="de">Detektor-Jitter</td><td class="d">17.3 µm</td><td class="d">10.8 µm</td><td class="d"><b>9.9 µm</b></td></tr>
+        <tr><td lang="en">Jitter after refinement</td><td lang="de">Jitter nach Verfeinerung</td><td class="d">6.2 µm</td><td class="d">7.0 µm</td><td class="d"><b>5.7 µm</b></td></tr>
+        <tr><td>Box IoU</td><td class="d">0.925</td><td class="d">0.951</td><td class="d"><b>0.947</b></td></tr>
+        <tr><td lang="en">Labels of the new part</td><td lang="de">Labels des neuen Teils</td><td lang="en">needed</td><td lang="de">nötig</td><td lang="en">none</td><td lang="de">keine</td><td lang="en"><b>none</b></td><td lang="de"><b>keine</b></td></tr>
+        <tr><td lang="en">Training for the new part</td><td lang="de">Training für das neue Teil</td><td lang="en">full training</td><td lang="de">volles Training</td><td>55 min</td><td lang="en"><b>55 min + seconds</b></td><td lang="de"><b>55 min + Sekunden</b></td></tr>
+      </tbody>
+    </table></div>
+  </div>
+  <p class="note" lang="en">Foundation results are the mean of three fine-tunes with different random seeds.</p>
+  <p class="note" lang="de">Foundation-Ergebnisse sind der Mittelwert aus drei Fine-Tunings mit verschiedenen Seeds.</p>
+
+  <div class="card" style="margin-top:18px">
+    <h3 lang="en">Detector jitter per cutout of the test part</h3><h3 lang="de">Detektor-Jitter je Aussparung des Testteils</h3>
+    <ul class="legend"><li><i style="background:var(--bg);border:2px solid var(--ink);border-radius:50%"></i><span lang="en">dedicated model (trained only on this part)</span><span lang="de">dediziertes Modell (nur auf diesem Teil trainiert)</span></li><li><i style="background:var(--blue);border-radius:50%"></i><span lang="en">foundation + 20-epoch fine-tune</span><span lang="de">Foundation + 20-Epochen-Fine-Tuning</span></li></ul>
+    <div class="chart" id="ch-dumb"></div>
+    <p class="note" lang="en">Sorted by the dedicated model's jitter. The foundation model is steadier on 13 of 17 cutouts, with the biggest gains exactly where the dedicated model struggles.</p>
+    <p class="note" lang="de">Sortiert nach dem Jitter des dedizierten Modells. Das Foundation Model ist bei 13 von 17 Aussparungen stabiler, mit den größten Gewinnen genau dort, wo das dedizierte Modell Probleme hat.</p>
+  </div>
+
+  <h3 style="margin-top:34px" lang="en">The last step: weight blending</h3><h3 style="margin-top:34px" lang="de">Der letzte Schritt: Gewichte mischen</h3>
+  <p lang="en" style="max-width:52em">Fine-tuning makes a model better at the new part but can make it forget general knowledge. Weight-space ensembling (WiSE-FT) blends the two: <b>(1 − α) · foundation + α · fine-tuned</b>. No extra training, the blend is computed in seconds. Drag α:</p>
+  <p lang="de" style="max-width:52em">Fine-Tuning macht ein Modell besser im neuen Teil, kann aber Allgemeinwissen vergessen lassen. Weight-Space-Ensembling (WiSE-FT) mischt beide: <b>(1 − α) · Foundation + α · feinjustiert</b>. Kein zusätzliches Training, die Mischung dauert Sekunden. Ziehen Sie α:</p>
+  <div class="blend card">
+    <div class="ctl"><label for="alpha"><span>α</span><output id="alpha-o">0.4</output></label>
+      <input type="range" id="alpha" min="0" max="6" step="1" value="2" aria-describedby="alpha-o">
+      <div class="ticks" aria-hidden="true"><span>0</span><span>0.2</span><span>0.4</span><span>0.5</span><span>0.6</span><span>0.8</span><span>1</span></div>
+    </div>
+    <div class="blend-out">
+      <div><b id="bl-pass">90 / 90</b><span lang="en">captures passed</span><span lang="de">Aufnahmen bestanden</span></div>
+      <div><b id="bl-jit">5.7 µm</b><span lang="en">jitter after refinement (dedicated: 6.2 µm)</span><span lang="de">Jitter nach Verfeinerung (dediziert: 6,2 µm)</span></div>
+      <div class="bl-bar" aria-hidden="true"><i id="bl-fill"></i><em style="left:calc(6.2 / 8 * 100%)"></em></div>
+      <p class="hint" id="bl-msg-en" lang="en"></p><p class="hint" id="bl-msg-de" lang="de"></p>
+    </div>
+  </div>
+  <p class="note" lang="en">Means of three seeds per α, on one clean test part.</p>
+  <p class="note" lang="de">Mittelwerte aus drei Seeds je α, an einem sauberen Testteil.</p>
+</section>
+
+<section class="blk vz" id="path" aria-labelledby="pt-h">
+  <div class="blk-h">
+    <span class="n" lang="en">07 · How the result was reached</span><span class="n" lang="de">07 · Wie das Ergebnis entstand</span>
+    <h2 id="pt-h" lang="en">Four generations, and one sneaky random number</h2>
+    <h2 lang="de">Vier Generationen und eine heimtückische Zufallszahl</h2>
+  </div>
+  <div class="card">
+    <h3 lang="en">Detector jitter on the unseen test part, by foundation generation</h3><h3 lang="de">Detektor-Jitter am unbekannten Testteil, je Foundation-Generation</h3>
+    <div class="chart" id="ch-gen"></div>
+    <p class="note" lang="en">All four generations passed 90 / 90. More parts, real photos and the final recipe brought jitter from about 21 µm to 10.6 µm with 10× fewer fine-tune epochs.</p>
+    <p class="note" lang="de">Alle vier Generationen bestanden 90 / 90. Mehr Teile, reale Fotos und das finale Rezept senkten den Jitter von rund 21 µm auf 10,6 µm, mit 10× weniger Fine-Tuning-Epochen.</p>
+  </div>
+  <div class="two" style="margin-top:14px">
+    <div>
+      <h3 lang="en">Measuring over seeds, not single runs</h3><h3 lang="de">Über Seeds messen, nicht über Einzelläufe</h3>
+      <p lang="en">Two training runs with identical settings gave 11.0 µm and 19.5 µm. I traced the cause: a software library draws one random number when it is imported, which shifts all later data augmentation, so two pipelines followed different random sequences. Since then every recipe is compared over three seeds, which is how 20 epochs won over 30 and 50.</p>
+      <p lang="de">Zwei Trainingsläufe mit identischen Einstellungen ergaben 11,0 µm und 19,5 µm. Die Ursache habe ich gefunden: Eine Softwarebibliothek zieht beim Import eine Zufallszahl, die die gesamte spätere Datenaugmentation verschiebt, sodass zwei Pipelines verschiedenen Zufallsfolgen folgten. Seitdem wird jedes Rezept über drei Seeds verglichen; so hat sich 20 Epochen gegen 30 und 50 durchgesetzt.</p>
+    </div>
+    <div class="card">
+      <h3 lang="en">Same recipe, four random sequences</h3><h3 lang="de">Gleiches Rezept, vier Zufallsfolgen</h3>
+      <div class="chart" id="ch-seed"></div>
+    </div>
+  </div>
+  <h3 style="margin-top:34px" lang="en">Limits and next steps</h3><h3 style="margin-top:34px" lang="de">Grenzen und nächste Schritte</h3>
+  <ul class="learn">
+    <li lang="en"><b>Without fine-tuning it is not yet reliable.</b> The foundation alone passes 29 of 90 captures; a few holes seen from one camera angle are missed. The 55-minute fine-tune is still needed.</li>
+    <li lang="de"><b>Ohne Fine-Tuning noch nicht zuverlässig.</b> Das Fundament allein besteht 29 von 90 Aufnahmen; einige Löcher aus einem Kamerawinkel werden übersehen. Das 55-Minuten-Fine-Tuning bleibt nötig.</li>
+    <li lang="en"><b>Blending was validated on one clean test part.</b> A second test part is needed before it becomes the default.</li>
+    <li lang="de"><b>Blending wurde an einem sauberen Testteil validiert.</b> Ein zweites Testteil ist nötig, bevor es Standard wird.</li>
+    <li lang="en"><b>Variety beats volume.</b> More real photos of the same parts help less than more different parts, so the synthetic part generator is the lever.</li>
+    <li lang="de"><b>Vielfalt schlägt Menge.</b> Mehr reale Fotos derselben Teile helfen weniger als mehr verschiedene Teile, deshalb ist der Generator für synthetische Teile der Hebel.</li>
+  </ul>
 </section>
 
 <section class="blk" aria-labelledby="road-h">
@@ -143,9 +326,9 @@
     <li><b>2022 · Tata Advanced Systems</b><strong lang="en">Steel-surface defects</strong><strong lang="de">Stahloberflächendefekte</strong><span lang="en">U-Net segmentation in a machine-vision pipeline.</span><span lang="de">U-Net-Segmentierung in einer Machine-Vision-Pipeline.</span></li>
     <li><b>2023 · Agile Integrated Engineers</b><strong lang="en">Automated part inspection</strong><strong lang="de">Automatisierte Bauteilinspektion</strong><span lang="en">YOLOv8n detection + ResNet18 good/defect classification.</span><span lang="de">YOLOv8n-Erkennung + ResNet18-Gut/Schlecht-Klassifikation.</span></li>
     <li><b>2024/25 · TH Rosenheim · DBU</b><strong lang="en">Cloud detection</strong><strong lang="de">Wolkenerkennung</strong><span lang="en">U-Net and DeepLabv3+ on all-sky-camera images. <a href="helios.html">Explore it →</a></span><span lang="de">U-Net und DeepLabv3+ auf All-Sky-Kamerabildern. <a href="helios.html">Ansehen →</a></span></li>
-    <li class="now"><b lang="en">2026 · TRUMPF · now</b><b lang="de">2026 · TRUMPF · aktuell</b><strong lang="en">Foundation models from CAD</strong><strong lang="de">Foundation Models aus CAD</strong><span lang="en">Synthetic data, auto-labels, sim-to-real.</span><span lang="de">Synthetische Daten, Auto-Labels, Sim-to-Real.</span></li>
+    <li class="now"><b lang="en">2026 · TRUMPF · now</b><b lang="de">2026 · TRUMPF · aktuell</b><strong lang="en">Foundation model from CAD</strong><strong lang="de">Foundation Model aus CAD</strong><span lang="en">Auto-labels, 10 parts, 55-min adaptation.</span><span lang="de">Auto-Labels, 10 Teile, Anpassung in 55 min.</span></li>
   </ol>
-  <ul class="tags" style="margin-top:28px"><li>Python</li><li>PyTorch</li><li>TensorFlow</li><li>YOLO</li><li>HRNet</li><li>Blender</li><li>OpenCV</li><li lang="en">Synthetic data</li><li lang="de">Synthetische Daten</li><li>Sim-to-real</li><li>Azure DevOps CI</li><li>Unit tests</li></ul>
+  <ul class="tags" style="margin-top:28px"><li>YOLO11</li><li>HRNet</li><li>PyTorch</li><li>Ultralytics</li><li>OpenCV</li><li>NumPy</li><li lang="en">Synthetic data</li><li lang="de">Synthetische Daten</li><li lang="en">CAD-based auto-annotation</li><li lang="de">CAD-basierte Auto-Annotation</li><li>Sim-to-real</li><li>Transfer learning</li><li>WiSE-FT</li><li lang="en">Checkpoint averaging</li><li lang="de">Checkpoint-Mittelung</li><li lang="en">Multi-seed experiments</li><li lang="de">Multi-Seed-Experimente</li><li>Git &amp; CI</li></ul>
 </section>
 
 <nav class="pn" aria-label="More projects">
@@ -160,14 +343,276 @@
 <script src="../assets/menu.js"></script>
 <script>
 {
-  const list = document.getElementById('vsteps');
-  const layers = document.querySelectorAll('#scene .ly');
-  const set = s => {
-    for (const b of list.querySelectorAll('button')) b.setAttribute('aria-pressed', String(b.dataset.s === s));
-    for (const l of layers) l.style.display = l.dataset.s.split(' ').includes(s) ? '' : 'none';
+  const de = () => document.documentElement.dataset.lang === 'de';
+  const fmt = (v, d = 1) => { const s = v.toFixed(d); return de() ? s.replace('.', ',') : s; };
+  const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+
+  /* ---------- localise numbers in tables ---------- */
+  const nums = () => {
+    document.querySelectorAll('td.n').forEach(td => {
+      const b = td.querySelector('b'), v = Number(td.dataset.n).toLocaleString(de() ? 'de-DE' : 'en-US');
+      (b || td).textContent = v;
+    });
+    document.querySelectorAll('.ticks span').forEach(sp => { sp.dataset.en ??= sp.textContent; sp.textContent = de() ? sp.dataset.en.replace('.', ',') : sp.dataset.en; });
+    document.querySelectorAll('td.d').forEach(td => {
+      const t = td.querySelector('b') || td;
+      t.dataset.en ??= t.textContent;
+      t.textContent = de() ? t.dataset.en.replace(/(\d)\.(\d)/g, '$1,$2') : t.dataset.en;
+    });
   };
-  list.addEventListener('click', e => { const b = e.target.closest('button'); if (b) set(b.dataset.s); });
-  set('1');
+
+  /* ---------- automatic annotation demo ---------- */
+  const cv = document.getElementById('ann');
+  if (cv) {
+    const ctx = cv.getContext('2d');
+    const W = cv.width, H = cv.height;
+    const c50 = Math.cos(50 * Math.PI / 180), s50 = Math.sin(50 * Math.PI / 180);
+    const faces = [
+      { o: [0, 0, 0], ex: [1, 0, 0], ey: [0, 1, 0], u: [-1.6, 1.6], v: [-0.5, 0.5] },
+      { o: [0, 0.5, 0], ex: [1, 0, 0], ey: [0, c50, s50], u: [-1.6, 1.6], v: [0, 0.5] },
+      { o: [0, -0.5, 0], ex: [-1, 0, 0], ey: [0, -c50, s50], u: [-1.6, 1.6], v: [0, 0.5] },
+    ];
+    const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
+    const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+    const crs = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+    const nrm = a => { const l = Math.hypot(...a); return a.map(x => x / l); };
+    faces.forEach(f => { f.n = nrm(crs(f.ex, f.ey)); });
+    const P = (f, u, v) => [f.o[0] + f.ex[0] * u + f.ey[0] * v, f.o[1] + f.ex[1] * u + f.ey[1] * v, f.o[2] + f.ex[2] * u + f.ey[2] * v];
+
+    const shape = {
+      circle: r => Array.from({ length: 28 }, (_, i) => { const a = i / 28 * 2 * Math.PI; return [r * Math.cos(a), r * Math.sin(a)]; }),
+      slot: (l, r) => { const p = []; for (let i = 0; i <= 14; i++) { const a = -Math.PI / 2 + i / 14 * Math.PI; p.push([l / 2 + r * Math.cos(a), r * Math.sin(a)]); } for (let i = 0; i <= 14; i++) { const a = Math.PI / 2 + i / 14 * Math.PI; p.push([-l / 2 + r * Math.cos(a), r * Math.sin(a)]); } return p; },
+      rect: (w, h) => [[-w / 2, -h / 2], [w / 2, -h / 2], [w / 2, h / 2], [-w / 2, h / 2]],
+      star: r => Array.from({ length: 10 }, (_, i) => { const a = -Math.PI / 2 + i / 10 * 2 * Math.PI, rr = i % 2 ? r * .45 : r; return [rr * Math.cos(a), rr * Math.sin(a)]; }),
+    };
+    const rot = (pts, a) => pts.map(([x, y]) => [x * Math.cos(a) - y * Math.sin(a), x * Math.sin(a) + y * Math.cos(a)]);
+    const holes = [
+      [0, -1.25, 0.18, shape.circle(0.085)], [0, -0.7, -0.2, shape.slot(0.3, 0.055)], [0, -0.05, 0.16, shape.star(0.11)],
+      [0, 0.55, -0.16, shape.rect(0.22, 0.12)], [0, 1.15, 0.22, shape.circle(0.065)], [0, 1.25, -0.22, shape.circle(0.045)],
+      [0, 0.35, 0.3, rot(shape.slot(0.16, 0.035), Math.PI / 2)],
+      [1, -0.95, 0.26, shape.circle(0.07)], [1, 0.15, 0.26, shape.rect(0.2, 0.1)], [1, 1.1, 0.25, shape.circle(0.06)],
+      [2, -0.3, 0.25, shape.slot(0.26, 0.05)], [2, 0.85, 0.24, shape.circle(0.07)],
+    ].map(([fi, u, v, pts]) => ({ f: faces[fi], pts: pts.map(([a, b]) => P(faces[fi], u + a, v + b)), c: P(faces[fi], u, v) }));
+
+    const cams = [[-90, 72], [-150, 52], [-30, 52], [-90, 36], [90, 40]];
+    const st = { cam: 0, view: 'img', light: [0.3, -0.5, 0.8], bg: 70, tilt: 0, jit: [0, 0], streak: 0.5 };
+    const noise = document.createElement('canvas'); noise.width = noise.height = 128;
+    { const n = noise.getContext('2d'), d = n.createImageData(128, 128); for (let i = 0; i < d.data.length; i += 4) { const g = Math.random() * 255; d.data[i] = d.data[i + 1] = d.data[i + 2] = g; d.data[i + 3] = 22; } n.putImageData(d, 0, 0); }
+
+    const draw = () => {
+      const [az0, el0] = cams[st.cam], az = (az0 + st.jit[0]) * Math.PI / 180, el = (el0 + st.jit[1]) * Math.PI / 180, D = 5.2;
+      const C = [D * Math.cos(el) * Math.cos(az), D * Math.cos(el) * Math.sin(az), D * Math.sin(el)], T = [0, 0, 0.12];
+      const fw = nrm(sub(T, C)), rt = nrm(crs(fw, [0, 0, 1])), up = crs(rt, fw), F = W * 1.18;
+      const pr = p => { const d = sub(p, C), z = dot(d, fw); return [W / 2 + F * dot(d, rt) / z, H / 2 - F * dot(d, up) / z, z]; };
+      const mask = st.view === 'mask';
+      // background
+      if (mask) { ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H); }
+      else {
+        const g = ctx.createLinearGradient(0, 0, W * .3, H); g.addColorStop(0, `rgb(${st.bg + 14},${st.bg + 16},${st.bg + 19})`); g.addColorStop(1, `rgb(${st.bg - 22},${st.bg - 20},${st.bg - 17})`);
+        ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+      }
+      const L = nrm(st.light);
+      const order = faces.map(f => { const c = P(f, 0, (f.v[0] + f.v[1]) / 2); return { f, z: pr(c)[2], vis: dot(f.n, sub(C, c)) > 0 }; }).sort((a, b) => b.z - a.z);
+      for (const { f, vis } of order) {
+        const poly = [P(f, f.u[0], f.v[0]), P(f, f.u[1], f.v[0]), P(f, f.u[1], f.v[1]), P(f, f.u[0], f.v[1])].map(pr);
+        ctx.beginPath(); poly.forEach(([x, y], i) => i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)); ctx.closePath();
+        if (mask) ctx.fillStyle = '#fff';
+        else {
+          const k = vis ? 0.35 + 0.6 * Math.max(0, dot(f.n, L)) : 0.22, base = Math.round(70 + 170 * k);
+          const a = poly[0], b = poly[1], g = ctx.createLinearGradient(a[0], a[1], b[0], b[1]);
+          const s = st.streak, hi = Math.min(255, base + 38);
+          g.addColorStop(0, `rgb(${base - 18},${base - 14},${base - 10})`); g.addColorStop(Math.max(0, s - .12), `rgb(${base},${base + 3},${base + 6})`);
+          g.addColorStop(s, `rgb(${hi},${hi},${hi})`); g.addColorStop(Math.min(1, s + .12), `rgb(${base},${base + 3},${base + 6})`); g.addColorStop(1, `rgb(${base - 24},${base - 20},${base - 16})`);
+          ctx.fillStyle = g;
+        }
+        ctx.fill();
+        if (!mask) { ctx.strokeStyle = 'rgba(255,255,255,.35)'; ctx.lineWidth = 1; ctx.stroke(); }
+      }
+      // holes + labels
+      const labels = []; let hidden = 0;
+      for (const h of holes) {
+        const pts = h.pts.map(pr), facing = dot(h.f.n, nrm(sub(C, h.c)));
+        if (facing <= 0.02) { hidden++; continue; }
+        ctx.beginPath(); pts.forEach(([x, y], i) => i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)); ctx.closePath();
+        ctx.fillStyle = mask ? '#000' : `rgb(${st.bg - 40},${st.bg - 38},${st.bg - 35})`; ctx.fill();
+        if (facing < 0.25) { hidden++; continue; }
+        const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
+        labels.push([Math.min(...xs) - 3, Math.min(...ys) - 3, Math.max(...xs) + 3, Math.max(...ys) + 3]);
+      }
+      if (!mask) { ctx.fillStyle = ctx.createPattern(noise, 'repeat'); ctx.fillRect(0, 0, W, H); }
+      if (st.view !== 'raw') {
+        ctx.lineWidth = 2.5; ctx.strokeStyle = '#ff3b3b';
+        labels.forEach(([x0, y0, x1, y1]) => ctx.strokeRect(x0, y0, x1 - x0, y1 - y0));
+      }
+      document.getElementById('ann-n').textContent = labels.length;
+      const n = labels.length;
+      document.getElementById('ann-hint-en').textContent = hidden
+        ? `${hidden} of ${holes.length} cutouts face away or are too oblique in camera ${st.cam + 1}, so they get no box here. In the real pipeline a cutout is kept only if at least two cameras see it clearly.`
+        : `All ${holes.length} cutouts are visible from camera ${st.cam + 1}. Every box comes from projecting the CAD outline, not from a person.`;
+      document.getElementById('ann-hint-de').textContent = hidden
+        ? `${hidden} von ${holes.length} Aussparungen sind in Kamera ${st.cam + 1} abgewandt oder zu schräg und bekommen hier keine Box. In der echten Pipeline bleibt eine Aussparung nur, wenn mindestens zwei Kameras sie klar sehen.`
+        : `Alle ${holes.length} Aussparungen sind aus Kamera ${st.cam + 1} sichtbar. Jede Box entsteht durch Projektion der CAD-Kontur, nicht durch einen Menschen.`;
+      const lines = labels.slice(0, 4).map(([x0, y0, x1, y1]) => `0 ${((x0 + x1) / 2 / W).toFixed(4)} ${((y0 + y1) / 2 / H).toFixed(4)} ${((x1 - x0) / W).toFixed(4)} ${((y1 - y0) / H).toFixed(4)}`);
+      if (n > 4) lines.push(de() ? `… ${n - 4} weitere Zeilen` : `… ${n - 4} more lines`);
+      document.getElementById('ann-txt').textContent = `# cam${st.cam + 1}_render.txt  (class cx cy w h)\n` + lines.join('\n');
+    };
+    const seg = (id, key, attr) => document.getElementById(id).addEventListener('click', e => {
+      const b = e.target.closest('button'); if (!b) return;
+      document.querySelectorAll(`#${id} button`).forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+      st[key] = attr === 'c' ? Number(b.dataset.c) : b.dataset.v; draw();
+    });
+    seg('ann-cam', 'cam', 'c'); seg('ann-view', 'view', 'v');
+    document.getElementById('ann-new').addEventListener('click', () => {
+      const r = (a, b) => a + Math.random() * (b - a);
+      Object.assign(st, { light: [r(-1, 1), r(-1, 1), r(.4, 1.2)], bg: Math.round(r(48, 110)), jit: [r(-6, 6), r(-4, 4)], streak: r(.2, .8) });
+      draw();
+    });
+    draw();
+    document.addEventListener('langchange', draw);
+  }
+
+  /* ---------- charts ---------- */
+  const NS = 'http://www.w3.org/2000/svg';
+  const el = (p, tag, a, txt) => { const e = document.createElementNS(NS, tag); for (const k in a) { const v = String(a[k]); if ((k === 'fill' || k === 'stroke') && v.startsWith('var(')) e.style[k] = v; else e.setAttribute(k, v); } if (txt != null) e.textContent = txt; p.appendChild(e); return e; };
+  const charts = [];
+  const chart = (id, h, fn) => {
+    const host = document.getElementById(id); if (!host) return;
+    let lastW = 0;
+    const render = force => {
+      const w = Math.round(host.clientWidth); if (!w || (!force && w === lastW)) return; lastW = w;
+      host.innerHTML = '';
+      const svg = el(host, 'svg', { viewBox: `0 0 ${w} ${h}`, width: w, height: h, role: 'img' });
+      const tip = document.createElement('div'); tip.className = 'tip'; host.appendChild(tip);
+      const show = (x, y, t) => { tip.textContent = t; tip.style.left = x + 'px'; tip.style.top = y + 'px'; tip.style.opacity = 1; };
+      svg.addEventListener('pointerleave', () => { tip.style.opacity = 0; });
+      svg.addEventListener('pointermove', e => { const t = e.target.closest('[data-tip]'); if (t) show(Number(t.dataset.x), Number(t.dataset.y), t.dataset.tip); else if (!svg.dataset.free) tip.style.opacity = 0; });
+      fn(svg, w, h, show);
+    };
+    charts.push(render);
+    new ResizeObserver(() => render(false)).observe(host);
+  };
+  const hit = (svg, x, y, w, h, t, tx, ty) => el(svg, 'rect', { x, y, width: w, height: h, fill: 'transparent', 'data-tip': t, 'data-x': tx, 'data-y': ty });
+  const BLUE = () => 'var(--blue)', GRAY = () => 'var(--gray)', INK = () => 'var(--ink)';
+
+  // pretrained vs random
+  chart('ch-pre', 230, (s, w, h) => {
+    const m = { l: 34, r: 8, t: 22, b: 34 }, iw = w - m.l - m.r, ih = h - m.t - m.b, y = v => m.t + ih - v / 90 * ih;
+    [0, 30, 60, 90].forEach(v => { el(s, 'line', { x1: m.l, x2: w - m.r, y1: y(v), y2: y(v), class: 'gl' }); el(s, 'text', { x: m.l - 8, y: y(v) + 4, 'text-anchor': 'end', class: 'ax' }, v); });
+    const groups = [[de() ? 'ohne Fine-Tuning' : 'no fine-tune', 29, 0], [de() ? 'nach Fine-Tuning' : 'after fine-tune', 90, 0]];
+    const gw = iw / 2, bw = Math.min(44, gw / 3.4);
+    groups.forEach(([lab, a, b], i) => {
+      const cx = m.l + gw * i + gw / 2;
+      [[a, BLUE(), de() ? 'vortrainiert' : 'pretrained'], [b, GRAY(), de() ? 'Zufallsstart' : 'random start']].forEach(([v, c, n], j) => {
+        const x = cx + (j ? 1 : -bw - 2), hh = Math.max(2, ih - (y(v) - m.t));
+        el(s, 'rect', { x, y: m.t + ih - hh, width: bw, height: hh, rx: 4, fill: c });
+        el(s, 'text', { x: x + bw / 2, y: m.t + ih - hh - 6, 'text-anchor': 'middle', 'font-weight': 800, 'font-size': 13, fill: INK() }, v);
+        hit(s, x - 4, m.t, bw + 8, ih, `${n}: ${v} / 90`, x + bw / 2, m.t + ih - hh);
+      });
+      el(s, 'text', { x: cx, y: h - 10, 'text-anchor': 'middle', class: 'ax' }, lab);
+    });
+  });
+
+  // fine-tune curve
+  const FT = [0.831, 0.854, 0.866, 0.879, 0.886, 0.889, 0.892, 0.895, 0.896, 0.899, 0.901, 0.902, 0.904, 0.906, 0.904, 0.906, 0.905, 0.905, 0.906, 0.905];
+  chart('ch-ft', 240, (s, w, h, show) => {
+    const m = { l: 44, r: 10, t: 12, b: 30 }, iw = w - m.l - m.r, ih = h - m.t - m.b;
+    const x = e => m.l + (e - 1) / 19 * iw, y = v => m.t + ih - (v - 0.82) / 0.1 * ih;
+    el(s, 'rect', { x: x(13.6), y: m.t, width: x(20) - x(13.6) + 6, height: ih, fill: 'rgba(127,127,127,.14)' });
+    el(s, 'text', { x: (x(13.6) + x(20)) / 2, y: y(0.835), 'text-anchor': 'middle', class: 'ax' }, de() ? 'gemittelt' : 'averaged');
+    [0.82, 0.84, 0.86, 0.88, 0.9, 0.92].forEach(v => { el(s, 'line', { x1: m.l, x2: w - m.r, y1: y(v), y2: y(v), class: 'gl' }); el(s, 'text', { x: m.l - 8, y: y(v) + 4, 'text-anchor': 'end', class: 'ax' }, fmt(v, 2)); });
+    [1, 5, 10, 15, 20].forEach(e => el(s, 'text', { x: x(e), y: h - 10, 'text-anchor': 'middle', class: 'ax' }, e));
+    el(s, 'text', { x: w - m.r, y: h - 10, 'text-anchor': 'end', class: 'ax' }, '');
+    el(s, 'path', { d: FT.map((v, i) => (i ? 'L' : 'M') + x(i + 1) + ' ' + y(v)).join(''), fill: 'none', stroke: BLUE(), 'stroke-width': 2 });
+    FT.forEach((v, i) => el(s, 'circle', { cx: x(i + 1), cy: y(v), r: 4, fill: BLUE(), stroke: 'var(--panel)', 'stroke-width': 2 }));
+    s.dataset.free = 1;
+    s.addEventListener('pointermove', e => { const r = s.getBoundingClientRect(), px = e.clientX - r.left; const i = Math.max(0, Math.min(19, Math.round((px - m.l) / iw * 19))); show(x(i + 1), y(FT[i]), `${de() ? 'Epoche' : 'epoch'} ${i + 1}: ${fmt(FT[i], 3)}`); });
+  });
+
+  // GPU time bars
+  chart('ch-time', 150, (s, w, h) => {
+    const rows = [[de() ? '200 Epochen (erster Ansatz)' : '200 epochs (first approach)', 10.5, '10,5 h|10.5 h'], [de() ? '100 Epochen' : '100 epochs', 5.3, '5,3 h|5.3 h'], [de() ? '20 Epochen (finales Rezept)' : '20 epochs (final recipe)', 55 / 60, '55 min|55 min']];
+    const lw = Math.min(200, w * .38), m = { l: lw, r: 64, t: 6, b: 24 }, iw = w - m.l - m.r, rh = (h - m.t - m.b) / 3, x = v => m.l + v / 12 * iw;
+    [0, 4, 8, 12].forEach(v => { el(s, 'line', { x1: x(v), x2: x(v), y1: m.t, y2: h - m.b, class: 'gl' }); el(s, 'text', { x: x(v), y: h - 6, 'text-anchor': 'middle', class: 'ax' }, v + ' h'); });
+    rows.forEach(([lab, v, t], i) => {
+      const yy = m.t + i * rh + rh * .2, bh = rh * .6, lbl = t.split('|')[de() ? 0 : 1], last = i === 2;
+      el(s, 'text', { x: m.l - 10, y: yy + bh / 2 + 4, 'text-anchor': 'end', class: 'ax', 'font-weight': last ? 800 : 600 }, lab);
+      el(s, 'rect', { x: m.l, y: yy, width: x(v) - m.l, height: bh, rx: 4, fill: last ? BLUE() : GRAY() });
+      el(s, 'text', { x: x(v) + 8, y: yy + bh / 2 + 5, 'font-weight': 800, 'font-size': 13, fill: INK() }, lbl);
+      hit(s, m.l, yy, iw, bh, `${lab}: ${lbl}`, x(v), yy);
+    });
+  });
+
+  // dumbbell per cutout
+  const DED = [5.4, 5.9, 6.3, 6.4, 8.5, 9.9, 10.9, 11.8, 12.7, 12.7, 13.4, 13.8, 19.3, 20.0, 21.8, 23.6, 31.1];
+  const FND = [7.6, 4.5, 5.0, 8.1, 5.4, 6.8, 8.8, 8.1, 14.3, 11.6, 15.9, 7.7, 9.4, 13.4, 9.5, 14.0, 10.5];
+  chart('ch-dumb', 260, (s, w, h) => {
+    const m = { l: 40, r: 10, t: 12, b: 40 }, iw = w - m.l - m.r, ih = h - m.t - m.b, x = i => m.l + (i + .5) / 17 * iw, y = v => m.t + ih - v / 32 * ih;
+    [0, 10, 20, 30].forEach(v => { el(s, 'line', { x1: m.l, x2: w - m.r, y1: y(v), y2: y(v), class: 'gl' }); el(s, 'text', { x: m.l - 8, y: y(v) + 4, 'text-anchor': 'end', class: 'ax' }, v); });
+    el(s, 'text', { x: m.l + 4, y: y(30) - 8, class: 'ax' }, 'µm');
+    DED.forEach((d, i) => {
+      const f = FND[i];
+      el(s, 'line', { x1: x(i), x2: x(i), y1: y(d), y2: y(f), stroke: GRAY(), 'stroke-width': 3, 'stroke-linecap': 'round' });
+      el(s, 'circle', { cx: x(i), cy: y(d), r: 5, fill: 'var(--panel)', stroke: INK(), 'stroke-width': 2 });
+      el(s, 'circle', { cx: x(i), cy: y(f), r: 5, fill: BLUE(), stroke: 'var(--panel)', 'stroke-width': 2 });
+      if (iw / 17 > 18 || i % 2 === 0) el(s, 'text', { x: x(i), y: h - 22, 'text-anchor': 'middle', class: 'ax' }, i + 1);
+      hit(s, x(i) - iw / 34, m.t, iw / 17, ih, `#${i + 1}: ${de() ? 'dediziert' : 'dedicated'} ${fmt(d)} · foundation ${fmt(f)} µm`, x(i), Math.min(y(d), y(f)));
+    });
+    el(s, 'text', { x: m.l + iw / 2, y: h - 4, 'text-anchor': 'middle', class: 'ax' }, de() ? 'Aussparung des Testteils' : 'cutout of the test part');
+  });
+
+  // generations
+  chart('ch-gen', 210, (s, w, h) => {
+    const rows = [[de() ? 'Gen 1 · 3 Teile, nur Renderings' : 'Gen 1 · 3 parts, renders only', 20.9, 200], [de() ? 'Gen 2 · 3 Teile + reale Fotos' : 'Gen 2 · 3 parts + real photos', 13.1, 200], [de() ? 'Gen 3 · 9 Teile + reale Fotos' : 'Gen 3 · 9 parts + real photos', 21.5, 200], [de() ? 'Gen 4 · 10 Teile (final)' : 'Gen 4 · 10 parts (final)', 10.6, 20]];
+    const lw = Math.min(220, w * .4), m = { l: lw, r: 100, t: 22, b: 24 }, iw = w - m.l - m.r, rh = (h - m.t - m.b) / 4, x = v => m.l + v / 25 * iw;
+    [0, 5, 10, 15, 20, 25].forEach(v => { el(s, 'line', { x1: x(v), x2: x(v), y1: m.t, y2: h - m.b, class: 'gl' }); el(s, 'text', { x: x(v), y: h - 6, 'text-anchor': 'middle', class: 'ax' }, v); });
+    rows.forEach(([lab, v, ep], i) => {
+      const yy = m.t + i * rh + rh * .2, bh = rh * .6, last = i === 3, t = `${fmt(v)} µm · ${ep} ${de() ? 'Ep.' : 'ep'}`;
+      el(s, 'text', { x: m.l - 10, y: yy + bh / 2 + 4, 'text-anchor': 'end', class: 'ax', 'font-weight': last ? 800 : 600 }, lab);
+      el(s, 'rect', { x: m.l, y: yy, width: x(v) - m.l, height: bh, rx: 4, fill: last ? BLUE() : GRAY() });
+      el(s, 'text', { x: x(v) + 8, y: yy + bh / 2 + 5, 'font-weight': 700, 'font-size': 12.5, fill: INK() }, t);
+      hit(s, m.l, yy, iw, bh, `${lab}: ${t}`, x(v), yy);
+    });
+    el(s, 'line', { x1: x(17.3), x2: x(17.3), y1: m.t - 6, y2: h - m.b, stroke: INK(), 'stroke-width': 1.5, 'stroke-dasharray': '5 4' });
+    el(s, 'text', { x: x(17.3), y: m.t - 10, 'text-anchor': 'middle', class: 'ax' }, (de() ? 'dediziert ' : 'dedicated ') + fmt(17.3) + ' µm');
+  });
+
+  // seeds strip
+  chart('ch-seed', 130, (s, w, h) => {
+    const m = { l: 14, r: 14, t: 34, b: 26 }, iw = w - m.l - m.r, x = v => m.l + (v - 8) / 14 * iw, cy = m.t + 26;
+    [8, 10, 12, 14, 16, 18, 20, 22].forEach(v => { el(s, 'line', { x1: x(v), x2: x(v), y1: m.t, y2: h - m.b, class: 'gl' }); el(s, 'text', { x: x(v), y: h - 6, 'text-anchor': 'middle', class: 'ax' }, v); });
+    el(s, 'line', { x1: x(17.3), x2: x(17.3), y1: m.t - 8, y2: h - m.b, stroke: INK(), 'stroke-width': 1.5, 'stroke-dasharray': '5 4' });
+    el(s, 'text', { x: x(17.3), y: m.t - 14, 'text-anchor': 'middle', class: 'ax' }, (de() ? 'dediziert ' : 'dedicated ') + fmt(17.3));
+    [[11.0, 1], [11.9, -1], [18.6, 1], [19.5, -1]].forEach(([v, side], i) => {
+      el(s, 'circle', { cx: x(v), cy, r: 6, fill: BLUE(), stroke: 'var(--panel)', 'stroke-width': 2 });
+      el(s, 'text', { x: x(v), y: cy + (side > 0 ? 22 : -12), 'text-anchor': 'middle', 'font-weight': 800, 'font-size': 12.5, fill: INK() }, fmt(v));
+      hit(s, x(v) - 10, cy - 12, 20, 24, `${de() ? 'Lauf' : 'run'} ${i + 1}: ${fmt(v)} µm`, x(v), cy - 8);
+    });
+    el(s, 'text', { x: w - m.r, y: h - 6, 'text-anchor': 'end', class: 'ax' }, '');
+  });
+
+  /* ---------- weight blending ---------- */
+  const A = [0, .2, .4, .5, .6, .8, 1], PASS = [29, 90, 90, 90, 90, 90, 90], JIT = [null, 5.6, 5.7, 5.8, 6.1, 7.3, 7.0];
+  const al = document.getElementById('alpha');
+  const blend = () => {
+    const i = Number(al.value), j = JIT[i];
+    document.getElementById('alpha-o').textContent = fmt(A[i], A[i] === 0 || A[i] === 1 ? 0 : 1);
+    document.getElementById('bl-pass').textContent = `${PASS[i]} / 90`;
+    document.getElementById('bl-jit').textContent = j == null ? '–' : `${fmt(j)} µm`;
+    const f = document.getElementById('bl-fill'); f.style.width = j == null ? '0' : `${j / 8 * 100}%`; f.classList.toggle('worse', j != null && j > 6.2);
+    const en = i === 0 ? 'α = 0 is the foundation alone: without fine-tuning it misses a few holes and passes only 29 of 90 captures.'
+      : i === 6 ? 'α = 1 is the plain fine-tuned model: 90 / 90, but after refinement slightly behind the dedicated model (7.0 vs 6.2 µm).'
+      : j < 6.2 ? `Every capture passes, and refined jitter is ${fmt(j)} µm, better than the dedicated model's 6.2. α = 0.4 was chosen: better on every seed.`
+      : `Still 90 / 90, but refined jitter (${fmt(j)} µm) is no better than the dedicated model.`;
+    const dd = i === 0 ? 'α = 0 ist das Fundament allein: Ohne Fine-Tuning übersieht es einige Löcher und besteht nur 29 von 90 Aufnahmen.'
+      : i === 6 ? 'α = 1 ist das reine feinjustierte Modell: 90 / 90, nach der Verfeinerung aber knapp hinter dem dedizierten Modell (7,0 vs. 6,2 µm).'
+      : j < 6.2 ? `Jede Aufnahme besteht, und der verfeinerte Jitter liegt bei ${fmt(j)} µm, besser als die 6,2 des dedizierten Modells. Gewählt wurde α = 0,4: besser bei jedem Seed.`
+      : `Weiterhin 90 / 90, aber der verfeinerte Jitter (${fmt(j)} µm) ist nicht besser als beim dedizierten Modell.`;
+    document.getElementById('bl-msg-en').textContent = en; document.getElementById('bl-msg-de').textContent = dd;
+  };
+  if (al) { al.addEventListener('input', blend); blend(); }
+
+  nums();
+  document.addEventListener('langchange', () => { nums(); charts.forEach(r => r(true)); if (al) blend(); });
 }
 
 </script>
