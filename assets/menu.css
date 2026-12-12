@@ -63,3 +63,19 @@
 @media(prefers-reduced-motion:reduce){.drawer,.drawer.open,.dr-backdrop,.dr-toggle .chev{transition:none}}
 @media print{.drawer,.dr-backdrop,.menu-btn,.topbar{display:none!important}}
 @media(min-width:981px){.rail .dr-head{flex-wrap:wrap;row-gap:10px}.rail .dr-head .lang{order:3}}
+/* home page: menu always visible on the left on wide screens */
+@media(min-width:1200px){
+  body.rail-fixed{padding-left:300px}
+  .rail-fixed .drawer{width:300px;transform:none;visibility:visible;box-shadow:none;transition:none;z-index:30}
+  .rail-fixed .dr-x,.rail-fixed .dr-backdrop,.rail-fixed .menu-btn,.rail-fixed nav.top .me{display:none!important}
+  .rail-fixed nav.top .in{justify-content:flex-end}
+}
+@media(min-width:981px){.rail .menu-btn{display:none}}
+/* home: language switch lives in the rail when it is visible, in the top bar otherwise */
+@media(max-width:1199px){.rail-fixed .dr-head .lang{display:none}}
+@media(min-width:1200px){
+  .rail-fixed nav.top{display:none}
+  .rail-fixed .dr-head{flex-wrap:wrap;row-gap:10px}
+  .rail-fixed .dr-head .lang{order:3}
+}
+@media(min-width:1200px){html:has(body.rail-fixed){scroll-padding-top:16px}}

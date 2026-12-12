@@ -2,7 +2,8 @@
   const drawer = document.getElementById('drawer');
   const back = document.querySelector('.dr-backdrop');
   const btns = document.querySelectorAll('.menu-btn');
-  const railMode = () => document.body.classList.contains('rail') && matchMedia('(min-width:981px)').matches;
+  const railMode = () => (document.body.classList.contains('rail') && matchMedia('(min-width:981px)').matches) ||
+    (document.body.classList.contains('rail-fixed') && matchMedia('(min-width:1200px)').matches);
   let lastFocus = null;
 
   const open = () => {
@@ -75,5 +76,5 @@
     }, { threshold: [0, .15, .3, .5], rootMargin: '-20% 0px -45% 0px' });
     map.forEach((a, id) => { const s = document.getElementById(id); if (s) io.observe(s); });
   }
-  matchMedia('(min-width:981px)').addEventListener('change', () => { if (railMode()) close(false); });
+  for (const q of ['(min-width:981px)', '(min-width:1200px)']) matchMedia(q).addEventListener('change', () => { if (railMode()) close(false); });
 }

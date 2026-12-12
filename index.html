@@ -262,13 +262,13 @@ footer{padding:26px max(5vw,16px);border-top:1px solid var(--line);color:var(--m
 @media print{nav.top,.phone-foot,.lang{display:none}}
 </style>
 </head>
-<body>
+<body class="rail-fixed">
 <!--drawer:start-->
 <div class="dr-backdrop" data-dr-close hidden></div>
 <aside class="drawer" id="drawer" aria-label="Site menu">
   <div class="dr-head">
     <a class="dr-me" href="#top">Varun Kumar Mariserla<small lang="en">AI engineer · computer vision · LLMs</small><small lang="de">AI Engineer · Computer Vision · LLMs</small></a>
-    <button type="button" class="dr-x" data-dr-close aria-label="Close menu / Menü schließen">×</button>
+    <div class="lang" role="group" aria-label="Language / Sprache"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="de" aria-pressed="false">DE</button></div><button type="button" class="dr-x" data-dr-close aria-label="Close menu / Menü schließen">×</button>
   </div>
   <nav aria-label="Site">
     <ul class="dr-list">
