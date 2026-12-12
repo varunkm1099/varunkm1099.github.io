@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Varun Kumar Mariserla</title>
+<meta name="claude:search" content="Personal portfolio of an AI engineer with an English/German switch. Visitors read a featured computer-vision section with a schematic of part detection and CAD-based labelling, then projects (a permission-aware RAG copilot with measured retrieval results, a WhatsApp booking assistant with a chat demo, a knowledge-graph thesis), an experience timeline, skills, education and contact links, and download the CV. Clean white page with a large portrait, alpine-blue bands and yellow highlights, like a developer resume site.">
+<meta name="description" content="Varun Kumar Mariserla, AI engineer for computer vision, LLM agents and RAG. Projects, experience at TRUMPF and Dürr, CV download. English and German.">
+<meta property="og:title" content="Varun Kumar Mariserla, AI engineer">
+<meta property="og:description" content="Computer vision, LLM agents and RAG for industry. Projects, experience and CV.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://varunkm1099.github.io/">
+<meta property="og:image" content="https://varunkm1099.github.io/assets/headshot.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://varunkm1099.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f5d86'/%3E%3Cpath d='M14 18h9l9 24 9-24h9L37 48h-10z' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Varun Kumar Mariserla","jobTitle":"AI Engineer","url":"https://varunkm1099.github.io/","image":"https://varunkm1099.github.io/assets/headshot.jpg","email":"mailto:varunkumarmariserla@gmail.com","sameAs":["https://www.linkedin.com/in/varun-kumar-mariserla-6843201b6/","https://github.com/varunkm1099"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Technische Hochschule Rosenheim"},{"@type":"CollegeOrUniversity","name":"JNTU Hyderabad"}],"knowsLanguage":["en","de"]}
+</script>
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--mut:light-dark(#4b5661,#a9b3bd);
+  --line:light-dark(#e2e6ea,#27313b);--panel:light-dark(#f3f5f7,#171f27);
+  --blue:light-dark(#2f5d86,#8fb8dc);--field:light-dark(#2f5d86,#1c3349);--yel:#ffd84a;--on-yel:#101418;
+  --f:"Manrope","Segoe UI",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 var(--f);overflow-x:clip;-webkit-font-smoothing:antialiased}
+html:not([data-lang=de]) body [lang=de],html[data-lang=de] body [lang=en]{display:none!important}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,52px);font-weight:800}
+h2{font-size:clamp(28px,3.8vw,42px);font-weight:800}
+h3{font-size:20px;font-weight:700;letter-spacing:-.01em}
+p{margin:0}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
+.band{padding-block:clamp(48px,7vw,96px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+.lead{font-size:clamp(17px,1.6vw,19px);color:var(--mut);max-width:40em}
+.kick{font-weight:700;color:var(--blue);font-size:15px;margin-bottom:10px;display:block}
+.head{display:grid;gap:12px;margin-bottom:40px;max-width:46rem}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .in{display:flex;align-items:center;gap:18px;padding:10px max(5vw,16px);max-width:none}
+nav .me{font-weight:800;text-decoration:none;margin-right:auto;white-space:nowrap}
+nav .links{display:flex;gap:4px}
+nav .links a{text-decoration:none;font-weight:600;font-size:15px;color:var(--mut);padding:10px 10px;border-radius:8px}
+nav .links a:hover{color:var(--ink);background:var(--panel)}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:99px;padding:3px}
+.lang button{font:700 14px var(--f);border:0;background:none;color:var(--mut);padding:8px 12px;min-height:38px;border-radius:99px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+@media(max-width:860px){nav .links{display:none}}
+
+/* buttons */
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:11px 20px;border-radius:99px;font-weight:700;text-decoration:none;border:1.5px solid var(--ink);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* hero */
+.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero-copy{display:grid;gap:22px}
+.role{font-size:clamp(20px,2.3vw,26px);font-weight:700;color:var(--blue);line-height:1.25}
+.facts{display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--mut);font-size:15px;padding:0;margin:0;list-style:none}
+.facts li{display:flex;align-items:center;gap:8px}
+.facts li::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--yel);flex:none}
+.facts b{color:var(--ink)}
+.portrait{position:relative;justify-self:center;width:min(100%,440px)}
+.portrait::before{content:"";position:absolute;inset:10% -6% -5% 12%;background:var(--yel);border-radius:28px}
+.portrait img{position:relative;border-radius:24px;aspect-ratio:9/10;object-fit:cover;width:100%;height:auto;box-shadow:0 30px 60px -30px rgba(16,20,24,.45)}
+.portrait figcaption{position:absolute;left:-14px;bottom:28px;background:var(--bg);color:var(--ink);border-radius:14px;padding:10px 14px;font-size:14px;font-weight:600;box-shadow:0 10px 30px -12px rgba(16,20,24,.35);display:flex;gap:10px;align-items:center}
+.portrait figcaption img{width:34px;height:34px!important;object-fit:contain;border-radius:6px;box-shadow:none;aspect-ratio:auto;background:#fff;padding:3px}
+@media(max-width:760px){.hero .in{grid-template-columns:1fr}.portrait{order:-1;width:min(78%,340px);margin-bottom:40px!important}.portrait img{object-position:50% 20%}.portrait figcaption{left:50%;bottom:-24px;transform:translateX(-50%);white-space:nowrap;width:max-content;font-size:13.5px;padding:8px 12px}}
+
+/* feature band */
+.feat{background:var(--field);color:#fff}
+.feat .kick{color:var(--yel)}
+.feat .lead{color:#d6e2ee}
+.feat a{color:#fff}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:34px}
+.fig{border-top:2px solid rgba(255,255,255,.35);padding-top:12px}
+.fig b{display:inline-block;font-size:clamp(30px,4vw,46px);font-weight:800;line-height:1;letter-spacing:-.03em}
+.fig:first-child b{background:var(--yel);color:var(--on-yel);padding:4px 10px;border-radius:8px;margin-left:-2px}
+.fig span{display:block;margin-top:8px;font-size:15px;color:#d6e2ee}
+@media(max-width:720px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+@media(max-width:860px){.split{grid-template-columns:1fr}}
+.card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:clamp(18px,2.4vw,28px)}
+.card h3{margin-bottom:14px}
+.bars{display:grid;gap:12px}
+.bar{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 3.2em;gap:10px;align-items:center;font-size:15px}
+.bar i{display:block;height:14px;border-radius:99px;background:rgba(255,255,255,.18)}
+.bar i s{display:block;height:100%;border-radius:99px;background:#9fc4e4}
+.bar.best i s{background:var(--yel)}
+.bar em{font-style:normal;font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+.note{font-size:14px;color:#c4d3e1;margin-top:14px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0;padding:0;list-style:none}
+.flow li{background:rgba(255,255,255,.12);border-radius:10px;padding:7px 11px;font-weight:600;font-size:14.5px}
+.flow li.arrow{background:none;padding:0 2px;opacity:.7}
+.learn{display:grid;gap:12px;margin:18px 0 0;padding:0;list-style:none}
+.learn li{padding-left:18px;position:relative}
+.learn li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:2px;background:var(--yel)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.tags li{font-size:13.5px;font-weight:600;border:1px solid var(--line);border-radius:99px;padding:4px 11px;color:var(--mut)}
+.feat .tags li{border-color:rgba(255,255,255,.28);color:#e4edf5}
+.feat .btn{border-color:#fff}
+.feat .btn.main{background:#fff;color:#14283a}
+
+/* light feature (Atlas) */
+.lf{background:var(--panel)}
+.lf .fig{border-top-color:var(--line)}.lf .fig span{color:var(--mut)}
+.lf .card{background:var(--bg);border-color:var(--line)}
+.lf .bar i{background:var(--line)}.lf .bar i s{background:var(--blue)}.lf .bar.best i s{background:var(--yel)}
+.lf .note{color:var(--mut)}.lf .flow li{background:var(--panel)}
+
+/* vision feature */
+.vis{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+@media(max-width:860px){.vis{grid-template-columns:1fr}}
+.scene{margin:0}
+.scene svg{width:100%;height:auto;display:block;border-radius:18px;box-shadow:0 30px 60px -30px rgba(0,0,0,.55)}
+.scene figcaption{font-size:14px;color:#c4d3e1;margin-top:10px}
+.feat .steps li{border-bottom-color:rgba(255,255,255,.18)}
+.feat .steps li::before{background:rgba(255,255,255,.14);color:var(--yel)}
+.feat .steps span{color:#d6e2ee}
+.road{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:40px;padding:0;list-style:none}
+@media(max-width:860px){.road{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.road{grid-template-columns:1fr}}
+.road li{border-top:2px solid rgba(255,255,255,.35);padding-top:12px;display:grid;gap:4px;align-content:start}
+.road b{font-size:15px;color:#d6e2ee}
+.road strong{font-size:17px}
+.road span{font-size:14.5px;color:#c4d3e1}
+.road li.now{border-top-color:var(--yel)}
+.road li.now b{color:var(--yel)}
+.rigor{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+@media(max-width:860px){.rigor{grid-template-columns:1fr}}
+.rigor div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:14px 16px;font-size:15px;color:#d6e2ee}
+.rigor b{display:block;color:#fff;font-size:16px;margin-bottom:2px}
+
+/* whatsapp */
+.wa .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:clamp(28px,5vw,72px);align-items:start}
+@media(max-width:860px){.wa .in{grid-template-columns:1fr}}
+.wa-copy{display:grid;gap:22px}
+.steps{display:grid;gap:0;margin:0;padding:0;list-style:none;counter-reset:s}
+.steps li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.steps li::before{counter-increment:s;content:counter(s);width:30px;height:30px;border-radius:50%;background:var(--panel);display:grid;place-items:center;font-weight:800;font-size:14px;color:var(--blue)}
+.steps b{display:block}
+.steps span{color:var(--mut);font-size:15px}
+.rule{background:var(--yel);color:var(--on-yel);border-radius:14px;padding:16px 18px;font-weight:600}
+.phone{justify-self:center;width:min(100%,360px);background:#101418;border-radius:40px;padding:12px;box-shadow:0 40px 80px -40px rgba(16,20,24,.6);position:sticky;top:90px}
+.screen{background:#ece5dd;border-radius:30px;overflow:hidden;display:flex;flex-direction:column;height:600px}
+.bar-top{background:#1f6f5c;color:#fff;padding:14px 16px;display:flex;gap:10px;align-items:center}
+.bar-top i{width:36px;height:36px;border-radius:50%;background:#ffd84a;display:grid;place-items:center;font-style:normal;font-weight:800;color:#101418}
+.bar-top b{display:block;font-size:15px}.bar-top small{font-size:12.5px;opacity:.85}
+.chat{flex:1;overflow-y:auto;padding:14px 12px;display:flex;flex-direction:column;gap:8px;color:#101418}
+.msg{max-width:84%;padding:8px 11px;border-radius:12px;font-size:14.5px;line-height:1.42;box-shadow:0 1px 1px rgba(0,0,0,.08)}
+.msg.u{align-self:flex-end;background:#d9fdd3;border-top-right-radius:4px}
+.msg.b{align-self:flex-start;background:#fff;border-top-left-radius:4px}
+.msg .opts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.msg .opts span{border:1px solid #1f6f5c;color:#1f6f5c;border-radius:99px;padding:3px 10px;font-weight:700;font-size:13.5px}
+.msg .opts span.on{background:#1f6f5c;color:#fff}
+.msg.hide{display:none}
+.typing{align-self:flex-start;background:#fff;border-radius:12px;padding:10px 14px;display:flex;gap:4px}
+.typing i{width:7px;height:7px;border-radius:50%;background:#8a949e;animation:blink 1s infinite}
+.typing i:nth-child(2){animation-delay:.2s}.typing i:nth-child(3){animation-delay:.4s}
+@keyframes blink{50%{opacity:.25}}
+.phone-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 6px 2px;color:#c6ccd2;font-size:13px}
+.phone-foot button{font:700 14px var(--f);background:#ffd84a;color:#101418;border:0;border-radius:99px;padding:10px 16px;min-height:44px;cursor:pointer}
+
+/* thesis */
+.thesis{background:var(--panel)}
+.kg{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1.1fr) auto minmax(0,1fr);gap:12px;align-items:center;margin:8px 0 28px}
+.kg > div{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:16px;text-align:center;font-weight:700}
+.kg > div small{display:block;font-weight:500;color:var(--mut);font-size:14px;margin-top:4px}
+.kg .core{background:var(--blue);color:var(--bg);border:0}
+.kg .core small{color:inherit;opacity:.85}
+.kg .ar{color:var(--mut);font-size:22px;font-weight:800}
+.stores{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:8px}
+.stores span{font-size:13px;font-weight:600;background:var(--panel);border-radius:8px;padding:3px 8px}
+@media(max-width:860px){.kg{grid-template-columns:1fr}.kg .ar{transform:rotate(90deg);justify-self:center}}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,36px)}
+@media(max-width:860px){.cols3{grid-template-columns:1fr}}
+.cols3 h3{font-size:17px;margin-bottom:6px}.cols3 p{color:var(--mut);font-size:15.5px}
+.conf{margin-top:26px;font-size:14.5px;color:var(--mut);border-left:3px solid var(--yel);padding-left:12px}
+
+/* more projects */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.proj{border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:12px;background:var(--bg)}
+.proj .meta{font-size:14px;color:var(--mut);font-weight:600}
+.proj p{color:var(--mut);font-size:15.5px}
+.proj .num{font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1}
+.proj .num small{display:block;font-size:13.5px;font-weight:600;color:var(--mut);letter-spacing:0;margin-top:6px;line-height:1.35}
+.proj .go{margin-top:auto;font-weight:700;color:var(--blue);text-decoration:none}
+.proj .go:hover{text-decoration:underline}
+
+/* experience */
+.span{margin-bottom:40px}
+.track{position:relative;display:grid;gap:6px;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 12.5%);background-position:-1px 0}
+.lane{position:relative;height:24px}
+.seg{position:absolute;top:0;bottom:0;border-radius:6px;background:var(--blue)}
+.seg.now{background:var(--yel)}
+.seg.edu{background:color-mix(in srgb,var(--blue) 35%,var(--panel))}
+.lab{position:absolute;top:50%;transform:translateY(-50%);font-size:13px;font-weight:700;white-space:nowrap;color:var(--ink)}
+.lab.in{padding-left:8px}
+.years{display:flex;justify-content:space-between;font-size:13px;color:var(--mut);margin-top:6px;font-variant-numeric:tabular-nums}
+.jobs{display:grid;gap:0}
+.job{display:grid;grid-template-columns:72px minmax(0,1fr);gap:clamp(14px,2.5vw,28px);padding:28px 0;border-top:1px solid var(--line)}
+.logo{width:72px;height:72px;border-radius:16px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;padding:9px;font-weight:800;color:#2f5d86;font-size:20px}
+.logo img{max-height:100%;object-fit:contain}
+.job-h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;align-items:baseline}
+.job-h span{color:var(--mut);font-weight:600;font-size:15px;font-variant-numeric:tabular-nums}
+.job .r{color:var(--blue);font-weight:700;margin:2px 0 10px}
+.job ul:not(.tags){margin:0 0 14px;padding-left:18px;display:grid;gap:6px}
+.job ul:not(.tags) li::marker{color:var(--blue)}
+.job-h .pill-now{color:var(--on-yel);background:var(--yel);color:var(--on-yel);font-size:12.5px;font-weight:800;border-radius:99px;padding:2px 9px;margin-left:8px;vertical-align:3px}
+
+/* skills */
+.skills{background:var(--panel)}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px}
+.sk h3{font-size:17px;margin-bottom:12px}
+.sk .tags li{background:var(--bg)}
+
+/* education + languages */
+.edu{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
+@media(max-width:860px){.edu{grid-template-columns:1fr}}
+.school{display:grid;grid-template-columns:72px minmax(0,1fr);gap:20px;padding:22px 0;border-top:1px solid var(--line)}
+.school p{color:var(--mut);font-size:15.5px}
+.cefr{display:grid;gap:22px}
+.cefr h3{font-size:17px;margin-bottom:8px;display:flex;justify-content:space-between}
+.cefr h3 span{color:var(--blue)}
+.lvl{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
+.lvl i{height:30px;border-radius:6px;background:var(--panel);font-style:normal;font-size:12.5px;font-weight:700;color:var(--mut);display:grid;place-items:center}
+.lvl i.on{background:var(--blue);color:var(--bg)}
+.lvl i.top{background:var(--yel);color:var(--on-yel)}
+
+/* about */
+.about{background:#1d3347;color:#fff}
+.about .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+.about .txt{display:grid;gap:18px}
+.about p{max-width:38em;font-size:clamp(16.5px,1.6vw,18.5px);color:#dfe7ee}
+.about figure{margin:0;justify-self:center;width:min(100%,460px)}
+.about figure img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:24px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+@media(max-width:760px){.about .in{grid-template-columns:1fr}.about figure{width:min(86%,360px)}}
+
+/* contact */
+.contact .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:end}
+@media(max-width:860px){.contact .in{grid-template-columns:1fr}}
+.mail{font-size:clamp(19px,2.6vw,28px);font-weight:800;word-break:break-all;text-decoration:none;border-bottom:3px solid var(--yel)}
+.clist{display:grid;gap:0;margin:0;padding:0;list-style:none}
+.clist a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:700;min-height:44px}
+.clist a span{color:var(--mut);font-weight:500;font-size:15px}
+footer{padding:26px max(5vw,16px);border-top:1px solid var(--line);color:var(--mut);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}.typing i{animation:none}}
+@media print{nav,.phone-foot,.lang{display:none}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="in">
+    <a class="me" href="#top">Varun Kumar Mariserla</a>
+    <div class="links">
+      <a href="#projects"><span lang="en">Work</span><span lang="de">Arbeit</span></a>
+      <a href="#experience"><span lang="en">Experience</span><span lang="de">Erfahrung</span></a>
+      <a href="#skills"><span lang="en">Skills</span><span lang="de">Skills</span></a>
+      <a href="#education"><span lang="en">Education</span><span lang="de">Bildung</span></a>
+      <a href="#contact"><span lang="en">Contact</span><span lang="de">Kontakt</span></a>
+    </div>
+    <div class="lang" role="group" aria-label="Language / Sprache">
+      <button type="button" id="l-en" data-l="en" aria-pressed="true">EN</button>
+      <button type="button" id="l-de" data-l="de" aria-pressed="false">DE</button>
+    </div>
+  </div>
+</nav>
+
+<header class="band hero" id="top">
+  <div class="in">
+    <div class="hero-copy">
+      <h1>Varun Kumar Mariserla</h1>
+      <p class="role" lang="en">AI engineer for computer vision, LLM agents and RAG</p>
+      <p class="role" lang="de">AI Engineer für Computer Vision, LLM-Agenten und RAG</p>
+      <p class="lead" lang="en">I build AI systems for industry: vision models that recognise and inspect parts, trained on synthetic CAD data, and retrieval and agents that cite their sources and respect access rights. Currently at TRUMPF; master's thesis at Dürr on knowledge graphs for LLM query planning.</p>
+      <p class="lead" lang="de">Ich entwickle KI-Systeme für die Industrie: Vision-Modelle, die Bauteile erkennen und prüfen, trainiert auf synthetischen CAD-Daten, sowie Retrieval und Agenten, die ihre Quellen belegen und Zugriffsrechte einhalten. Derzeit bei TRUMPF; Masterarbeit bei Dürr zu Knowledge Graphs für LLM-Abfrageplanung.</p>
+      <div class="btns">
+        <a class="btn main" href="Varun_Kumar_Mariserla_CV_EN.pdf" lang="en"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 19h16"/></svg>Download CV</a>
+        <a class="btn main" href="Varun_Kumar_Mariserla_CV_DE.pdf" lang="de"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 19h16"/></svg>Lebenslauf (PDF)</a>
+        <a class="btn" href="https://www.linkedin.com/in/varun-kumar-mariserla-6843201b6/" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.67 4.8 6.13V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg>LinkedIn</a>
+        <a class="btn" href="https://github.com/varunkm1099" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>GitHub</a>
+      </div>
+      <ul class="facts">
+        <li><span lang="en"><b>Now:</b> ML &amp; CV intern, TRUMPF</span><span lang="de"><b>Aktuell:</b> Praktikant ML &amp; CV, TRUMPF</span></li>
+        <li><span lang="en">M.Eng., TH Rosenheim</span><span lang="de">M.Eng., TH Rosenheim</span></li>
+        <li><span lang="en">German B2 · English C1</span><span lang="de">Deutsch B2 · Englisch C1</span></li>
+        <li><span lang="en">Stuttgart area, Germany</span><span lang="de">Raum Stuttgart</span></li>
+      </ul>
+    </div>
+    <figure class="portrait" style="margin:0">
+      <img src="assets/headshot.jpg" width="900" height="1004" alt="Portrait of Varun Kumar Mariserla">
+      <figcaption><img src="assets/logo-trumpf.png" alt=""><span lang="en">ML &amp; computer vision at TRUMPF</span><span lang="de">ML &amp; Computer Vision bei TRUMPF</span></figcaption>
+    </figure>
+  </div>
+</header>
+
+<main>
+<section class="band feat" id="projects" aria-labelledby="vis-h">
+  <div class="in">
+    <div class="head">
+      <span class="kick" lang="en">Now at TRUMPF · computer vision for laser processing</span><span class="kick" lang="de">Aktuell bei TRUMPF · Computer Vision für die Lasermaterialbearbeitung</span>
+      <h2 id="vis-h" lang="en">Recognising parts on the machine, with labels generated from CAD</h2>
+      <h2 lang="de">Bauteile an der Maschine erkennen, mit Labels direkt aus dem CAD</h2>
+      <p class="lead" lang="en">I build and validate machine-learning and computer-vision pipelines for camera-based process monitoring, quality assurance and part recognition. The bottleneck is labelled data, so labels come from CAD geometry projected into camera images, and training sets mix synthetic renderings with a few real captures.</p>
+      <p class="lead" lang="de">Ich entwickle und validiere ML- und Computer-Vision-Pipelines für kamerabasierte Prozessüberwachung, Qualitätssicherung und Bauteilerkennung. Der Engpass sind gelabelte Daten: Darum entstehen Labels durch Projektion von CAD-Geometrie in Kamerabilder, und Trainingsdaten kombinieren synthetische Renderings mit wenigen realen Aufnahmen.</p>
+    </div>
+
+    <div class="vis">
+      <figure class="scene">
+        <svg viewBox="0 0 520 390" role="img" aria-labelledby="sc-t">
+  <title id="sc-t">Schematic: a camera view of a sheet-metal part with its detection box, keypoints and projected CAD outline</title>
+  <defs>
+    <linearGradient id="tbl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26323d"/><stop offset="1" stop-color="#151d25"/></linearGradient>
+    <linearGradient id="met" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6ebef"/><stop offset="1" stop-color="#9aa7b3"/></linearGradient>
+  </defs>
+  <rect width="520" height="390" fill="url(#tbl)"/>
+  <g stroke="#3a4753" stroke-width="6">
+    <path d="M40 0V390M95 0V390M150 0V390M205 0V390M260 0V390M315 0V390M370 0V390M425 0V390M480 0V390"/>
+  </g>
+  <g stroke="#56636f" stroke-width="2" opacity=".6">
+    <path d="M40 0V390M95 0V390M150 0V390M205 0V390M260 0V390M315 0V390M370 0V390M425 0V390M480 0V390" stroke-dasharray="3 9"/>
+  </g>
+  <!-- part shadow and part -->
+  <path d="M138 128 L372 112 L384 176 L268 186 L282 300 L196 306 Z" fill="#0b1117" opacity=".55" transform="translate(10 12)"/>
+  <path d="M138 128 L372 112 L384 176 L268 186 L282 300 L196 306 Z" fill="url(#met)" stroke="#f5f7f9" stroke-width="1.5"/>
+  <path d="M138 128 L372 112 L376 132 L142 148 Z" fill="#fff" opacity=".35"/>
+  <circle cx="180" cy="150" r="11" fill="#1a232c"/><circle cx="330" cy="140" r="11" fill="#1a232c"/>
+  <circle cx="236" cy="268" r="13" fill="#1a232c"/><rect x="214" y="190" width="38" height="16" rx="8" fill="#1a232c"/>
+  <!-- projected CAD outline -->
+  <path d="M141 124 L374 108 L387 173 L271 183 L285 297 L199 303 Z" fill="none" stroke="#5fd3ff" stroke-width="2" stroke-dasharray="7 5"/>
+  <!-- detection box -->
+  <rect x="122" y="96" width="282" height="226" fill="none" stroke="#ffd84a" stroke-width="3"/>
+  <rect x="122" y="72" width="104" height="24" fill="#ffd84a"/>
+  <text x="130" y="89" font-family="Manrope,Segoe UI,sans-serif" font-size="14" font-weight="700" fill="#101418">part · YOLO</text>
+  <!-- keypoints -->
+  <g stroke="#ff5fa2" stroke-width="2" fill="none" opacity=".9"><path d="M138 128 L372 112 L384 176 L268 186 L282 300 L196 306 Z"/></g>
+  <g fill="#ff5fa2" stroke="#fff" stroke-width="2">
+    <circle cx="138" cy="128" r="6"/><circle cx="372" cy="112" r="6"/><circle cx="384" cy="176" r="6"/>
+    <circle cx="268" cy="186" r="6"/><circle cx="282" cy="300" r="6"/><circle cx="196" cy="306" r="6"/>
+  </g>
+  <!-- labels in place -->
+  <g font-family="Manrope,Segoe UI,sans-serif" font-size="13.5" font-weight="700">
+    <rect x="300" y="226" width="150" height="24" rx="6" fill="#101418" opacity=".85"/><text x="309" y="243" fill="#ff8cc0">keypoints · HRNet</text>
+    <rect x="300" y="256" width="196" height="24" rx="6" fill="#101418" opacity=".85"/><text x="309" y="273" fill="#5fd3ff">CAD outline → pixel labels</text>
+  </g>
+  <!-- viewfinder -->
+  <g stroke="#fff" stroke-width="3" fill="none" opacity=".75">
+    <path d="M16 44V16H44M476 16H504V44M504 346V374H476M44 374H16V346"/>
+  </g>
+</svg>
+        <figcaption lang="en">Schematic drawing, not company data: one camera view with the detection box, the part's keypoints and its CAD outline projected into the image.</figcaption>
+        <figcaption lang="de">Schematische Darstellung, keine Firmendaten: ein Kamerabild mit Detektionsbox, Keypoints des Bauteils und seiner in das Bild projizierten CAD-Kontur.</figcaption>
+      </figure>
+      <ol class="steps">
+        <li><div><b lang="en">CAD to scene</b><b lang="de">Vom CAD zur Szene</b><span lang="en">CAD-based image generation and 3D scenes in Blender.</span><span lang="de">CAD-basierte Bilddatengenerierung und 3D-Szenen in Blender.</span></div></li>
+        <li><div><b lang="en">Labels from CAD</b><b lang="de">Labels aus dem CAD</b><span lang="en">(Semi-)automated annotation: CAD geometry projected into camera images gives pixel-accurate labels.</span><span lang="de">(Semi-)automatisierte Annotation: In Kamerabilder projizierte CAD-Geometrie liefert pixelgenaue Labels.</span></div></li>
+        <li><div><b lang="en">Train a foundation model</b><b lang="de">Foundation Model trainieren</b><span lang="en">Object detection (YOLO) and keypoint estimation (HRNet) on 9 CAD-based parts, in PyTorch and TensorFlow on GPU.</span><span lang="de">Objekterkennung (YOLO) und Keypoint-Estimation (HRNet) auf 9 CAD-basierten Bauteilen, mit PyTorch und TensorFlow auf GPU.</span></div></li>
+        <li><div><b lang="en">Adapt to new parts</b><b lang="de">Auf neue Bauteile übertragen</b><span lang="en">Fine-tuning on parts the model has never seen.</span><span lang="de">Fine-Tuning auf Bauteile, die das Modell nie gesehen hat.</span></div></li>
+        <li><div><b lang="en">Prove it on real images</b><b lang="de">An echten Bildern beweisen</b><span lang="en">Sim-to-real validation on real captures from several machines, with automated validation reports.</span><span lang="de">Sim-to-Real-Validierung an realen Aufnahmen mehrerer Maschinen, mit automatisierten Validierungsreports.</span></div></li>
+      </ol>
+    </div>
+
+    <div class="rigor">
+      <div><b lang="en">Experiments, not hunches</b><b lang="de">Experimente statt Bauchgefühl</b><span lang="en">Multi-seed comparisons of backbone initialisation, layer freezing and learning-rate warm-up.</span><span lang="de">Multi-Seed-Vergleiche zu Backbone-Initialisierung, Layer Freezing und Learning-Rate-Warmup.</span></div>
+      <div><b lang="en">Found a hidden bug</b><b lang="de">Versteckten Fehler gefunden</b><span lang="en">Uncovered non-determinism in the data augmentation while comparing runs.</span><span lang="de">Nichtdeterminismus in der Datenaugmentation beim Vergleich von Läufen aufgedeckt.</span></div>
+      <div><b lang="en">Built to ship</b><b lang="de">Für den Einsatz gebaut</b><span lang="en">Integrated with software developers: object-oriented code, unit tests and CI in Azure DevOps.</span><span lang="de">Integration mit Softwareentwicklern: objektorientierter Code, Unit-Tests und CI in Azure DevOps.</span></div>
+    </div>
+
+    <ol class="road" aria-label="Vision inspection track record">
+      <li><b>2022 · Tata Advanced Systems</b><strong lang="en">Steel-surface defects</strong><strong lang="de">Stahloberflächendefekte</strong><span lang="en">U-Net segmentation in a machine-vision pipeline.</span><span lang="de">U-Net-Segmentierung in einer Machine-Vision-Pipeline.</span></li>
+      <li><b>2023 · Agile Integrated Engineers</b><strong lang="en">Automated part inspection</strong><strong lang="de">Automatisierte Bauteilinspektion</strong><span lang="en">YOLOv8n detection + ResNet18 good/defect classification.</span><span lang="de">YOLOv8n-Erkennung + ResNet18-Gut/Schlecht-Klassifikation.</span></li>
+      <li><b>TH Rosenheim · DBU</b><strong lang="en">Cloud detection</strong><strong lang="de">Wolkenerkennung</strong><span lang="en">U-Net and DeepLabv3+ on all-sky-camera images.</span><span lang="de">U-Net und DeepLabv3+ auf All-Sky-Kamerabildern.</span></li>
+      <li class="now"><b lang="en">2026 · TRUMPF · now</b><b lang="de">2026 · TRUMPF · aktuell</b><strong lang="en">Foundation models from CAD</strong><strong lang="de">Foundation Models aus CAD</strong><span lang="en">Synthetic data, auto-labels, sim-to-real.</span><span lang="de">Synthetische Daten, Auto-Labels, Sim-to-Real.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band lf" id="atlas" aria-labelledby="atlas-h">
+  <div class="in">
+    <div class="head">
+      <span class="kick" lang="en">Open-source project · LLMs &amp; RAG</span><span class="kick" lang="de">Open-Source-Projekt · LLMs &amp; RAG</span>
+      <h2 id="atlas-h">Atlas: <span lang="en">a knowledge copilot that never leaks a document</span><span lang="de">ein Wissens-Copilot, der kein Dokument preisgibt</span></h2>
+      <p class="lead" lang="en">Atlas answers employee questions from wikis, PDFs, Word files, diagrams and screenshots, always with citations, and only from documents the asking user may see. Every design choice is backed by a measured evaluation, and the whole stack runs on free resources.</p>
+      <p class="lead" lang="de">Atlas beantwortet Mitarbeiterfragen aus Wikis, PDFs, Word-Dateien, Diagrammen und Screenshots, immer mit Quellenangaben und nur aus Dokumenten, die die fragende Person sehen darf. Jede Designentscheidung ist durch eine gemessene Evaluation belegt, und der gesamte Stack läuft auf kostenlosen Ressourcen.</p>
+    </div>
+
+    <div class="figs">
+      <div class="fig"><b>0</b><span lang="en">permission leaks on access-denied questions</span><span lang="de">Berechtigungslecks bei gesperrten Fragen</span></div>
+      <div class="fig"><b>100%</b><span lang="en">correct refusals, at a 2.7% false-refusal rate</span><span lang="de">korrekte Ablehnungen, bei 2,7 % Fehlablehnungen</span></div>
+      <div class="fig"><b>1.000</b><span lang="en">hit@5 on a 45-question golden set</span><span lang="de">hit@5 auf einem Golden Set mit 45 Fragen</span></div>
+      <div class="fig"><b>0.926</b><span lang="en">MRR with hybrid search + reranker</span><span lang="de">MRR mit Hybrid-Suche + Reranker</span></div>
+    </div>
+
+    <div class="split">
+      <div class="card">
+        <h3 lang="en">What each retrieval stage adds (MRR)</h3><h3 lang="de">Was jede Retrieval-Stufe bringt (MRR)</h3>
+        <div class="bars">
+          <div class="bar"><span lang="en">Dense only</span><span lang="de">Nur Dense</span><i><s style="width:83.5%"></s></i><em>0.835</em></div>
+          <div class="bar"><span lang="en">BM25 only</span><span lang="de">Nur BM25</span><i><s style="width:90.3%"></s></i><em>0.903</em></div>
+          <div class="bar"><span lang="en">Hybrid (RRF)</span><span lang="de">Hybrid (RRF)</span><i><s style="width:90.9%"></s></i><em>0.909</em></div>
+          <div class="bar best"><span lang="en">Hybrid + reranker</span><span lang="de">Hybrid + Reranker</span><i><s style="width:92.6%"></s></i><em>0.926</em></div>
+        </div>
+        <p class="note" lang="en">45 questions in 9 categories over 96 documents with realistic hard negatives. Laptop CPU, no GPU. Reproducible with <code>make eval</code>.</p>
+        <p class="note" lang="de">45 Fragen in 9 Kategorien über 96 Dokumente mit realistischen Hard Negatives. Laptop-CPU, keine GPU. Reproduzierbar mit <code>make eval</code>.</p>
+      </div>
+      <div class="card">
+        <h3 lang="en">How a question flows</h3><h3 lang="de">So läuft eine Frage durch</h3>
+        <ul class="flow" aria-label="Agent pipeline">
+          <li>Guardrails</li><li class="arrow">→</li><li lang="en">Semantic cache</li><li lang="de">Semantischer Cache</li><li class="arrow">→</li><li lang="en">Plan &amp; rewrite</li><li lang="de">Planen &amp; umformulieren</li><li class="arrow">→</li><li lang="en">Hybrid retrieval + ACL filter</li><li lang="de">Hybrid-Retrieval + ACL-Filter</li><li class="arrow">→</li><li lang="en">Rerank</li><li lang="de">Reranking</li><li class="arrow">→</li><li lang="en">Generate (streamed)</li><li lang="de">Generieren (Streaming)</li><li class="arrow">→</li><li lang="en">Verify citations</li><li lang="de">Zitate prüfen</li>
+        </ul>
+        <ul class="learn" lang="en">
+          <li><b>Hybrid beats dense.</b> Dense-only search missed exact identifiers like error codes; adding BM25 fixed every miss (hit@5 0.919 → 1.000).</li>
+          <li><b>The reranker is a calibration tool.</b> Its scores can be thresholded, which gives a refusal gate that needs no LLM call.</li>
+          <li><b>Bigger isn't better.</b> A 33M reranker beat a 278M one (MRR 0.926 vs 0.882) at a third of the latency.</li>
+          <li><b>Images need OCR.</b> CLIP alone couldn't find a label in a floor plan; local OCR fixed it.</li>
+        </ul>
+        <ul class="learn" lang="de">
+          <li><b>Hybrid schlägt Dense.</b> Reine Vektorsuche verfehlte exakte Kennungen wie Fehlercodes; BM25 behob jeden Fehltreffer (hit@5 0,919 → 1,000).</li>
+          <li><b>Der Reranker ist ein Kalibrierungswerkzeug.</b> Seine Scores lassen sich mit Schwellwerten nutzen: ein Ablehnungs-Gate ganz ohne LLM-Aufruf.</li>
+          <li><b>Größer ist nicht besser.</b> Ein 33M-Reranker schlug ein 278M-Modell (MRR 0,926 vs. 0,882) bei einem Drittel der Latenz.</li>
+          <li><b>Bilder brauchen OCR.</b> CLIP allein fand eine Beschriftung im Grundriss nicht; lokales OCR schon.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:center;margin-top:32px">
+      <ul class="tags">
+        <li>Python</li><li>FastAPI</li><li>LangGraph</li><li>Qdrant</li><li>BM25 + dense + CLIP</li><li>Cross-encoder</li><li>OCR</li><li>PostgreSQL</li><li>React + TypeScript</li><li>MCP server</li><li>Docker</li><li>GitHub Actions</li>
+      </ul>
+      <div class="btns">
+        <a class="btn main" href="https://github.com/varunkm1099/atlas" rel="noopener"><span lang="en">Code &amp; 14 design decisions</span><span lang="de">Code &amp; 14 Designentscheidungen</span> →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band wa" aria-labelledby="wa-h">
+  <div class="in">
+    <div class="wa-copy">
+      <div class="head" style="margin-bottom:6px">
+        <span class="kick" lang="en">Freelance prototype · real estate · 2026</span><span class="kick" lang="de">Freelance-Prototyp · Immobilien · 2026</span>
+        <h2 id="wa-h" lang="en">A WhatsApp assistant that qualifies leads and books viewings</h2>
+        <h2 lang="de">Ein WhatsApp-Assistent, der Leads qualifiziert und Besichtigungen bucht</h2>
+        <p class="lead" lang="en">Agencies lose leads when nobody answers at 9 pm. This bilingual (DE/EN) agent replies around the clock, asks for budget, rooms and move-in date, and books viewings straight into the right agent's calendar.</p>
+        <p class="lead" lang="de">Makler verlieren Leads, wenn um 21 Uhr niemand antwortet. Dieser zweisprachige Agent (DE/EN) antwortet rund um die Uhr, fragt Budget, Zimmer und Einzugstermin ab und bucht Besichtigungen direkt in den Kalender des passenden Maklers.</p>
+      </div>
+      <p class="rule" lang="en">Design rule: the AI never decides facts. Listings, prices, free times and bookings come from data and are checked in code; confirmations are fixed texts.</p>
+      <p class="rule" lang="de">Designregel: Die KI entscheidet keine Fakten. Objekte, Preise, freie Termine und Buchungen kommen aus Daten und werden im Code geprüft; Bestätigungen sind feste Texte.</p>
+      <ol class="steps">
+        <li><div><b lang="en">Inbound</b><b lang="de">Eingang</b><span lang="en">Webhook from the WhatsApp Cloud API; duplicates dropped, quick follow-ups answered together.</span><span lang="de">Webhook der WhatsApp Cloud API; Duplikate verworfen, schnelle Folgenachrichten gebündelt.</span></div></li>
+        <li><div><b lang="en">Context</b><b lang="de">Kontext</b><span lang="en">Listings, agents and scoring rules from Google Sheets; real free slots from Google Calendar.</span><span lang="de">Objekte, Makler und Scoring-Regeln aus Google Sheets; echte freie Termine aus Google Calendar.</span></div></li>
+        <li><div><b lang="en">AI</b><b lang="de">KI</b><span lang="en">Gemini answers in strict JSON; on any error or timeout, Groq takes over automatically.</span><span lang="de">Gemini antwortet in striktem JSON; bei Fehler oder Timeout übernimmt automatisch Groq.</span></div></li>
+        <li><div><b lang="en">Validate &amp; score</b><b lang="de">Validieren &amp; bewerten</b><span lang="en">Listing IDs, prices, dates and slots are verified; the lead score is computed in code, not by the model.</span><span lang="de">Objekt-IDs, Preise, Daten und Slots werden geprüft; der Lead-Score wird im Code berechnet, nicht vom Modell.</span></div></li>
+        <li><div><b lang="en">Act</b><b lang="de">Ausführen</b><span lang="en">Reply, book (re-checked against the calendar), reschedule, cancel, hand off to a human, or delete data (GDPR).</span><span lang="de">Antworten, buchen (erneut gegen den Kalender geprüft), umbuchen, stornieren, an Menschen übergeben oder Daten löschen (DSGVO).</span></div></li>
+      </ol>
+      <ul class="tags">
+        <li>n8n (Docker)</li><li>WhatsApp Cloud API</li><li>Gemini + Groq</li><li>Google Calendar / Sheets / Gmail</li><li>OAuth2</li><li>JavaScript</li><li lang="en">88 unit tests</li><li lang="de">88 Unit-Tests</li>
+      </ul>
+    </div>
+
+    <div class="phone" aria-label="Example chat">
+      <div class="screen">
+        <div class="bar-top"><i>R</i><div><b lang="en">Rental assistant</b><b lang="de">Vermietungsassistent</b><small lang="en">replies instantly</small><small lang="de">antwortet sofort</small></div></div>
+        <div class="chat" id="chat">
+          <div class="msg u" lang="en">Hi! I'm looking for a 2-room flat to rent, max €1,300 warm.</div>
+          <div class="msg u" lang="de">Hallo! Ich suche eine 2-Zimmer-Mietwohnung, max. 1.300 € warm.</div>
+          <div class="msg b" lang="en">Hi! Two listings match: 2 rooms, 58 m², €1,180 warm, free from 1 Feb; and 2 rooms, 64 m², €1,290 warm, free now. When would you like to move in?</div>
+          <div class="msg b" lang="de">Hallo! Zwei Objekte passen: 2 Zimmer, 58 m², 1.180 € warm, frei ab 1.2.; und 2 Zimmer, 64 m², 1.290 € warm, sofort frei. Wann möchten Sie einziehen?</div>
+          <div class="msg u" lang="en">February. Can I see the first one on Saturday?</div>
+          <div class="msg u" lang="de">Im Februar. Kann ich die erste am Samstag besichtigen?</div>
+          <div class="msg b" lang="en">Sure. Free viewing times on Saturday:<div class="opts"><span>11:00</span><span class="on">11:30</span><span>14:00</span></div></div>
+          <div class="msg b" lang="de">Gern. Freie Termine am Samstag:<div class="opts"><span>11:00</span><span class="on">11:30</span><span>14:00</span></div></div>
+          <div class="msg u" lang="en">11:30</div>
+          <div class="msg u" lang="de">11:30</div>
+          <div class="msg b" lang="en">Booked! ✅ Saturday 11:30 with Lena. The address and a calendar invite are on their way to you.</div>
+          <div class="msg b" lang="de">Gebucht! ✅ Samstag 11:30 mit Lena. Adresse und Kalendereinladung sind unterwegs.</div>
+        </div>
+      </div>
+      <div class="phone-foot"><span lang="en">Example chat with demo data</span><span lang="de">Beispielchat mit Demodaten</span><button type="button" id="replay"><span lang="en">Replay</span><span lang="de">Abspielen</span></button></div>
+    </div>
+  </div>
+</section>
+
+<section class="band thesis" aria-labelledby="th-h">
+  <div class="in">
+    <div class="head">
+      <span class="kick" lang="en">Master's thesis · Dürr · 2026</span><span class="kick" lang="de">Masterarbeit · Dürr · 2026</span>
+      <h2 id="th-h" lang="en">Knowledge graphs that let LLM agents query databases that were never designed to work together</h2>
+      <h2 lang="de">Knowledge Graphs, mit denen LLM-Agenten Datenbanken abfragen, die nie für die Zusammenarbeit gebaut wurden</h2>
+      <p class="lead" lang="en">Engineering data is spread across stores that share no keys. I built a multi-agent system in which a supervisor agent plans retrieval across them, grounded by a Neo4j knowledge graph of what the data means.</p>
+      <p class="lead" lang="de">Technische Daten liegen verteilt in Speichern ohne gemeinsame Schlüssel. Ich habe ein Multi-Agenten-System gebaut, in dem ein Supervisor-Agent das Retrieval über alle Speicher plant, gestützt auf einen Neo4j-Knowledge-Graph der Bedeutung der Daten.</p>
+    </div>
+    <div class="kg" aria-label="System overview">
+      <div><span lang="en">Plain-language question</span><span lang="de">Frage in natürlicher Sprache</span><small lang="en">from an engineer</small><small lang="de">von Ingenieur:innen</small></div>
+      <span class="ar" aria-hidden="true">→</span>
+      <div class="core"><span lang="en">Supervisor agent + knowledge graph</span><span lang="de">Supervisor-Agent + Knowledge Graph</span><small lang="en">Neo4j ontology plans and validates each step</small><small lang="de">Neo4j-Ontologie plant und prüft jeden Schritt</small></div>
+      <span class="ar" aria-hidden="true">→</span>
+      <div><span lang="en">Grounded answer</span><span lang="de">Belegte Antwort</span><small lang="en">with data provenance</small><small lang="de">mit Datenprovenienz</small><div class="stores"><span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span><span>Elasticsearch</span><span>APIs</span></div></div>
+    </div>
+    <div class="cols3">
+      <div><h3 lang="en">Multi-agent orchestration</h3><h3 lang="de">Multi-Agenten-Orchestrierung</h3><p lang="en">A supervisor agent coordinates sub-agents and pipelines to answer complex questions with LLMs.</p><p lang="de">Ein Supervisor-Agent koordiniert Sub-Agenten und Pipelines, um komplexe Fragen mit LLMs zu beantworten.</p></div>
+      <div><h3 lang="en">Explainable data paths</h3><h3 lang="de">Erklärbare Datenpfade</h3><p lang="en">Ontologies and semantic relations in Neo4j make every hop traceable, from question to source record.</p><p lang="de">Ontologien und semantische Relationen in Neo4j machen jeden Schritt nachvollziehbar, von der Frage bis zum Quelldatensatz.</p></div>
+      <div><h3 lang="en">Measured, not assumed</h3><h3 lang="de">Gemessen, nicht angenommen</h3><p lang="en">End-to-end LLM pipelines (LangChain, Pydantic AI) benchmarked on latency, accuracy and answer quality.</p><p lang="de">End-to-End-LLM-Pipelines (LangChain, Pydantic AI), systematisch auf Latenz, Genauigkeit und Antwortqualität getestet.</p></div>
+    </div>
+    <p class="conf" lang="en">The thesis is confidential to Dürr, so results and internals aren't published here. I'm happy to walk through the approach in an interview.</p>
+    <p class="conf" lang="de">Die Arbeit unterliegt einem Sperrvermerk von Dürr; Ergebnisse und Details werden hier nicht veröffentlicht. Den Ansatz erläutere ich gern im Gespräch.</p>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="more-h">
+  <div class="in">
+    <div class="head"><h2 id="more-h" lang="en">More projects</h2><h2 lang="de">Weitere Projekte</h2></div>
+    <div class="grid">
+      <article class="proj">
+        <span class="meta">GitHub · Neo4j · LLM</span>
+        <h3 lang="en">Knowledge-graph Q&amp;A over industrial data</h3><h3 lang="de">Knowledge-Graph-Q&amp;A über Industriedaten</h3>
+        <p lang="en">Ask questions in plain English about the AI4I machine-failure dataset: an LLM writes Cypher, Neo4j runs it, and the answer is shown with the query and raw rows. FastAPI + React.</p>
+        <p lang="de">Fragen in natürlicher Sprache zum AI4I-Maschinenausfall-Datensatz: Ein LLM schreibt Cypher, Neo4j führt es aus, die Antwort erscheint mit Query und Rohdaten. FastAPI + React.</p>
+        <a class="go" href="https://github.com/varunkm1099/Knowledge_graph---Neo4j" rel="noopener"><span lang="en">View code</span><span lang="de">Zum Code</span> →</a>
+      </article>
+      <article class="proj">
+        <span class="meta">GitHub · OCR</span>
+        <h3 lang="en">OCR pipeline: PaddleOCR vs MMOCR</h3><h3 lang="de">OCR-Pipeline: PaddleOCR vs. MMOCR</h3>
+        <p class="num">95%<small lang="en">word accuracy (best case)</small><small lang="de">Wortgenauigkeit (bester Fall)</small></p>
+        <p lang="en">Automated text extraction and comparison of two OCR engines, scored with Levenshtein similarity, word accuracy and exact-match rate.</p>
+        <p lang="de">Automatisierte Texterkennung und Vergleich zweier OCR-Engines, bewertet mit Levenshtein-Ähnlichkeit, Wortgenauigkeit und Exact-Match-Rate.</p>
+        <a class="go" href="https://github.com/varunkm1099/Automated-OCR-Pipeline-Using-PaddleOCR-and-MMOCR" rel="noopener"><span lang="en">View code</span><span lang="de">Zum Code</span> →</a>
+      </article>
+      <article class="proj">
+        <span class="meta" lang="en">Study project · TH Rosenheim</span><span class="meta" lang="de">Studienprojekt · TH Rosenheim</span>
+        <h3 lang="en">RAG document analysis</h3><h3 lang="de">RAG-Dokumentenanalyse</h3>
+        <p class="num">&gt;10,000<small lang="en">document pages, &gt;90% relevance hit rate, &lt;2 s per query</small><small lang="de">Dokumentenseiten, &gt;90 % Relevanztrefferquote, &lt;2 s pro Anfrage</small></p>
+        <p lang="en">LangChain, OpenAI, ChromaDB/FAISS and Sentence Transformers behind a Streamlit app with conversational memory.</p>
+        <p lang="de">LangChain, OpenAI, ChromaDB/FAISS und Sentence Transformers hinter einer Streamlit-App mit Gesprächsgedächtnis.</p>
+      </article>
+      <article class="proj">
+        <span class="meta" lang="en">Research project · funded by DBU</span><span class="meta" lang="de">Forschungsprojekt · gefördert von der DBU</span>
+        <h3 lang="en">Cloud detection for solar forecasting</h3><h3 lang="de">Wolkenerkennung für Solarprognosen</h3>
+        <p lang="en">Detecting and tracking clouds in all-sky-camera images to improve solar irradiance forecasts: colour-space thresholds, edge detection, U-Net and DeepLabv3+ in MATLAB.</p>
+        <p lang="de">Erkennung und Verfolgung von Wolken in All-Sky-Kamerabildern für bessere Solarstrahlungsprognosen: Farbraum-Schwellen, Kantenerkennung, U-Net und DeepLabv3+ in MATLAB.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="experience" aria-labelledby="exp-h" style="border-top:1px solid var(--line)">
+  <div class="in">
+    <div class="head"><h2 id="exp-h" lang="en">Experience</h2><h2 lang="de">Berufserfahrung</h2>
+      <p class="lead" lang="en">Four industry roles, from visual inspection on the shop floor to LLM agents over enterprise data.</p>
+      <p class="lead" lang="de">Vier Stationen in der Industrie, von visueller Inspektion in der Fertigung bis zu LLM-Agenten über Unternehmensdaten.</p>
+    </div>
+
+    <div class="span" aria-hidden="true">
+      <div class="track" id="track"></div>
+      <div class="years" id="years"></div>
+    </div>
+
+    <div class="jobs">
+      <article class="job">
+        <div class="logo"><img src="assets/logo-trumpf.png" alt="TRUMPF"></div>
+        <div>
+          <div class="job-h"><h3>TRUMPF SE + Co. KG <span class="pill-now" lang="en">now</span><span class="pill-now" lang="de">aktuell</span></h3><span lang="en">09/2026 – present</span><span lang="de">09/2026 – heute</span></div>
+          <p class="r" lang="en">Intern, machine learning &amp; computer vision</p><p class="r" lang="de">Praktikant Machine Learning &amp; Computer Vision</p>
+          <ul lang="en">
+            <li>Camera-based part recognition and quality assurance in laser processing, with pixel-accurate labels created by projecting CAD geometry into camera images.</li>
+            <li>Trained a foundation model for detection (YOLO) and keypoints (HRNet) on 9 CAD-based parts, fine-tuned it on unseen parts and validated sim-to-real.</li>
+            <li>Training data from synthetic renderings and 3D scenes in Blender, mixed with a few real captures; multi-seed experiments that uncovered non-determinism in data augmentation.</li>
+          </ul>
+          <ul lang="de">
+            <li>Kamerabasierte Bauteilerkennung und Qualitätssicherung in der Lasermaterialbearbeitung, mit pixelgenauen Labels durch Projektion von CAD-Geometrie in Kamerabilder.</li>
+            <li>Training eines Foundation Models für Objekterkennung (YOLO) und Keypoints (HRNet) auf 9 CAD-basierten Bauteilen, Fine-Tuning auf unbekannte Bauteile und Sim-to-Real-Validierung.</li>
+            <li>Trainingsdaten aus synthetischen Renderings und 3D-Szenen in Blender, kombiniert mit wenigen realen Aufnahmen; Multi-Seed-Experimente, die Nichtdeterminismus in der Datenaugmentation aufdeckten.</li>
+          </ul>
+          <ul class="tags"><li>PyTorch</li><li>TensorFlow</li><li>YOLO</li><li>HRNet</li><li>Blender</li><li>Azure DevOps CI</li></ul>
+        </div>
+      </article>
+      <article class="job">
+        <div class="logo"><img src="assets/logo-duerr.png" alt="Dürr"></div>
+        <div>
+          <div class="job-h"><h3>Dürr</h3><span>02/2026 – 07/2026</span></div>
+          <p class="r" lang="en">Master's thesis student</p><p class="r" lang="de">Masterand</p>
+          <ul lang="en">
+            <li>Multi-agent system with a supervisor agent orchestrating sub-agents and pipelines over LLMs.</li>
+            <li>Retrieval pipelines across PostgreSQL, MySQL, MongoDB, Elasticsearch and APIs, focused on grounding and data provenance.</li>
+            <li>Neo4j knowledge graph with ontologies for explainable results; benchmarked latency, accuracy and answer quality.</li>
+          </ul>
+          <ul lang="de">
+            <li>Multi-Agenten-System mit Supervisor-Agent, der Sub-Agenten und Pipelines über LLMs orchestriert.</li>
+            <li>Retrieval-Pipelines über PostgreSQL, MySQL, MongoDB, Elasticsearch und APIs mit Fokus auf Grounding und Datenprovenienz.</li>
+            <li>Neo4j-Knowledge-Graph mit Ontologien für erklärbare Ergebnisse; Benchmarking von Latenz, Genauigkeit und Antwortqualität.</li>
+          </ul>
+          <ul class="tags"><li>LangChain</li><li>Pydantic AI</li><li>Neo4j / Cypher</li><li>RAG</li><li>Elasticsearch</li></ul>
+        </div>
+      </article>
+      <article class="job">
+        <div class="logo" aria-hidden="true">AIE</div>
+        <div>
+          <div class="job-h"><h3>Agile Integrated Engineers</h3><span>02/2023 – 08/2023</span></div>
+          <p class="r" lang="en">Intern</p><p class="r" lang="de">Praktikant</p>
+          <ul lang="en">
+            <li>Automated part inspection: YOLOv8n for detection and ResNet18 for good/defect classification.</li>
+            <li>Hyperparameter tuning and augmentation for robustness; evaluated with F1 score and confusion matrices.</li>
+          </ul>
+          <ul lang="de">
+            <li>Automatisierte Bauteilinspektion: YOLOv8n zur Objekterkennung und ResNet18 zur Gut/Schlecht-Klassifikation.</li>
+            <li>Hyperparameter-Tuning und Augmentation für Robustheit; Bewertung mit F1-Score und Confusion Matrix.</li>
+          </ul>
+          <ul class="tags"><li>PyTorch</li><li>OpenCV</li><li>YOLOv8</li><li>ResNet18</li></ul>
+        </div>
+      </article>
+      <article class="job">
+        <div class="logo"><img src="assets/logo-tata.png" alt="Tata"></div>
+        <div>
+          <div class="job-h"><h3>Tata Advanced Systems Limited</h3><span>07/2022 – 09/2022</span></div>
+          <p class="r" lang="en">Intern</p><p class="r" lang="de">Praktikant</p>
+          <ul lang="en">
+            <li>AI-based visual inspection for manufacturing quality control.</li>
+            <li>Trained a U-Net to segment steel-surface defects and integrated it into a machine-vision pipeline.</li>
+          </ul>
+          <ul lang="de">
+            <li>KI-gestützte visuelle Inspektion zur Qualitätskontrolle in der Fertigung.</li>
+            <li>Training eines U-Nets zur Segmentierung von Stahloberflächendefekten und Integration in eine Machine-Vision-Pipeline.</li>
+          </ul>
+          <ul class="tags"><li>Python</li><li>OpenCV</li><li>U-Net</li></ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band skills" id="skills" aria-labelledby="sk-h">
+  <div class="in">
+    <div class="head"><h2 id="sk-h" lang="en">Skills</h2><h2 lang="de">Fähigkeiten</h2></div>
+    <div class="sk">
+      <div><h3 lang="en">LLMs, RAG &amp; agents</h3><h3 lang="de">LLMs, RAG &amp; Agenten</h3>
+        <ul class="tags"><li>RAG</li><li>Hybrid search</li><li>Reranking</li><li>Evaluation / LLM-as-judge</li><li>LangGraph</li><li>LangChain</li><li>Pydantic AI</li><li>Agentic AI</li><li>Prompt engineering</li><li>OpenAI · Gemini · Groq</li><li>Neo4j · Cypher</li><li>Qdrant · ChromaDB · FAISS</li><li>MCP</li></ul></div>
+      <div><h3 lang="en">Computer vision &amp; deep learning</h3><h3 lang="de">Computer Vision &amp; Deep Learning</h3>
+        <ul class="tags"><li>PyTorch</li><li>TensorFlow · Keras</li><li>YOLO</li><li>HRNet</li><li>U-Net · DeepLabV3+</li><li>Foundation models</li><li>Transfer learning</li><li>Sim-to-real</li><li>Synthetic data (CAD, Blender)</li><li>Auto-annotation</li><li>OpenCV</li><li>OCR</li></ul></div>
+      <div><h3 lang="en">Software &amp; data engineering</h3><h3 lang="de">Software- &amp; Data-Engineering</h3>
+        <ul class="tags"><li>Python</li><li>SQL</li><li>JavaScript · TypeScript</li><li>FastAPI</li><li>React</li><li>Streamlit</li><li>PostgreSQL</li><li>MongoDB</li><li>Pandas · NumPy</li><li>PySpark · Dask</li><li>Bash · PowerShell</li></ul></div>
+      <div><h3 lang="en">Automation &amp; operations</h3><h3 lang="de">Automatisierung &amp; Betrieb</h3>
+        <ul class="tags"><li>Docker</li><li>Git</li><li>GitHub Actions</li><li>Azure DevOps CI</li><li>Unit testing</li><li>Linux</li><li>GPU computing</li><li>n8n</li><li>UiPath</li><li>REST · Webhooks · OAuth2</li><li>Google Workspace APIs</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="education" aria-labelledby="ed-h">
+  <div class="in edu">
+    <div>
+      <div class="head" style="margin-bottom:20px"><h2 id="ed-h" lang="en">Education</h2><h2 lang="de">Bildung</h2></div>
+      <div class="school">
+        <div class="logo"><img src="assets/logo-throsenheim.png" alt="TH Rosenheim"></div>
+        <div>
+          <div class="job-h"><h3>Technische Hochschule Rosenheim</h3><span lang="en">2024 – present</span><span lang="de">2024 – heute</span></div>
+          <p class="r" style="color:var(--blue);font-weight:700;margin:2px 0 6px" lang="en">M.Eng. Engineering Sciences</p><p class="r" style="color:var(--blue);font-weight:700;margin:2px 0 6px" lang="de">M.Eng. Ingenieurwissenschaften</p>
+          <p lang="en">Focus on artificial intelligence, machine learning, image processing and deep learning. Master's thesis at Dürr, submitted December 2026.</p>
+          <p lang="de">Schwerpunkte: Künstliche Intelligenz, maschinelles Lernen, Bildverarbeitung und Deep Learning. Masterarbeit bei Dürr, eingereicht im Dezember 2026.</p>
+        </div>
+      </div>
+      <div class="school">
+        <div class="logo" aria-hidden="true">JNTU</div>
+        <div>
+          <div class="job-h"><h3>JNTU Hyderabad</h3><span>2019 – 2023</span></div>
+          <p class="r" style="color:var(--blue);font-weight:700;margin:2px 0 6px" lang="en">B.Tech Mechanical Engineering</p><p class="r" style="color:var(--blue);font-weight:700;margin:2px 0 6px" lang="de">B.Tech Maschinenbau</p>
+          <p lang="en">Hyderabad, India. The engineering base under my work on industrial inspection and automation.</p>
+          <p lang="de">Hyderabad, Indien. Die ingenieurtechnische Basis für meine Arbeit an industrieller Inspektion und Automatisierung.</p>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="head" style="margin-bottom:20px"><h2 lang="en">Languages</h2><h2 lang="de">Sprachen</h2></div>
+      <div class="cefr">
+        <div>
+          <h3><span lang="en">German</span><span lang="de">Deutsch</span><span>B2</span></h3>
+          <div class="lvl" role="img" aria-label="German level B2 of C2"><i class="on">A1</i><i class="on">A2</i><i class="on">B1</i><i class="top">B2</i><i>C1</i><i>C2</i></div>
+        </div>
+        <div>
+          <h3><span lang="en">English</span><span lang="de">Englisch</span><span>C1</span></h3>
+          <div class="lvl" role="img" aria-label="English level C1 of C2"><i class="on">A1</i><i class="on">A2</i><i class="on">B1</i><i class="on">B2</i><i class="top">C1</i><i>C2</i></div>
+        </div>
+        <p style="color:var(--mut);font-size:15px" lang="en">Levels on the Common European Framework (CEFR). Comfortable working in German-speaking teams.</p>
+        <p style="color:var(--mut);font-size:15px" lang="de">Niveaus nach dem Gemeinsamen Europäischen Referenzrahmen (GER). Sicher im Arbeitsalltag in deutschsprachigen Teams.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band about" aria-labelledby="ab-h">
+  <div class="in">
+    <div class="txt">
+      <h2 id="ab-h" lang="en">From mechanical engineering to AI that works on the shop floor</h2>
+      <h2 lang="de">Vom Maschinenbau zu KI, die in der Fertigung funktioniert</h2>
+      <p lang="en">I started as a mechanical engineer in Hyderabad, moved into computer vision through inspection projects in manufacturing, and came to Germany for my master's in Rosenheim. Today I work where the two worlds meet: models that understand parts, plants and engineering data, built to be measured, tested and trusted.</p>
+      <p lang="de">Ich habe als Maschinenbauingenieur in Hyderabad angefangen, bin über Inspektionsprojekte in der Fertigung zur Computer Vision gekommen und für meinen Master nach Rosenheim gezogen. Heute arbeite ich dort, wo beide Welten zusammenkommen: Modelle, die Bauteile, Anlagen und technische Daten verstehen, gebaut, um gemessen, getestet und vertraut zu werden.</p>
+    </div>
+    <figure><img src="assets/lake-portrait.jpg" width="960" height="1200" loading="lazy" alt="Varun smiling in front of a lake with the Alps behind"></figure>
+  </div>
+</section>
+
+<section class="band contact" id="contact" aria-labelledby="ct-h">
+  <div class="in">
+    <div style="display:grid;gap:18px">
+      <h2 id="ct-h" lang="en">Let's talk</h2><h2 lang="de">Kontakt</h2>
+      <p class="lead" lang="en">I'm looking for full-time roles as an AI or ML engineer in Germany. Email is the fastest way to reach me.</p>
+      <p class="lead" lang="de">Ich suche eine Festanstellung als AI- oder ML-Engineer in Deutschland. Am schnellsten erreichen Sie mich per E-Mail.</p>
+      <a class="mail" href="mailto:varunkumarmariserla@gmail.com">varunkumarmariserla@gmail.com</a>
+    </div>
+    <ul class="clist">
+      <li><a href="https://www.linkedin.com/in/varun-kumar-mariserla-6843201b6/" rel="noopener">LinkedIn <span>varun-kumar-mariserla →</span></a></li>
+      <li><a href="https://github.com/varunkm1099" rel="noopener">GitHub <span>varunkm1099 →</span></a></li>
+      <li><a href="Varun_Kumar_Mariserla_CV_EN.pdf">CV <span>English · PDF ↓</span></a></li>
+      <li><a href="Varun_Kumar_Mariserla_CV_DE.pdf">Lebenslauf <span>Deutsch · PDF ↓</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer><span>© <span id="yr">2026</span> Varun Kumar Mariserla</span><span lang="en">Built by hand · no trackers</span><span lang="de">Handgebaut · ohne Tracking</span></footer>
+
+<script>
+{
+  const root = document.documentElement;
+  const setLang = (l, save) => {
+    root.dataset.lang = l; root.lang = l;
+    for (const b of document.querySelectorAll('.lang button')) b.setAttribute('aria-pressed', String(b.dataset.l === l));
+    document.title = 'Varun Kumar Mariserla' + (l === 'de' ? ' · AI Engineer' : ' · AI engineer');
+    if (save) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  };
+  let start = 'en';
+  try {
+    const q = new URLSearchParams(location.search).get('lang');
+    const s = localStorage.getItem('lang');
+    start = q === 'de' || q === 'en' ? q : s || ((navigator.language || '').toLowerCase().startsWith('de') ? 'de' : 'en');
+  } catch (e) {}
+  setLang(start, false);
+  for (const b of document.querySelectorAll('.lang button')) b.addEventListener('click', () => setLang(b.dataset.l, true));
+
+  // timeline strip
+  const now = new Date();
+  const nowY = now.getFullYear() + now.getMonth() / 12;
+  const from = 2019, to = Math.max(2027, Math.ceil(nowY));
+  const pct = y => ((y - from) / (to - from)) * 100;
+  const lanes = [
+    [['edu', 2019.5, 2023.5, 'B.Tech'], ['edu', 2024.75, nowY, 'M.Eng.']],
+    [['', 2022.5, 2022.75, 'Tata Advanced Systems']],
+    [['', 2023.08, 2023.67, 'Agile Integrated Engineers']],
+    [['', 2026.08, 2026.58, 'Dürr']],
+    [['now', 2026.67, nowY, 'TRUMPF']]
+  ];
+  const lab = (c, a, b, t) => {
+    const w = pct(b) - pct(a);
+    if (c === 'edu') return `<span class="lab in" style="left:${pct(a).toFixed(2)}%">${t}</span>`;
+    return pct(b) > 50
+      ? `<span class="lab" style="right:calc(${(100 - pct(a)).toFixed(2)}% + 8px)">${t}</span>`
+      : `<span class="lab" style="left:calc(${pct(b).toFixed(2)}% + 8px)">${t}</span>`;
+  };
+  document.getElementById('track').innerHTML = lanes.map(l => '<div class="lane">' + l.map(([c, a, b, t]) =>
+    `<span class="seg ${c}" style="left:${pct(a).toFixed(2)}%;width:${Math.max(pct(b) - pct(a), 1.2).toFixed(2)}%"></span>` + lab(c, a, b, t)).join('') + '</div>').join('');
+  const ys = []; for (let y = from; y <= to; y++) ys.push(`<span>${y}</span>`);
+  document.getElementById('years').innerHTML = ys.join('');
+  document.getElementById('yr').textContent = now.getFullYear();
+
+  // chat replay
+  const chat = document.getElementById('chat');
+  const btn = document.getElementById('replay');
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let timer = null;
+  const play = () => {
+    clearTimeout(timer);
+    const lang = root.dataset.lang;
+    const msgs = [...chat.querySelectorAll('.msg')].filter(m => m.lang === lang);
+    msgs.forEach(m => m.classList.add('hide'));
+    chat.querySelector('.typing')?.remove();
+    let i = 0;
+    const next = () => {
+      chat.querySelector('.typing')?.remove();
+      if (i >= msgs.length) return;
+      const m = msgs[i];
+      if (m.classList.contains('b') && !calm) {
+        const t = document.createElement('div'); t.className = 'typing'; t.innerHTML = '<i></i><i></i><i></i>';
+        chat.appendChild(t); chat.scrollTop = chat.scrollHeight;
+        timer = setTimeout(() => { t.remove(); m.classList.remove('hide'); chat.scrollTop = chat.scrollHeight; i++; timer = setTimeout(next, 700); }, 1100);
+      } else {
+        m.classList.remove('hide'); chat.scrollTop = chat.scrollHeight; i++; timer = setTimeout(next, calm ? 0 : 800);
+      }
+    };
+    next();
+  };
+  btn.addEventListener('click', play);
+  for (const b of document.querySelectorAll('.lang button')) b.addEventListener('click', () => {
+    clearTimeout(timer); chat.querySelector('.typing')?.remove();
+    chat.querySelectorAll('.msg').forEach(m => m.classList.remove('hide'));
+  });
+}
+</script>
+</body>
+</html>
